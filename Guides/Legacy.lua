@@ -8,7 +8,6 @@ step
 |tip Skip to next 4 steps if you chose Intro on character creation menu.
 'Open _Auridon_ Map
 'Travel to _Vulkhel Guard_ |q Soul Shriven in Coldharbour |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 59.16,67.95
@@ -17,7 +16,6 @@ talk The Hooded Figure |q Soul Shriven in Coldharbour/Talk to the Hooded Figure 
 step
 goto 59.70,68.01
 'Open _The Interim Suitor_ |q Soul Shriven in Coldharbour/Talk to the Benefactor
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 60.96,67.81
@@ -28,7 +26,6 @@ step
 |tip Skip to next 4 steps if you chose Intro on character creation menu.
 'Open _Glenumbra_ Map
 'Travel to _Daggerfall_ |q Soul Shriven in Coldharbour |future
-|tip Manually skip to the next step
 |only Daggerfall Covenant
 step
 goto daggerfall_base 48.59,21.51
@@ -48,9 +45,12 @@ talk Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor
 step
 'Open
 |tip Skip to next 4 steps if you chose Intro on character creation menu.
+<<<<<<< Updated upstream
 'Open _Stonesfalls_ Map
+=======
+'Open _Stonefalls_ Map
+>>>>>>> Stashed changes
 'Travel to _Davon's Watch_ |q Soul Shriven in Coldharbour |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto davonswatch_base 56.25,76.25
@@ -76,7 +76,7 @@ goto 16.86,33.72
 'Open _The Wailing Prison_ |q Soul Shriven in Coldharbour/Leave the Cell
 step
 goto 28.36,35.96
-'Search _Dremora Churl_ |q Soul Shriven in Coldharbour/Loot a Weapon from the Dremora
+'Search _Dremora Churl_ |q Soul Shriven in Coldharbour/Loot a Weapon from the Dremora |future
 step
 goto 39.60,33.57
 'Follow _Lyris Titanborn_ |q Soul Shriven in Coldharbour/Follow Lyris Titanborn
@@ -88,7 +88,7 @@ goto 82.90,71.95
 'Follow _Lyris Titanborn_ |q Soul Shriven in Coldharbour/Follow Lyris Titanborn
 step
 goto 82.49,70.84
-kill Dremora Churl |q Soul Shriven in Coldharbour/Defeat the Prison Guards
+kill Dremora Kyngald |q Soul Shriven in Coldharbour/Defeat the Prison Guards
 step
 goto 83.12,68.95
 |tip Watch the dialogue.
@@ -98,12 +98,12 @@ goto 87.92,61.39
 'Open _The Bleeding Forge_ |q Soul Shriven in Coldharbour/Continue through the Bleeding Forge
 step
 goto wailingprison2_base 25.36,55.66
-kill Vaekar the Forgemaster |q Soul Shriven in Coldharbour/Defeat Vaekar the Forgemaster
+kill Vaekar the Forgemaster |q Soul Shriven in Coldharbour/Defeat Vaekar the Forgemaster |future
 step
 goto 92.23,50.97
 'Open _The Towers of Eyes_ |q Soul Shriven in Coldharbour/Reach the Towers of Eyes
 step
-goto wailingprison4_base 51.07,52.48 |q Soul Shriven in Coldharbour/Destroy the Coldharbour Sentinel
+goto wailingprison4_base 51.07,52.48 |q Soul Shriven in Coldharbour/Destroy the Coldharbour Sentinel |future
 step
 goto 58.84,43.84 |q Soul Shriven in Coldharbour/Destroy the Coldharbour Sentinel
 step
@@ -132,7 +132,7 @@ step
 goto 51.94,88.99
 'Unlock _The Undercroft_ |q Soul Shriven in Coldharbour/Enter the Undercroft
 step
-goto wailingprison5_base 27.49,18.97 |q Soul Shriven in Coldharbour/Find the Prophet's Cell
+goto wailingprison5_base 27.49,18.97 |q Soul Shriven in Coldharbour/Find the Prophet's Cell |future
 step
 goto 43.69,37.81 |q Soul Shriven in Coldharbour/Find the Prophet's Cell
 step
@@ -144,13 +144,16 @@ goto 34.26,83.13
 'Open _The Prophet's Cell_ |q Soul Shriven in Coldharbour/Find the Prophet's Cell
 step
 goto wailingprison6_base 38.66,56.51
-'Follow _Lyris Titanborn_ |q Soul Shriven in Coldharbour/Follow Lyris Titanborn
+'Follow _Lyris Titanborn_ |q Soul Shriven in Coldharbour/Follow Lyris Titanborn |future
 step
 goto 38.66,56.51
 talk Lyris Titanborn |q Soul Shriven in Coldharbour/Talk to Lyris Titanborn
 step
-goto 38.66,56.51
-'Defend _Lyris Titanborn_ |q Soul Shriven in Coldharbour/Defend Lyris Titanborn
+goto 42.67,62.73
+kill Dremora Baunekyn |q Soul Shriven in Coldharbour/Defend Lyris Titanborn
+step
+goto 42.57,51.41
+kill Dremora Baunekyn |q Soul Shriven in Coldharbour/Defend Lyris Titanborn
 step
 goto 43.92,54.52
 'Activate _Dark Pinion_ |q Soul Shriven in Coldharbour/.*Activate the Pinions.* |count 1
@@ -178,7 +181,6 @@ goto 49.35,56.86
 step
 goto 49.40,51.56
 'Approach _Portal_ |q Soul Shriven in Coldharbour/Wait for the Prophet |future
-|tip Manually skip to the next step.
 step
 goto khenarthisroost_base 55.67,75.39
 talk The Prophet
@@ -2263,6 +2265,7 @@ goto 31.67,48.17
 |only Aldmeri Dominion
 step
 goto 29.89,53.28
+|tip Kill the guards on your way to make Lyris follow you.
 'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Armor |future
 |tip Manually skip to the next step.
 |only Aldmeri Dominion
@@ -3960,9 +3963,11 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Aldmeri Dominion
 step
 goto 63.38,38.27
-kill Rashomta the Spider
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
-|tip Manually skip to the next step.
+kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
+|only Aldmeri Dominion
+step
+goto 63.38,38.27
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
 |only Aldmeri Dominion
 step
 goto 51.14,45.94
@@ -3973,9 +3978,11 @@ goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
 |only Aldmeri Dominion
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion
-'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
-|tip Manually skip to the next step.
+kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
+|only Aldmeri Dominion
+step
+goto 30.23,46.39
+'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
 |only Aldmeri Dominion
 step
 goto 44.05,47.80
@@ -19749,27 +19756,31 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Daggerfall Covenant
 step
 goto 63.38,38.27
-kill Rashomta the Spider
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
+kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
+|only Aldmeri Dominion
+step
+goto 63.38,38.27
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
+|only Aldmeri Dominion
 step
 goto 51.14,45.94
 'Activate _Spider Seal_ |q Simply Misplaced/Activate the Spider Seal
-|only Daggerfall Covenant
+|only Aldmeri Dominion
 step
 goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
-|only Daggerfall Covenant
+|only Aldmeri Dominion
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion
-'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
+kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
+|only Aldmeri Dominion
+step
+goto 30.23,46.39
+'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
+|only Aldmeri Dominion
 step
 goto 44.05,47.80
 'Activate _Scorpion Seal_ |q Simply Misplaced/Activate Scorpion Seal
-|only Daggerfall Covenant
+|only Aldmeri Dominion
 step
 goto 46.25,39.10
 'Use _Key Ritual Orb_ |q Simply Misplaced/Use the Key Ritual Orb
@@ -33732,27 +33743,31 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Ebonheart Pact
 step
 goto 63.38,38.27
-kill Rashomta the Spider
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
-|tip Manually skip to the next step.
-|only Ebonheart Pact
+kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
+|only Aldmeri Dominion
+step
+goto 63.38,38.27
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
+|only Aldmeri Dominion
 step
 goto 51.14,45.94
 'Activate _Spider Seal_ |q Simply Misplaced/Activate the Spider Seal
-|only Ebonheart Pact
+|only Aldmeri Dominion
 step
 goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
-|only Ebonheart Pact
+|only Aldmeri Dominion
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion
-'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
-|tip Manually skip to the next step.
-|only Ebonheart Pact
+kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
+|only Aldmeri Dominion
+step
+goto 30.23,46.39
+'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
+|only Aldmeri Dominion
 step
 goto 44.05,47.80
 'Activate _Scorpion Seal_ |q Simply Misplaced/Activate Scorpion Seal
-|only Ebonheart Pact
+|only Aldmeri Dominion
 step
 goto 46.25,39.10
 'Use _Key Ritual Orb_ |q Simply Misplaced/Use the Key Ritual Orb

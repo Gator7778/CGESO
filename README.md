@@ -19,44 +19,33 @@ ESOLL automatically installs the required libraries. If you prefer to install th
 # Changelog
 
 <details>
-<summary>Date TBD - QoL Features &amp; Dual Settings</summary>
+<summary>11/26/2026 - QoL Features &amp; Dual Settings</summary>
 <ul>
-  <li>Stuck-step detector — long time on the same step offers mark done/skip with a note (viewer overlay; mouselook stays free).</li>
-  <li>Bug / author dumps: scrollable label window + <strong>Print to Chat</strong> (no EditBox mouse trap); paste into the CGESO comments on ESOUI via your chat-copy addon.</li>
-  <li>Bookmark / resume markers (viewer pin + settings); per-guide notes.</li>
-  <li>Quest link from a named step into the journal (Ctrl+click).</li>
-  <li>Compact viewer preset (steps = 1, smaller text); optional hide completed goals.</li>
-  <li>Zone-change soft nudge when not mid-chapter.</li>
-  <li>Suggestion / zone / style / stuck popups: Guide Viewer overlays (not TOPLEVEL dialogs) so mouselook works while they stay up; Alt to click; anchored beside the viewer.</li>
-  <li>Authoring: <code>/cgpos history</code>, <code>/cgpos pack</code>, step template, and <code>/cgpos poi</code> wayshrine/door list (Solstice-safe).</li>
-  <li>Guide <code>wayshrine Name</code> matching hardened for zones that omit <code>IsPOIWayshrine</code> (e.g. Solstice Rampart Camp); use place name only — the UI already adds “Wayshrine”.</li>
-  <li>Full Solstice leveling guide: Discover tip lines converted to <code>wayshrine Place</code> (same greening as MQO).</li>
-  <li>Suggestion <strong>Not now</strong> — snoozes for N minutes (default 30); Close (X) still ignores forever.</li>
-  <li>Undo last skip / stuck Accept — Home/LAM button and <code>/cgv undo</code>.</li>
-  <li>In-guide search — <code>/cgv find &lt;text&gt;</code> then <code>/cgv step N</code>.</li>
-  <li>Copy current step for authoring — Home/LAM and <code>/cgv copystep</code> (Print to Chat).</li>
-  <li>Nearby wayshrine assist — standing on the matching shrine completes the step if pin APIs lag.</li>
-  <li>End-of-guide toast — quiet chat line when <code>|next</code> auto-loads the next guide.</li>
-  <li>ESOUI gallery checklist — Home/LAM and <code>/cgv gallery</code> (799×498 stretch-fill PNG).</li>
-  <li>Clear / list ignored guides — <code>/cgv ignored</code>, <code>/cgv clearignored</code>, Home/LAM.</li>
-  <li>Viewer find box — title-bar button / <code>/cgv findui</code> (overlay EditBox; Esc releases mouse).</li>
-  <li>Nearby door / portal assist — optional complete when standing at a matching POI (uses stored goal text only; fixed stack overflow from calling GetText inside IsComplete; ignores “Open … Map” tips).</li>
-  <li>Jump to zone guide — title-bar / Home/LAM / <code>/cgv zone</code> loads preferred Full/MQO for the current zone.</li>
-  <li>Catch-up skip — <code>/cgv catchup</code> advances past already-complete steps (undoable).</li>
-  <li>Hide viewer in combat — existing Auto-hiding toggle (Home/LAM).</li>
-  <li>Note badge on viewer — title-bar button when a guide note exists; click to edit.</li>
-  <li>Remember Home folder — reopen last Favorites/Suggested/folder.</li>
-  <li>Quiet mode — suppresses suggestion ping, zone nudge, extras tip, and end-of-guide toast.</li>
-  <li>In-zone extras tip — soft chat when unfinished Skyshards/Lorebooks guides match this zone.</li>
-  <li>Upload-day checklist — <code>/cgv upload</code>; MapData scaffold — <code>/cgv mapdata</code> (next id).</li>
-  <li>Step history ring — <code>/cgv back</code> / <code>/cgv stephistory</code>.</li>
-  <li>Home Favorites/Suggested/search rows can show progress %.</li>
-  <li>Suggestion-ready chat ping when the viewer is hidden or you’re in combat.</li>
-  <li>Full ↔ MQO switch — <code>/cgv style</code> (same step number when possible).</li>
-  <li>Skyshard <code>achieve</code> goals: use character <code>GetSkyshardDiscoveryStatus</code> when U52 <code>GetAchievementCriterionSkyshardId</code> exists (not account-wide criteria alone).</li>
+    <li>Fixed Bugs from previous upload.</li>
+    <li>Stuck-step detector</li>
+    <li>Bug / Author Dumps</li>
+    <li>Bookmark / resume markers</li>
+    <li>Quest link from a named step into the journal</li>
+    <li>Compact viewer preset</li>
+    <li>Zone-Suggestion</li>
+    <li>In-guide search</li>
+    <li>Sticky waypoint arrow</li>
+    <li>ESOUI gallery checklist</li>
+    <li>Clear / list ignored guides</li>
+    <li>Viewer find — title-bar</li>
+    <li>Jump to zone guide</li>
+    <li>Catch-up skip</li>
+    <li>Hide viewer in combat</li>
+    <li>Note badge on viewer</li>
+    <li>Remember Home folder</li>
+    <li>Quiet mode</li>
+    <li>In-zone extras tip</li>
+    <li>Upload-day checklist</li>
+    <li>Step history ring</li>
+    <li>Home Favorites</li>
+    <li>Full ↔ MQO switch</li>
 </ul>
 </details>
-
 <details>
 <summary>11/14/2026 - UI &amp; Guide System Update</summary>
 <ul>
@@ -359,6 +348,10 @@ ESOLL automatically installs the required libraries. If you prefer to install th
 ### Creator Mode
 * /cgv creator
 
+### Point of Interest List
+* /cgpos poi
+* It will give you a list of wayshrines and doors in the zone your currently in.
+
 ### Development HOW-TO
 
 
@@ -376,10 +369,28 @@ ESOLL automatically installs the required libraries. If you prefer to install th
 `step` = Declares a guide step (Auto-advance based on `goto` and `step` or if the condition of another action like wayshrine or accept is met).<br/>
 
 
-#### These actions are purely visual and do not auto-advance to the next step
+#### These now advance to next step.
 
 `talk` = Talk to NPCs.<br/>>
+`'` = Adds general information. It will auto complete after dialogue ends.<br/>
+
+`Open` = Talk to NPCs.<br/>>
 `'` = Adds general information.<br/>
+`'Open _Door_`
+`'Use _Door_`
+`Door Lever`
+`'Open _Portal_`
+`'Use _Portal_`
+`Approach _Portal_,`
+`'Climb`
+`Open _Gate_`
+`Unlock`
+`'Use _Door Lever_`
+`'Travel to _Wayshrine Name_`
+`kill NPC Name (The Exact name of NPC is required if multiple npcs all npcs should have a step between them)` Will complete after death.<br/>
+`'Examine _Item or person_ (Exact name in game is required)`<br/>
+`'Hide` will advance when you use it.
+
 
 
 #### Goal Handlers - requires a pipe | in front to activate (e.g. |tip, |q, |count)
@@ -425,6 +436,7 @@ step
 * `/re` = /reloadui
 * `/cgpos` - For city and delve data. Also displays the map's correct DDS filename.
 * `/cgpos gps` - For general map data. Works in any map.
+* `/cgpos pack` Pack is the full authoring block gives same information as cgpos gps but allows you to copy from a dump block.
 * `/dump CGFunctionName(arguments)` - A way to execute ESO's and CGESO's public functions<br> (e.g. `/dump CGV.Pointer:GetDistToCoords(alinor_base,48.80,54.64)`)
 
 #### /dump functions of note:
