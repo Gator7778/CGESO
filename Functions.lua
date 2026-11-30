@@ -357,13 +357,13 @@ function table.cgclone(self)
 end
 
 -- This gets at the actual metatable of userdata
-function getusermetatable(tab)
+local function getusermetatable(tab)
 	local meta = getmetatable(tab)
 	local index = meta.__index
 	return index
 end
 
-function class(obj)
+function CGV.class(obj)
 	if type(obj) ~= "table" and type(obj) ~= "userdata" then return end
 	return obj.class
 end
@@ -392,7 +392,7 @@ end
 
 -- HAR HAR we can into hexaccurate colors năo
 -- at least we're as precise as WoW lua allows us to
-function HTMLColor(code)
+function CGV.HTMLColor(code)
 	assert(code:match("#[0-9A-Fa-f]+$") and (#code==7 or #code==9),"Bogus code given: \""..code.."\")")
 	local r,g,b,a = tonumber("0x"..code:sub(2,3)) / 0xff,
 	tonumber("0x"..code:sub(4,5)) / 0xff,
@@ -422,7 +422,7 @@ end
 
 -- NOTE: use zo_insecurePairs for a pairs implementation that SKIPS private/protected members.
 
-PrefixPairs = function(prefix)  -- iterator
+local function PrefixPairs(prefix)  -- iterator
 	local safeglobalnext = function(index)
 		local val
 		local safety = 0
@@ -439,8 +439,9 @@ PrefixPairs = function(prefix)  -- iterator
 	end
 	return safeglobalnext,_G,nil
 end
+CGV.PrefixPairs = PrefixPairs
 
-GetByPrefix = function(prefix,value,strip)  -- lookup func
+local function GetByPrefix(prefix,value,strip)  -- lookup func
 	local ret
 	for k,v in PrefixPairs(prefix) do
 		if v == value then
@@ -456,6 +457,7 @@ GetByPrefix = function(prefix,value,strip)  -- lookup func
 	end
 	return ret
 end
+CGV.GetByPrefix = GetByPrefix
 
 local HEADLEN = 40
 local TAILLEN = 20
@@ -667,61 +669,61 @@ function Utils.DistanceOffsetForGoto(dist,selfdist)
 		-- Created Utils.DistanceOffset in functions
 		-- sorting based on preceived popularity
 			
-			if  GetCurrentMapIndex() == Enums.BalfieraMap or
-			    GetCurrentMapIndex() == Enums.BetnikhMap or
-			    GetCurrentMapIndex() == Enums.BleakrockIsleMap or
-				GetCurrentMapIndex() == Enums.ClockworkCityMap or
-				GetCurrentMapIndex() == Enums.GalenMap or
-			    GetCurrentMapIndex() == Enums.HighIsleMap or
-				GetCurrentMapIndex() == Enums.ImperialCityMap or
-			    GetCurrentMapIndex() == Enums.KhenarthisRoostMap or
-				GetCurrentMapIndex() == Enums.SolsticeMap then return 2
+			if  GetCurrentMapIndex() == CGV.Enums.BalfieraMap or
+			    GetCurrentMapIndex() == CGV.Enums.BetnikhMap or
+			    GetCurrentMapIndex() == CGV.Enums.BleakrockIsleMap or
+				GetCurrentMapIndex() == CGV.Enums.ClockworkCityMap or
+				GetCurrentMapIndex() == CGV.Enums.GalenMap or
+			    GetCurrentMapIndex() == CGV.Enums.HighIsleMap or
+				GetCurrentMapIndex() == CGV.Enums.ImperialCityMap or
+			    GetCurrentMapIndex() == CGV.Enums.KhenarthisRoostMap or
+				GetCurrentMapIndex() == CGV.Enums.SolsticeMap then return 2
 			
-		elseif 	GetCurrentMapIndex() == Enums.AzkthzandCavernMap or
-				GetCurrentMapIndex() == Enums.BalFoyenMap or
-			    GetCurrentMapIndex() == Enums.BangkoraiMap or
-				GetCurrentMapIndex() == Enums.Blackwood or
-				GetCurrentMapIndex() == Enums.ClockworkCityMap or
-				GetCurrentMapIndex() == Enums.ColdharbourMap or
-			    GetCurrentMapIndex() == Enums.CyrodiilMap or
-				GetCurrentMapIndex() == Enums.DeshaanMap or
-				GetCurrentMapIndex() == Enums.EastmarchMap or
-				GetCurrentMapIndex() == Enums.Eyevea or
-				GetCurrentMapIndex() == Enums.GoldCoastMap or
-				GetCurrentMapIndex() == Enums.HewsBaneMap or
-				GetCurrentMapIndex() == Enums.MurkmireMap or
-				GetCurrentMapIndex() == Enums.NorgTzelMap or
-				GetCurrentMapIndex() == Enums.NorthernElsweyrMap or
-				GetCurrentMapIndex() == Enums.SouthernElsweyrMap or
-				GetCurrentMapIndex() == Enums.StonefallsMap or
-				GetCurrentMapIndex() == Enums.StrosMKaiMap or
-				GetCurrentMapIndex() == Enums.TheReachMap or
-				GetCurrentMapIndex() == Enums.WrothgarMap then return 4
+		elseif 	GetCurrentMapIndex() == CGV.Enums.AzkthzandCavernMap or
+				GetCurrentMapIndex() == CGV.Enums.BalFoyenMap or
+			    GetCurrentMapIndex() == CGV.Enums.BangkoraiMap or
+				GetCurrentMapIndex() == CGV.Enums.Blackwood or
+				GetCurrentMapIndex() == CGV.Enums.ClockworkCityMap or
+				GetCurrentMapIndex() == CGV.Enums.ColdharbourMap or
+			    GetCurrentMapIndex() == CGV.Enums.CyrodiilMap or
+				GetCurrentMapIndex() == CGV.Enums.DeshaanMap or
+				GetCurrentMapIndex() == CGV.Enums.EastmarchMap or
+				GetCurrentMapIndex() == CGV.Enums.Eyevea or
+				GetCurrentMapIndex() == CGV.Enums.GoldCoastMap or
+				GetCurrentMapIndex() == CGV.Enums.HewsBaneMap or
+				GetCurrentMapIndex() == CGV.Enums.MurkmireMap or
+				GetCurrentMapIndex() == CGV.Enums.NorgTzelMap or
+				GetCurrentMapIndex() == CGV.Enums.NorthernElsweyrMap or
+				GetCurrentMapIndex() == CGV.Enums.SouthernElsweyrMap or
+				GetCurrentMapIndex() == CGV.Enums.StonefallsMap or
+				GetCurrentMapIndex() == CGV.Enums.StrosMKaiMap or
+				GetCurrentMapIndex() == CGV.Enums.TheReachMap or
+				GetCurrentMapIndex() == CGV.Enums.WrothgarMap then return 4
 				
-		elseif  GetCurrentMapIndex() == Enums.ApocryphaMap or
-		        GetCurrentMapIndex() == Enums.CraglornMap or
-				GetCurrentMapIndex() == Enums.GlenumbraMap or
-			    GetCurrentMapIndex() == Enums.GrahtwoodMap or
-			    GetCurrentMapIndex() == Enums.GreenshadeMap or
-				GetCurrentMapIndex() == Enums.GreymoorCaverns or
-			    GetCurrentMapIndex() == Enums.ReapersMarchMap or
-				GetCurrentMapIndex() == Enums.RivenspireMap or
-				GetCurrentMapIndex() == Enums.ShadowfenMap or
-				GetCurrentMapIndex() == Enums.VvardenfellMap or
-				GetCurrentMapIndex() == Enums.WestWealdMap then return 6
+		elseif  GetCurrentMapIndex() == CGV.Enums.ApocryphaMap or
+		        GetCurrentMapIndex() == CGV.Enums.CraglornMap or
+				GetCurrentMapIndex() == CGV.Enums.GlenumbraMap or
+			    GetCurrentMapIndex() == CGV.Enums.GrahtwoodMap or
+			    GetCurrentMapIndex() == CGV.Enums.GreenshadeMap or
+				GetCurrentMapIndex() == CGV.Enums.GreymoorCaverns or
+			    GetCurrentMapIndex() == CGV.Enums.ReapersMarchMap or
+				GetCurrentMapIndex() == CGV.Enums.RivenspireMap or
+				GetCurrentMapIndex() == CGV.Enums.ShadowfenMap or
+				GetCurrentMapIndex() == CGV.Enums.VvardenfellMap or
+				GetCurrentMapIndex() == CGV.Enums.WestWealdMap then return 6
 				
-		elseif 	GetCurrentMapIndex() == Enums.AlikrMap or
-				GetCurrentMapIndex() == Enums.ArtaeumMap or
-		        GetCurrentMapIndex() == Enums.AuridonMap or
-		        GetCurrentMapIndex() == Enums.FargraveMap or
-				GetCurrentMapIndex() == Enums.MalabalTorMap or
-				GetCurrentMapIndex() == Enums.StormhaveMap or
-				GetCurrentMapIndex() == Enums.SummersetMap or
-				GetCurrentMapIndex() == Enums.TheDeadlandsMap or
-				GetCurrentMapIndex() == Enums.TheRiftMap or
-				GetCurrentMapIndex() == Enums.WesternSkyrimMap then return 8
+		elseif 	GetCurrentMapIndex() == CGV.Enums.AlikrMap or
+				GetCurrentMapIndex() == CGV.Enums.ArtaeumMap or
+		        GetCurrentMapIndex() == CGV.Enums.AuridonMap or
+		        GetCurrentMapIndex() == CGV.Enums.FargraveMap or
+				GetCurrentMapIndex() == CGV.Enums.MalabalTorMap or
+				GetCurrentMapIndex() == CGV.Enums.StormhaveMap or
+				GetCurrentMapIndex() == CGV.Enums.SummersetMap or
+				GetCurrentMapIndex() == CGV.Enums.TheDeadlandsMap or
+				GetCurrentMapIndex() == CGV.Enums.TheRiftMap or
+				GetCurrentMapIndex() == CGV.Enums.WesternSkyrimMap then return 8
 
-		elseif 	GetCurrentMapIndex() == Enums.TelvanniPeninsulaMap then return 10
+		elseif 	GetCurrentMapIndex() == CGV.Enums.TelvanniPeninsulaMap then return 10
 				
 		else return dist or selfdist or 1 -- default value
 		end
@@ -734,61 +736,61 @@ function Utils.DistanceOffsetForIsComplete()
 		-- Create a Utils function in function at the bottom of the file
 		-- sorting based on preceived popularity
 		
-		    if  GetCurrentMapIndex() == Enums.BalfieraMap or
-			    GetCurrentMapIndex() == Enums.BetnikhMap or
-			    GetCurrentMapIndex() == Enums.BleakrockIsleMap or
-				GetCurrentMapIndex() == Enums.GalenMap or
-			    GetCurrentMapIndex() == Enums.HighIsleMap or
-				GetCurrentMapIndex() == Enums.ImperialCityMap or
-			    GetCurrentMapIndex() == Enums.KhenarthisRoostMap or 
-				GetCurrentMapIndex() == Enums.SolsticeMap then return 2
+		    if  GetCurrentMapIndex() == CGV.Enums.BalfieraMap or
+			    GetCurrentMapIndex() == CGV.Enums.BetnikhMap or
+			    GetCurrentMapIndex() == CGV.Enums.BleakrockIsleMap or
+				GetCurrentMapIndex() == CGV.Enums.GalenMap or
+			    GetCurrentMapIndex() == CGV.Enums.HighIsleMap or
+				GetCurrentMapIndex() == CGV.Enums.ImperialCityMap or
+			    GetCurrentMapIndex() == CGV.Enums.KhenarthisRoostMap or 
+				GetCurrentMapIndex() == CGV.Enums.SolsticeMap then return 2
 			
-		elseif 	GetCurrentMapIndex() == Enums.AzkthzandCavernMap or
-				GetCurrentMapIndex() == Enums.BalFoyenMap or			    
-				GetCurrentMapIndex() == Enums.BangkoraiMap or
-				GetCurrentMapIndex() == Enums.Blackwood or
-				GetCurrentMapIndex() == Enums.ClockworkCityMap or
-				GetCurrentMapIndex() == Enums.ColdharbourMap or
-			    GetCurrentMapIndex() == Enums.CyrodiilMap or
-				GetCurrentMapIndex() == Enums.DeshaanMap or
-				GetCurrentMapIndex() == Enums.EastmarchMap or
-				GetCurrentMapIndex() == Enums.Eyevea or
-				GetCurrentMapIndex() == Enums.GoldCoastMap or
-				GetCurrentMapIndex() == Enums.HewsBaneMap or
-				GetCurrentMapIndex() == Enums.MurkmireMap or
-				GetCurrentMapIndex() == Enums.NorgTzelMap or
-				GetCurrentMapIndex() == Enums.NorthernElsweyrMap or
-				GetCurrentMapIndex() == Enums.SouthernElsweyrMap or
-				GetCurrentMapIndex() == Enums.StonefallsMap or
-				GetCurrentMapIndex() == Enums.StrosMKaiMap or
-				GetCurrentMapIndex() == Enums.TheReachMap or
-				GetCurrentMapIndex() == Enums.WrothgarMap then return 4
+		elseif 	GetCurrentMapIndex() == CGV.Enums.AzkthzandCavernMap or
+				GetCurrentMapIndex() == CGV.Enums.BalFoyenMap or			    
+				GetCurrentMapIndex() == CGV.Enums.BangkoraiMap or
+				GetCurrentMapIndex() == CGV.Enums.Blackwood or
+				GetCurrentMapIndex() == CGV.Enums.ClockworkCityMap or
+				GetCurrentMapIndex() == CGV.Enums.ColdharbourMap or
+			    GetCurrentMapIndex() == CGV.Enums.CyrodiilMap or
+				GetCurrentMapIndex() == CGV.Enums.DeshaanMap or
+				GetCurrentMapIndex() == CGV.Enums.EastmarchMap or
+				GetCurrentMapIndex() == CGV.Enums.Eyevea or
+				GetCurrentMapIndex() == CGV.Enums.GoldCoastMap or
+				GetCurrentMapIndex() == CGV.Enums.HewsBaneMap or
+				GetCurrentMapIndex() == CGV.Enums.MurkmireMap or
+				GetCurrentMapIndex() == CGV.Enums.NorgTzelMap or
+				GetCurrentMapIndex() == CGV.Enums.NorthernElsweyrMap or
+				GetCurrentMapIndex() == CGV.Enums.SouthernElsweyrMap or
+				GetCurrentMapIndex() == CGV.Enums.StonefallsMap or
+				GetCurrentMapIndex() == CGV.Enums.StrosMKaiMap or
+				GetCurrentMapIndex() == CGV.Enums.TheReachMap or
+				GetCurrentMapIndex() == CGV.Enums.WrothgarMap then return 4
 				
-		elseif  GetCurrentMapIndex() == Enums.ApocryphaMap or
-		        GetCurrentMapIndex() == Enums.CraglornMap or
-				GetCurrentMapIndex() == Enums.GlenumbraMap or
-			    GetCurrentMapIndex() == Enums.GrahtwoodMap or
-			    GetCurrentMapIndex() == Enums.GreenshadeMap or
-				GetCurrentMapIndex() == Enums.GreymoorCaverns or
-			    GetCurrentMapIndex() == Enums.ReapersMarchMap or
-				GetCurrentMapIndex() == Enums.RivenspireMap or
-				GetCurrentMapIndex() == Enums.ShadowfenMap or
-				GetCurrentMapIndex() == Enums.VvardenfellMap or
-				GetCurrentMapIndex() == Enums.WestWealdMap then return 6
+		elseif  GetCurrentMapIndex() == CGV.Enums.ApocryphaMap or
+		        GetCurrentMapIndex() == CGV.Enums.CraglornMap or
+				GetCurrentMapIndex() == CGV.Enums.GlenumbraMap or
+			    GetCurrentMapIndex() == CGV.Enums.GrahtwoodMap or
+			    GetCurrentMapIndex() == CGV.Enums.GreenshadeMap or
+				GetCurrentMapIndex() == CGV.Enums.GreymoorCaverns or
+			    GetCurrentMapIndex() == CGV.Enums.ReapersMarchMap or
+				GetCurrentMapIndex() == CGV.Enums.RivenspireMap or
+				GetCurrentMapIndex() == CGV.Enums.ShadowfenMap or
+				GetCurrentMapIndex() == CGV.Enums.VvardenfellMap or
+				GetCurrentMapIndex() == CGV.Enums.WestWealdMap then return 6
 				
-		elseif 	GetCurrentMapIndex() == Enums.AlikrMap or
-				GetCurrentMapIndex() == Enums.ArtaeumMap or
-		        GetCurrentMapIndex() == Enums.AuridonMap or
-		        GetCurrentMapIndex() == Enums.FargraveMap or
-			    GetCurrentMapIndex() == Enums.MalabalTorMap or
-				GetCurrentMapIndex() == Enums.StormhaveMap or
-				GetCurrentMapIndex() == Enums.SummersetMap or
-				GetCurrentMapIndex() == Enums.TelvanniPeninsulaMap or
-				GetCurrentMapIndex() == Enums.TheDeadlandsMap or
-				GetCurrentMapIndex() == Enums.TheRiftMap or
-				GetCurrentMapIndex() == Enums.WesternSkyrimMap then return 8
+		elseif 	GetCurrentMapIndex() == CGV.Enums.AlikrMap or
+				GetCurrentMapIndex() == CGV.Enums.ArtaeumMap or
+		        GetCurrentMapIndex() == CGV.Enums.AuridonMap or
+		        GetCurrentMapIndex() == CGV.Enums.FargraveMap or
+			    GetCurrentMapIndex() == CGV.Enums.MalabalTorMap or
+				GetCurrentMapIndex() == CGV.Enums.StormhaveMap or
+				GetCurrentMapIndex() == CGV.Enums.SummersetMap or
+				GetCurrentMapIndex() == CGV.Enums.TelvanniPeninsulaMap or
+				GetCurrentMapIndex() == CGV.Enums.TheDeadlandsMap or
+				GetCurrentMapIndex() == CGV.Enums.TheRiftMap or
+				GetCurrentMapIndex() == CGV.Enums.WesternSkyrimMap then return 8
 
-		elseif 	GetCurrentMapIndex() == Enums.TelvanniPeninsulaMap then return 10
+		elseif 	GetCurrentMapIndex() == CGV.Enums.TelvanniPeninsulaMap then return 10
 			
 		else return dist or selfdist or 1 -- default value
 		end

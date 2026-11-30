@@ -9,6 +9,8 @@ local OBJECT_STR = "object"
 local ITEM_STR = "item"
 local tinsert, abs, type, pairs, ipairs = table.insert, math.abs, type, pairs, ipairs
 local svdata -- Set at startup
+local npcDataCom, questDataCom, questStepDataCom, objectDataCom
+local questStepData, npcData, objectData, questData, itemData
 
 -- Last ID is stored in here so we know what to assign the next one found to. Quest and Npc are indexed by zone ID
 local allLastUsedIds = {

@@ -10,7 +10,7 @@ local print = CGV.print
 local ui = CGV.UI
 local ToggleButton =  CGV.Class:New("ToggleButton")
 local DEFAULT_SIZE = 12
-local ACCENT_COLOR = (CGV.Theme and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}
+local ACCENT_COLOR = (CGV.Theme and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}
 local BG_COLOR = {.2,.2,.2,1}	-- Copied from SecBackdrop
 local BG_EDGE_COLOR = {0,0,0,1}
 local DEFAULT_FONT_SIZE = 11
@@ -43,7 +43,7 @@ function ToggleButton:New(parent,name)
 
   but.hilitex = CHAIN(ui:Create("Texture",but,name.."_Hili"))
   :SetAllPoints()
-  :SetColor(unpack({HTMLColor("#44444455")}))
+  :SetColor(unpack({CGV.HTMLColor("#44444455")}))
   .__END
 
   -- Button that contains the text so that if you click the text it toggles the box too.

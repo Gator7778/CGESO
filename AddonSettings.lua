@@ -5,7 +5,7 @@
 -- on the same SavedVariables. Guide list / banners / Start Guide stay Home-only.
 -----------------------------------------
 
-local CGV = _G.CGV
+local CGV = CGV
 local tinsert = table.insert
 
 local function Opt(key, fallback)
@@ -293,9 +293,6 @@ end
 
 local function RegisterWithLAM()
   local LAM = _G.LibAddonMenu2
-  if not LAM and _G.LibStub then
-    LAM = _G.LibStub("LibAddonMenu-2.0", true)
-  end
   if not LAM then
     CGV:Debug("&startup LibAddonMenu-2.0 not found; skipping ESO Addon Settings panel")
     return
@@ -481,6 +478,15 @@ local function RegisterWithLAM()
           getFunc = function() return GetNamedOption("skipauxsteps", false) end,
           setFunc = function(v) SetNamedOption("skipauxsteps", v) end,
           default = false,
+          width = "full",
+        },
+        {
+          type = "checkbox",
+          name = Opt("opt_skipahead_summary", "Skip-ahead summary"),
+          tooltip = Opt("opt_skipahead_summary_desc", "Chat summary when auto-skip / catch-up advances several steps. Also /cgv skipahead."),
+          getFunc = function() return GetNamedOption("skipahead_summary", true) end,
+          setFunc = function(v) SetNamedOption("skipahead_summary", v) end,
+          default = true,
           width = "full",
         },
         {

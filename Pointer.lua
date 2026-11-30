@@ -4,7 +4,7 @@ if not CGV then return end
 local GPS = _G.LibGPS3
 assert(GPS, "CGESO requires LibGPS 3.x (LibGPS3). Install/update LibGPS.")
 
-MEMORYSPAM = false
+local MEMORYSPAM = false
 
 local Pointer = {}
 CGV.Pointer = Pointer
@@ -25,7 +25,7 @@ Pointer.nummanual = 0
 Pointer.antphase = 0
 
 Pointer.waypoints = {}
-Astrolabe = {}
+local Astrolabe = {}
 local profile={}
 local unusedMarkers = {}
 
@@ -116,7 +116,7 @@ function Pointer:ResetWaypointerSettings()
 	self:UpdateArrowPosition()
 end
 
-__CLASS = __CLASS or {}
+local __CLASS = __CLASS or {}
 
 
 Pointer.Icons = {
@@ -140,7 +140,10 @@ Pointer.Icons = {
 }
 
 setmetatable(Pointer.Icons,{__index=function(k) return Pointer.Icons[Pointer.Icons.default] end})
-for k,v in pairs(Pointer.Icons) do if type(v)=="table" then __CLASS[v]="PointerIcon_"..k end end
+do
+	local __CLASS = __CLASS
+	for k,v in pairs(Pointer.Icons) do if type(v)=="table" then __CLASS[v]="PointerIcon_"..k end end
+end
 
 -- SPECIAL setwaypoint, optimized for ants
 local icons=Pointer.Icons
@@ -260,6 +263,7 @@ function Pointer:ClearWaypoints (waytype)
 end
 
 function Pointer:RemoveWaypoint(waypoint)
+	local __CLASS = __CLASS
 	local wayn
 	if type(waypoint)=="number" then  wayn=waypoint  waypoint=self.waypoints[wayn]  end
 	if not waypoint then return end -- let's just play nice --assert(waypoint,"Waypoint not found")
@@ -295,6 +299,7 @@ function Pointer:HideArrow()
 end
 
 function Pointer:ShowArrow(waypoint)
+	local __CLASS = __CLASS
 	self.initialdist = nil
 	if not waypoint then return self:HideArrow() end
 	assert(__CLASS[waypoint]=="Waypoint")
@@ -332,6 +337,7 @@ function Pointer:MakeMarkerFrames(marker,type)
 end
 
 function Pointer:GetUnusedMarker()
+	local __CLASS = __CLASS
 	local marker = next(unusedMarkers)
 	if marker then
 		unusedMarkers[marker]=nil
@@ -749,40 +755,29 @@ function Pointer.ArrowFrame_OnUpdate_Common(self,elapsed)
 
 		--[[ angle ]]--
 
-		if false and waypoint.actionicon then
+		angle = Pointer:GetDirectionToWaypoint(waypoint)
 
-			if waypoint.actionicon=="upstairs" then ArrowFrame:ShowStairs(true)
-			elseif waypoint.actionicon=="downstairs" then ArrowFrame:ShowStairs(false)
-			end
-			showstairs = true  -- after all!
-
+		if not angle or errortxt=="far" then
+			angle = (GetGameTimeMilliseconds()/500)%6.283
 		else
-
-			angle = Pointer:GetDirectionToWaypoint(waypoint)
-
-			if not angle or errortxt=="far" then
-				angle = (GetGameTimeMilliseconds()/500)%6.283
-			else
-				angle = angle - playerangle
-			end
-			while angle<0 do angle=angle+6.28319 end
-
-			if profile.arrowsmooth and self.CurrentArrowSkin and self.CurrentArrowSkin.features.smooth then
-				local dif = angle-oldangle
-				if dif > 0.001 or dif < 0.001 then
-					while dif > 3.14159 do dif = dif-6.28319 end
-					while dif < -3.14159 do dif = dif+6.28319 end
-
-					angle = angle - dif / (1 + elapsed * 20) --speed!
-					while angle > 6.28319 do angle = angle - 6.28319 end
-					while angle < 0 do angle = angle + 6.28319 end
-				end
-				oldangle=angle
-			end
-
-			ArrowFrame:ShowTraveling(elapsed,angle,dist)
-
+			angle = angle - playerangle
 		end
+		while angle<0 do angle=angle+6.28319 end
+
+		if profile.arrowsmooth and self.CurrentArrowSkin and self.CurrentArrowSkin.features.smooth then
+			local dif = angle-oldangle
+			if dif > 0.001 or dif < 0.001 then
+				while dif > 3.14159 do dif = dif-6.28319 end
+				while dif < -3.14159 do dif = dif+6.28319 end
+
+				angle = angle - dif / (1 + elapsed * 20) --speed!
+				while angle > 6.28319 do angle = angle - 6.28319 end
+				while angle < 0 do angle = angle + 6.28319 end
+			end
+			oldangle=angle
+		end
+
+		ArrowFrame:ShowTraveling(elapsed,angle,dist)
 	end
 
 
@@ -1456,8 +1451,9 @@ end
 -- ESO MAPLOCATIONS-BASED POINTERS ARE SO COOL.  ~sinus
 
 -- THESE ARE GLOBAL OVERRIDES! AT LEAST ONE BREAKS THE UI: _GetPOIMapInfo_ORIG_CGV AND function GetPOIMapInfo
-_GetNumMapLocations = GetNumMapLocations
+local _GetNumMapLocations = GetNumMapLocations
 function GetNumMapLocations()
+	local _GetNumMapLocations = _GetNumMapLocations
 	local num=_GetNumMapLocations()
 	local localways=0
 	for wi,way in ipairs(Pointer.waypoints) do
@@ -1473,13 +1469,15 @@ function GetNumMapLocations()
 	end
 end
 
-_GetMapLocation = GetMapLocation
-function GetMapLocation(num)
+local _GetMapLocation = GetMapLocation
+local function GetMapLocation(num)
 end
 
-_IsMapLocationVisible = IsMapLocationVisible
+local _IsMapLocationVisible = IsMapLocationVisible
 local localways__={}
 function IsMapLocationVisible(num)
+	local _GetNumMapLocations = _GetNumMapLocations
+	local _IsMapLocationVisible = _IsMapLocationVisible
 	local normal_num = _GetNumMapLocations()
 	if num<=normal_num then
 		return _IsMapLocationVisible(num)
@@ -1498,8 +1496,10 @@ function IsMapLocationVisible(num)
 	end
 end
 
-_GetMapLocationIcon = GetMapLocationIcon
+local _GetMapLocationIcon = GetMapLocationIcon
 function GetMapLocationIcon(num)
+	local _GetNumMapLocations = _GetNumMapLocations
+	local _GetMapLocationIcon = _GetMapLocationIcon
 	local normal_num = _GetNumMapLocations()
 	if num<=normal_num then
 		local a,b,c = _GetMapLocationIcon(num)
@@ -1522,8 +1522,10 @@ function GetMapLocationIcon(num)
 	end
 end
 
-_GetMapLocationTooltipHeader = GetMapLocationTooltipHeader
+local _GetMapLocationTooltipHeader = GetMapLocationTooltipHeader
 function GetMapLocationTooltipHeader(num)
+	local _GetNumMapLocations = _GetNumMapLocations
+	local _GetMapLocationTooltipHeader = _GetMapLocationTooltipHeader
 	local normal_num = _GetNumMapLocations()
 	if num<=normal_num then
 		local a = _GetMapLocationTooltipHeader(num)
@@ -1545,8 +1547,10 @@ function GetMapLocationTooltipHeader(num)
 	end
 end
 
-_GetNumMapLocationTooltipLines = GetNumMapLocationTooltipLines
+local _GetNumMapLocationTooltipLines = GetNumMapLocationTooltipLines
 function GetNumMapLocationTooltipLines(num)
+	local _GetNumMapLocations = _GetNumMapLocations
+	local _GetNumMapLocationTooltipLines = _GetNumMapLocationTooltipLines
 	local normal_num = _GetNumMapLocations()
 	if num<=normal_num then
 		return _GetNumMapLocationTooltipLines(num)
@@ -1555,8 +1559,10 @@ function GetNumMapLocationTooltipLines(num)
 	end
 end
 
-_GetMapLocationTooltipLineInfo = GetMapLocationTooltipLineInfo
+local _GetMapLocationTooltipLineInfo = GetMapLocationTooltipLineInfo
 function GetMapLocationTooltipLineInfo(num,line)
+	local _GetNumMapLocations = _GetNumMapLocations
+	local _GetMapLocationTooltipLineInfo = _GetMapLocationTooltipLineInfo
 	local normal_num = _GetNumMapLocations()
 	if num<=normal_num then
 		return _GetMapLocationTooltipLineInfo(num,line)
@@ -1569,8 +1575,9 @@ function Pointer:Debug(msg,...)
 	CGV:Debug("&_SUB &pointer ".. msg, ...)
 end
 
-_GetFastTravelNodeInfo_ORIG_CGV = GetFastTravelNodeInfo
+local _GetFastTravelNodeInfo_ORIG_CGV = GetFastTravelNodeInfo
 function GetFastTravelNodeInfo(index,truthful)
+	local _GetFastTravelNodeInfo_ORIG_CGV = _GetFastTravelNodeInfo_ORIG_CGV
 	if truthful
 	  then return _GetFastTravelNodeInfo_ORIG_CGV(index) end
 	local known,name,x,y,icon,glowIcon,typ,_1,_2,_3 = _GetFastTravelNodeInfo_ORIG_CGV(index)

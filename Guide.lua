@@ -6,7 +6,7 @@ local CGV = _G.CGV
 local GuideProto = {}
 local Guide = CGV.Class:New("Guide")
 local Guide_mt = { __index=Guide }
-local tinsert,_,_,min,max,floor,type,_,ipairs,_ = table.insert,table.remove,table.sort,math.min,math.max,math.floor,type,pairs,ipairs,_G.class
+local tinsert,_,_,min,max,floor,type,_,ipairs,_ = table.insert,table.remove,table.sort,math.min,math.max,math.floor,type,pairs,ipairs,CGV.class
 local L = CGV.L
 local Utils = CGV.Utils
 

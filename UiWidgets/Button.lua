@@ -11,14 +11,14 @@ local SecButton = CGV.Class:New("SecButton")
 local InvisButton = CGV.Class:New("InvisButton")
 local DEFAULT_WIDTH = 80
 local DEFAULT_HEIGHT = 20
-local butColor = {HTMLColor("#333333ff")}
-local butHLColor = {HTMLColor("#444444ff")}
+local butColor = {CGV.HTMLColor("#333333ff")}
+local butHLColor = {CGV.HTMLColor("#444444ff")}
 
 local function AccentFill()
   if CGV.Theme and CGV.Theme.AccentTable then
     return CGV.Theme.AccentTable()
   end
-  return {HTMLColor("#F55D07ff")}
+  return {CGV.HTMLColor("#F55D07ff")}
 end
 
 local function AccentHover()

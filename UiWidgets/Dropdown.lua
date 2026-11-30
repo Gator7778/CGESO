@@ -30,6 +30,7 @@
 -----------------------------------------
 
 local CGV = _G.CGV
+local class = CGV.class
 local tinsert,tremove,sort,cginherits,min,max,floor,type,pairs,ipairs,unpack = table.insert,table.remove,table.sort,table.cginherits,math.min,math.max,math.floor,type,pairs,ipairs,unpack
 local CHAIN = CGV.Utils.ChainCall
 local print = CGV.print
@@ -52,7 +53,7 @@ local ITEM_BOX_PADDING = 3
 
 local SECBACKDROP_CENTER_COLOR = {.2,.2,.2,1}
 
-local ACCENT_COLOR = (CGV.Theme and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}
+local ACCENT_COLOR = (CGV.Theme and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}
 local ITEM_BG_COLOR = {.3,.3,.3,1}
 
 -----------------------------------------

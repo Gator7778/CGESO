@@ -25,9 +25,9 @@ local print = CGV.print
 local ui = CGV.UI
 local Tabs =  CGV.Class:New("Tabs")	-- Multiple tabs and their handlers
 local Tab =  CGV.Class:New("Tab")	-- A single tab
-local TabDefaultColor = {HTMLColor("#666666ff")}
+local TabDefaultColor = {CGV.HTMLColor("#666666ff")}
 -- Selected tab uses brand accent (body text stays white elsewhere)
-local TabSelectedColor = (CGV.Theme and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}
+local TabSelectedColor = (CGV.Theme and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}
 
 -----------------------------------------
 -- LOAD TIME SETUP

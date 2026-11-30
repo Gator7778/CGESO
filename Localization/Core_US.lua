@@ -9,7 +9,8 @@
 -----------------------------------------
 
 local type,pairs,ipairs = type,pairs,ipairs
-local GuideViewer = _G.GuideViewer
+local CGV = _G.CGV
+local GuideViewer = CGV.GuideViewer
 local COLOR_TIP_MOUSE = "|cddff00"
 local plurals = {
 	Ballista = "Ballistae",
@@ -130,6 +131,59 @@ GuideViewer("Main", "enUS", function() local f = {
 			['frame_guide_maxlevel'] = "Max level reached!",
 			['frame_guide_complete'] = "Guide complete!",
 			['frame_guide_progress'] = "Guide progress: %d%%",
+
+			-- /cgv why
+			['msg_why_no_step'] = "No current step — load a guide first.",
+			['msg_why_complete'] = "Step %s looks complete — it should advance shortly.",
+			['msg_why_header'] = "Step %s still waiting:",
+			['msg_why_no_incomplete'] = "No incomplete goals found — check requirements (|only) or try /reloadui.",
+			['msg_why_arrival'] = "wayshrine/pad arrival (FastTravel or stand on named pad)",
+			['msg_why_boat'] = "boat/ship Use, Travel, or Board interact",
+			['msg_why_paired_map'] = "paired Open Map — waits for Travel arrival (never greens first)",
+			['msg_why_paired_use'] = "paired Use wayshrine — waits for Travel arrival (never greens first)",
+			['msg_why_open_map'] = "open that zone map",
+			['msg_why_door'] = "door/portal Open, Enter, or Use interact",
+			['msg_why_unlock'] = "Unlock interact (stays orange through pick)",
+			['msg_why_talk'] = "finish dialogue with that NPC (CHATTER_END) or live |q",
+			['msg_talk_finish_diag'] = "CGESO Talk finished: %s via %s",
+			['msg_why_hide'] = "enter hideyhole / leave after arm",
+			['msg_why_kill'] = "named kill for this step",
+			['msg_why_kill_multi'] = "multi-kill step — %d/%d required kills done (waits for every Kill)",
+			['msg_snap_help1'] = "/cgv snapshot save Legacy — overwrite CGESO-snapshots/guides/Legacy",
+			['msg_snap_help2'] = "/cgv snapshot save Legacy MainQuestsOnly — overwrite each guide folder",
+			['msg_snap_help3'] = "/cgv snapshot save all — overwrite every guides/<Name> folder",
+			['msg_snap_help4'] = "/cgv snapshot list — list guides/<Name> folders and last-saved time",
+			['msg_snap_help5'] = "/cgv snapshot restore Legacy — explicit restore from guides/Legacy only",
+			['msg_snap_help6'] = "Say that command in Cursor chat (self-hosted) — ESO cannot write those folders.",
+			['msg_snap_ask_save'] = "Ask Cursor: /cgv snapshot save %s",
+			['msg_snap_ask_list'] = "Ask Cursor: /cgv snapshot list",
+			['msg_snap_ask_restore'] = "Ask Cursor explicitly: /cgv snapshot restore %s",
+			['msg_snap_restore_need'] = "Restore needs a guide name. Example: /cgv snapshot restore Legacy",
+			['msg_snap_unknown'] = "Unknown snapshot action. Try /cgv snapshot help",
+			['msg_progress_none'] = "No guide loaded. /cgv progress or /cgv progress <name>",
+			['msg_progress_no_guide'] = "No guide matching \"%s\".",
+			['msg_progress_line'] = "Progress — %s: %d%% (step %s/%s)",
+			['msg_progress_done'] = "This guide looks complete.",
+			['msg_skipahead_toggle'] = "Skip-ahead summary is now %s (also Home / Esc Addons).",
+			['msg_skipahead_summary'] = "Skip-ahead: advanced %d step(s) (%s → %s)%s",
+			['msg_skipahead_jump'] = "Skip-ahead jump: %s → %s (%s)%s",
+			['msg_why_opt_q'] = "|opt journal hint complete or vanish",
+			['msg_why_future'] = "|future — quest/condition not ready yet (or wait for interact)",
+			['msg_why_journal'] = "journal |q condition",
+			['msg_why_goto'] = "reach waypoint / goto",
+			['msg_why_wayshrine'] = "discover / stand on that wayshrine",
+			['msg_why_unknown'] = "unknown / other completion rule",
+
+			-- Creator guide linter (/cgv creator)
+			['msg_lint_no_guide'] = "Creator lint: load a parsed guide first.",
+			['msg_lint_clean'] = "Creator lint: %s — no odd shapes flagged.",
+			['msg_lint_header'] = "Creator lint: %s — %d note(s) (report only, guides not edited):",
+			['msg_lint_line'] = "  step %d: %s",
+			['msg_lint_more'] = "  …and %d more.",
+			['msg_lint_opt_no_q'] = "|opt without |q hint — optional journal vanish will not apply",
+			['msg_lint_use_travel_no_map'] = "Use + Travel pair with no Open Map (Use stays optional; Travel owns arrival)",
+			['msg_lint_unlock_not_door'] = "Unlock line is not door-class — will not arm/finish like Open Door",
+			['msg_lint_boat_as_travel'] = "boat/ship Travel looks misclassified as wayshrine Travel — check wording",
 
 			-- GUIDE MESSAGES
 			['guide_level_req'] = "Level %s or higher is required.",
@@ -283,6 +337,8 @@ GuideViewer("Option", "enUS", function() local f = {
 			["opt_skipimpossible_desc"] = "Automatically advance past steps that cannot be completed (for example wrong faction or hidden goals).",
 			["opt_skipauxsteps"] = "Skip auxiliary travel steps",
 			["opt_skipauxsteps_desc"] = "Skip tip/text fluff when the next real objective is already done or impossible. Never skips blue beacon / “reach next marker” (goto) travel. Off by default.",
+			["opt_skipahead_summary"] = "Skip-ahead summary",
+			["opt_skipahead_summary_desc"] = "Print a short chat summary when auto-skip advances several steps mid-guide (not on reload/login). Also /cgv skipahead.",
 
 			["opt_qol"] = "Quality of Life",
 			["opt_stuckstep"] = "Stuck-step detector",
@@ -546,70 +602,6 @@ GuideViewer("Specials", "enUS", function() return {
 					end
 				end
 			end,
-
-			['contract_mobs'] = function(mobs)
-
-				if not mobs[1].name and type(mobs) == "table" then
-					local l = mobs
-					mobs = {}
-					for i = 1,#l do
-						mobs[i] = { name = l[i] }
-					end
-				end
-
-				if mobs[1].name:match("^Echo of") then return nil end
-
-				local common,lastcommon,all
-				for i = 1,5 do
-					common = mobs[1].name:match("^([%a']+" .. (" [%a']+"):rep(i-1) .. ")")
-					if not common then break end
-					all = true
-					for m = 2,#mobs do
-						if mobs[m].name:find(common) ~=1 then
-							all = false
-							break
-						end
-					end
-					if all then
-						lastcommon = common
-					else
-						break
-					end
-				end
-
-				if lastcommon then
-					return GuideViewer("Specials")['contract_mobs_start'](lastcommon)
-				end
-
-				-- start failed? let's try end.
-				lastcommon = nil
-				for i = 1,5 do
-					common = mobs[1].name:match("([%a']+" .. (" [%a']+"):rep(i-1) .. ")$")
-					if not common then break end
-					all = true
-					for m = 2,#mobs do
-						if mobs[m].name:sub(-#common) ~= common then
-							all = false
-							break
-						end
-					end
-					if all then
-						lastcommon = common
-					else
-						break
-					end
-				end
-
-				if lastcommon then
-					return GuideViewer("Specials")['contract_mobs_end'](lastcommon)
-				end
-
-				--else
-				return nil
-			end,
-
-			['contract_mobs_start'] = function(s) return s.." mobs" end,
-			['contract_mobs_end'] = function(s) return GuideViewer("Specials")['plural'](s) end,
 } end)
 
 

@@ -2,10 +2,13 @@
 -- LOCALIZED GLOBAL VARIABLES
 -----------------------------------------
 
-assert(not CGV, "Two CGV loaded.")
+local existingCGV = _G.CGV
+assert(not existingCGV or existingCGV._fromLocalization, "Two CGV loaded.")
 local tinsert, tremove, sort, min, max, floor, type, pairs, ipairs = table.insert, table.remove, table.sort, math.min, math.max, math.floor, type, pairs, ipairs
 local GetGameTimeMilliseconds = GetGameTimeMilliseconds
-local CGV = {}
+local CGV = existingCGV or {}
+_G.CGV = CGV
+CGV._fromLocalization = nil
 CGV.print = function(...)
   local s = {...}
   local st = ""
@@ -20,8 +23,8 @@ CGV.inits = {}
 
 CGV.DIR = "CGESO"
 
-CGV.L = GuideViewer("Main")
-CGV.O = GuideViewer("Option")
+CGV.L = CGV.GuideViewer("Main")
+CGV.O = CGV.GuideViewer("Option")
 
 local print = CGV.print
 local L = CGV.L
@@ -41,12 +44,6 @@ CGV.PRELOG = {}
 
 CGV.EM = EVENT_MANAGER
 CGV.WM = WINDOW_MANAGER
-
------------------------------------------
--- LOAD TIME SETUP
------------------------------------------
-
--- LAT:Embed(CGV)-- Embed AceTimer into CGV
 
 -----------------------------------------
 -- STARTUP

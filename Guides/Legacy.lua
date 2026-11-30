@@ -15,12 +15,12 @@ talk The Hooded Figure |q Soul Shriven in Coldharbour/Talk to the Hooded Figure 
 |only Aldmeri Dominion
 step
 goto 59.70,68.01
-'Open _The Interim Suitor_ |q Soul Shriven in Coldharbour/Talk to the Benefactor
+'Open _The Interim Suitor_ |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Aldmeri Dominion
 step
 goto 60.96,67.81
 |tip Go downstairs in the ship.
-talk The Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor
+talk The Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Aldmeri Dominion
 step
 |tip Skip to next 4 steps if you chose Intro on character creation menu.
@@ -29,27 +29,23 @@ step
 |only Daggerfall Covenant
 step
 goto daggerfall_base 48.59,21.51
-talk Hooded Figure |q Soul Shriven in Coldharbour/Talk to the Hooded Figure
+talk Hooded Figure |q Soul Shriven in Coldharbour/Talk to the Hooded Figure |future
 |only Daggerfall Covenant
 step
-goto 57.80,32.91 |q Soul Shriven in Coldharbour/Talk to the Benefactor
+goto 57.80,32.91 |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Daggerfall Covenant
 step
-goto 57.06,58.32 |q Soul Shriven in Coldharbour/Talk to the Benefactor
+goto 57.06,58.32 |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Daggerfall Covenant
 step
 goto 68.91,60.61
 |tip Inside Patheirry House
-talk Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor
+talk Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Daggerfall Covenant
 step
 'Open
 |tip Skip to next 4 steps if you chose Intro on character creation menu.
-<<<<<<< Updated upstream
 'Open _Stonesfalls_ Map
-=======
-'Open _Stonefalls_ Map
->>>>>>> Stashed changes
 'Travel to _Davon's Watch_ |q Soul Shriven in Coldharbour |future
 |only Ebonheart Pact
 step
@@ -57,15 +53,15 @@ goto davonswatch_base 56.25,76.25
 talk Hooded Figure |q Soul Shriven in Coldharbour/Talk to the Hooded Figure |future
 |only Ebonheart Pact
 step
-goto 48.72,72.08 |q Soul Shriven in Coldharbour/Talk to the Benefactor
+goto 48.72,72.08 |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Ebonheart Pact
 step
-goto 50.57,64.87 |q Soul Shriven in Coldharbour/Talk to the Benefactor
+goto 50.57,64.87 |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Ebonheart Pact
 step
 goto 58.59,66.17
 |tip Inside Sadreno House.
-talk Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor
+talk Benefactor |q Soul Shriven in Coldharbour/Talk to the Benefactor |future
 |only Ebonheart Pact
 step
 goto wailingprison1_base 14.56,32.85
@@ -224,7 +220,6 @@ step
 step
 goto khenarthisroost_base 55.73,75.57
 'Open _Eagle's Strand_ |q Storm on the Horizon |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 60.23,66.49
@@ -238,7 +233,6 @@ goto 59.43,57.56 |q Storm on the Horizon/Talk to the Boatswain
 step
 goto 73.43,59.01
 talk Sugar Claws |q Storm on the Horizon/Talk to the Boatswain |future
-|tip Manually skip to the next step.
 |only not Aldmeri Dominion
 step
 goto khenarthisroost_base 55.69,76.73
@@ -260,7 +254,6 @@ step
 goto 58.90,80.96
 |tip Go upstairs to the top of the tower.
 'Use _Skyshard_ |q Storm on the Horizon/Talk to Ealcil
-|tip Manually skip to the next step.
 step
 goto 58.33,77.57
 |tip Drop down carefully.
@@ -285,7 +278,6 @@ accept The Family Business
 step
 goto 64.31,68.88
 talk Officer Lorin |q The Family Business/Talk to Officer Lorin |future
-|tip Manually skip to the next step.
 step
 goto 66.21,73.17
 |tip Inside hut.
@@ -311,21 +303,18 @@ accept Tears of the Two Moons
 step
 goto 68.24,57.83
 'Use _Skyshard_ |q Tears of the Two Moons/Enter the Temple Courtyard
-|tip Manually skip to the next step.
 step
 goto 70.53,55.95
 talk Skeleton |q Tears of the Two Moons/Talk to the Skeleton |future
 step
 goto 74.62,61.41
 'Examine _Spider Ward_ |q Tears of the Two Moons/Disrupt the Temple Wards
-|tip Manually skip to the next step.
 step
 goto 74.57,50.46
 'Examine _Scorpion Ward_ |q Tears of the Two Moons/Disrupt the Temple Wards
 step
 goto 76.74,54.20
 'Open _Catacombs_ |q Tears of the Two Moons/Enter the Temple Catacombs
-|tip Manually skip to the next step.
 step
 goto templeofthemourningspring_base 19.73,50.80
 'Activate _New Moons Stone_
@@ -338,7 +327,6 @@ talk Gathwen |q Tears of the Two Moons/Talk to Gathwen
 step
 goto 24.14,50.77
 'Open _Central Ruins_ |q Tears of the Two Moons/Find Rurelion
-|tip Manually skip to the next step.
 step
 goto khenarthisroost_base 77.41,56.02
 talk Rurelion |q Tears of the Two Moons/Find Rurelion
@@ -351,7 +339,6 @@ goto 77.60,55.94 |q Tears of the Two Moons/Confront Uldor
 step
 goto 80.22,55.99
 'Open _Great Hall_ |q Tears of the Two Moons/Confront Uldor
-|tip Manually skip to the next step.
 step
 goto templeofthemourningspring_base 65.22,48.74
 'Confront _Uldor_ |q Tears of the Two Moons/Confront Uldor
@@ -372,7 +359,6 @@ talk Gathwen |q Tears of the Two Moons/Let Uldor Claim Gathwen |or
 step
 goto 71.24,48.86
 'Open _Uldor's Tomb_ |q Tears of the Two Moons/Seal Uldor's Tomb
-|tip Manually skip to the next step.
 step
 goto 80.86,39.55
 |tip Watch the dialogue
@@ -398,7 +384,6 @@ turnin Tears of the Two Moons
 step
 goto 65.57,48.88
 'Use _Portal_ |q Moon-Sugar Medicament |future
-|tip Manually skip to the next step.
 step
 goto khenarthisroost_base 70.12,49.50 |q Moon-Sugar Medicament |future
 step
@@ -418,7 +403,6 @@ talk Khari |q Moon-Sugar Medicament/Rescue Khari
 step
 goto 74.17,57.49
 'Open _Chest_ |q Moon-Sugar Medicament/Enter Hazak's Lair
-|tip Manually skip to the next step.
 step
 goto 64.56,69.25
 'Open _Hazak's Lair_ |q Moon-Sugar Medicament/Enter Hazak's Lair
@@ -428,15 +412,12 @@ kill Hazak |q Moon-Sugar Medicament/Kill Hazak
 step
 goto 64.56,69.25
 'Open _Hazak's Lair_ |q Moon-Sugar Medicament/Return to Zulana
-|tip Manually skip to the next step.
 step
 goto khenarthisroost_base 71.27,39.27 |q Moon-Sugar Medicament/Return to Zulana
 step
 goto 69.29,40.39
 talk Zulana
 turnin Moon-Sugar Medicament
-step
-goto 58.10,56.71 |q Dark Knowledge/Collect Ritual of Resonance
 step
 goto 52.56,56.35
 'Examine _Ritual of Resonance_ |q Dark Knowledge/Collect Ritual of Resonance
@@ -448,7 +429,6 @@ step
 goto 53.75,70.02
 |tip Behind the building.
 'Use _Skyshard_ |q A Pinch of Sugar |future
-|tip Manually skip to the next step.
 step
 goto 45.43,65.72
 talk Juranda-ra
@@ -538,7 +518,6 @@ talk Mastengwe |q Cast Adrift/Talk to Mastengwe
 step
 goto 16.39,55.53
 'Use _Skyshard_ |q Cast Adrift/Take Lodestone from Sea Vipers
-|tip Manually skip to the next step.
 step
 goto 17.04,53.88
 kill Sea Viper enemies
@@ -581,7 +560,6 @@ accept The Root of the Problem
 step
 goto 28.03,36.47
 'Use _Skyshard_ |q The Root of the Problem/Enter the Cave
-|tip Manually skip to the next step.
 step
 goto themangroves_base 20.71,44.69
 talk Naarwe |q The Root of the Problem/Talk to Naarwe |future
@@ -604,9 +582,7 @@ turnin The Root of the Problem
 step
 goto 30.88,32.79 |q Storm on the Horizon/Go to Mistral
 step
-goto 33.92,37.02 |q Storm on the Horizon/Go to Mistral
-step
-goto 31.42,48.23 |q Storm on the Horizon/Go to Mistral
+goto 33.91,39.99 |q Storm on the Horizon/Go to Mistral
 step
 goto 44.64,52.87 |q Storm on the Horizon/Go to Mistral
 step
@@ -624,7 +600,6 @@ accept The Perils of Diplomacy
 step
 goto 48.92,32.73
 talk Vicereeve Pelidil |q The Perils of Diplomacy/Talk to the Silvenar
-|tip Manually skip to the next step.
 step
 goto 48.67,25.88
 |tip Inside the big building.
@@ -635,7 +610,6 @@ talk Harrani |q The Perils of Diplomacy/Talk to Harrani
 step
 goto 46.01,28.04
 talk Ulondil |q The Perils of Diplomacy/Investigate the Chancery
-|tip Manually skip to the next step.
 step
 goto 48.68,25.68
 talk The Silvenar |q The Perils of Diplomacy/Investigate the Chancery
@@ -649,12 +623,10 @@ step
 goto 15.25,34.45
 |tip Behind the building.
 'Use _Skyshard_ |q The Perils of Diplomacy/Sneak into the Maormer Embassy's Private Quarters
-|tip Manually skip to the next step.
 step
 goto 18.23,38.47
 |tip Enter the building and go upstairs inside the building.
 talk Warden |q The Perils of Diplomacy/Sneak into the Maormer Embassy's Private Quarters
-|tip Manually skip to the next step.
 step
 goto 18.32,41.84
 'Examine _Your Silver Fur_ |lorebook Your Silver Fur/3/6/46
@@ -662,12 +634,10 @@ step
 goto 19.79,38.83
 |tip Go downstairs.
 'Use _Inkwell and Blank Paper_ |q The Perils of Diplomacy/Sneak into the Maormer Embassy's Private Quarters
-|tip Manually skip to the next step.
 step
 goto 18.23,38.47
 |tip Go upstairs.
 talk Warden |q The Perils of Diplomacy/Sneak into the Maormer Embassy's Private Quarters
-|tip Manually skip to the next step.
 step
 goto 17.81,38.71
 'Open _Private Quarters_ |q The Perils of Diplomacy/Sneak into the Maormer Embassy's Private Quarters
@@ -698,7 +668,6 @@ step
 goto 61.78,42.14
 |tip Go upstairs in this building.
 'Hide _Hiding Spot_ |q The Perils of Diplomacy/Stake Out the Warehouse
-|tip Manually skip to the next step.
 step
 goto 60.26,40.22
 'Take _Unwelcome Visitors_ |lorebook Unwelcome Visitors/3/11/37
@@ -710,7 +679,6 @@ step
 goto 74.97,58.91
 talk Captain Irinwe |q The Perils of Diplomacy/Continue Harrani's Investigation in Mistral
 |tip Bribe her.
-|tip Manually skip to the next step.
 step
 goto 72.37,63.80
 |tip Go downstairs inside the ship.
@@ -760,7 +728,6 @@ talk Commander Karinith |q The Tempest Unleashed/Talk to Commander Karinith
 step
 goto 77.19,36.38
 talk Calpion |q The Tempest Unleashed/Direct Survivors to Safety
-|tip Manually skip to the next step.
 step
 goto 79.07,33.85
 talk Berantin |q The Tempest Unleashed/Direct Survivors to Safety
@@ -823,7 +790,6 @@ talk Ealcil |q The Tempest Unleashed/Talk to Ealcil's Psijic Projection
 step
 goto 63.82,12.66
 'Open _Cat's Eye Quay_ |q The Tempest Unleashed/Disrupt Nor'Easter Horn
-|tip Manually skip to the next step.
 step
 goto khenarthisroost_base 55.60,22.56
 'Use _Nor'Easter Horn_ |q The Tempest Unleashed/Disrupt Nor'Easter Horn
@@ -858,9 +824,7 @@ talk The Prophet |q The Harborage/Talk to the Prophet
 step
 goto 60.21,66.53
 'If your are level 10 or higher use _Cyrodiil Introduction Guide_ Healing spell and 30% gallop mount speed _Assault War/Alliance Skill Line._ |q Welcome to Cyrodiil |future
-'Click _Here_ for Cyrodiil Tutorial Guide |confirm |nextreload LEVELING\\Cyrodiil Tutorial
 |tip If your not Level 10 once your are level it is recommended.
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 54.08,51.08
@@ -919,7 +883,6 @@ goto 53.94,47.31 |q A Hostile Situation/Get Past the Manor Guards |tip Open Cell
 step
 goto 51.22,47.34
 'Climb _Guard Tower_ |q A Hostile Situation/Get Past the Manor Guards
-|tip Manually skip to the next step.
 step
 goto 52.84,45.81 |q A Hostile Situation/Get Past the Manor Guards
 step
@@ -941,12 +904,10 @@ talk Balithil |q Unaccounted Crew/.*Find Captain Erronfaire's Crew.* |count 2
 step
 goto 24.88,60.92
 talk Eshaba |q A Hostile Situation/Get Past the Manor Guards
-|tip Manually skip to the next step.
 step
 goto 24.88,60.92
 |tip Equip Vulkhel Guard Marine Disguise.
 'Use _Merchant Chest_ |q A Hostile Situation/Get Past the Manor Guards
-|tip Manually skip to the next step.
 step
 goto 14.98,62.63
 |tip She's upstairs. and outside near the building.
@@ -962,11 +923,6 @@ step
 goto 13.13,60.01
 talk Aicessar
 accept Aicessar's Invitation
-turnin Aicessar's Invitation
-|only Aldmeri Dominion
-step
-'Learn _Intimidating Presence_ Skill |q Long Lost Lore |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 8.43,59.12
@@ -974,15 +930,13 @@ talk Guildmaster Sees-All-Colors
 accept Anchors from the Harbour
 |only Aldmeri Dominion
 step
+'Learn _Intimidating Presence_ Skill |q Long Lost Lore |future
+|only Aldmeri Dominion
+step
 goto 22.93,51.51
 |tip She's inside the Mages Guild.
 talk Curinure
 accept Curinure's Invitation
-turnin Curinure's Invitation
-|only Aldmeri Dominion
-step
-'Learn _Persuasive Will_ Skill |q Unaccounted Crew/Find Degail
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 19.48,49.37
@@ -990,9 +944,11 @@ talk Valaste
 accept Long Lost Lore
 |only Aldmeri Dominion
 step
+'Learn _Persuasive Will_ Skill |q Unaccounted Crew/Find Degail
+|only Aldmeri Dominion
+step
 goto 23.01,53.25
 'Open _Vulkhel Guard_ |q Unaccounted Crew/Find Degail
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 15.49,52.47 |q Unaccounted Crew/Find Degail
@@ -1013,7 +969,6 @@ goto 39.16,44.13
 step
 goto 39.40,49.77
 'Open _Temple of Auri-El_ |q A Hostile Situation/Enter the Temple |future
-|tip Manually skip to the next step.
 step
 goto 39.36,55.30
 |tip Watch the dialogue.
@@ -1025,9 +980,8 @@ turnin A Hostile Situation
 accept To Tanzelwil
 step
 goto 39.49,40.43
-|tip Located upstairs, on the exterior balcony.
+|tip It's upstairs on the balcony of the Manor House.
 'Use _Skyshard_ |q Silsailen Rescue |future
-|tip Manually skip to the next step.
 step
 goto 46.79,44.88 |q Silsailen Rescue |future
 step
@@ -1049,7 +1003,6 @@ goto 88.80,60.05 |q The Harborage/Find the Harborage
 step
 goto auridon_base 69.66,92.87
 'Open _The Harborage_ |q The Harborage/Find the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.13,36.29
@@ -1102,7 +1055,6 @@ goto 26.45,24.58 |q Anchors from the Harbour/Find Merric and Aelif
 step
 goto 28.35,77.76
 'Open _Auridon_ |q Anchors from the Harbour/Find Merric and Aelif
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 70.19,89.60
@@ -1134,7 +1086,6 @@ goto auridon_base 59.30,84.91
 step
 goto 58.10,85.47
 'Open _Del's Claim_ |q Repentant Son |future
-|tip Manually skip to the next step.
 step
 goto delsclaim_base 39.66,66.72 |q Repentant Son |future
 step
@@ -1144,7 +1095,6 @@ goto 24.28,34.32 |q Repentant Son |future
 step
 goto 31.45,21.81
 'Use _Skyshard_ |q Repentant Son |future
-|tip Manually skip to the next step.
 step
 goto 40.96,10.77 |q Repentant Son |future
 step
@@ -1152,7 +1102,6 @@ goto 53.67,21.86 |q Repentant Son |future
 step
 goto 80.23,16.64
 kill Polinus |q Repentant Son |future
-|tip Manually skip to the next step.
 step
 goto 60.90,50.49
 'Read _Bloody Journal_
@@ -1160,7 +1109,6 @@ accept Repentant Son
 step
 goto 16.85,89.26
 'Open _Auridon_ |q Silsailen Rescue/Talk to Elenwen
-|tip Manually skip to the next step.
 step
 goto auridon_base 62.39,81.25
 talk Elenwen |q Silsailen Rescue/Talk to Elenwen
@@ -1170,7 +1118,6 @@ talk Teldur |q Silsailen Rescue/Talk to Teldur
 step
 goto 65.14,80.02
 'Use _Well_ |q Silsailen Rescue/.*Save Villagers.*
-|tip Manually skip to the next step.
 step
 goto 65.41,80.57
 kill Heritance enemies
@@ -1198,7 +1145,6 @@ goto 62.76,79.11
 step
 goto 65.33,78.66
 'Open _Cellar_ |q Real Marines/Talk to Tendil
-|tip Manually skip to the next step.
 step
 goto 64.23,78.84
 talk Captain Tendil
@@ -1229,16 +1175,13 @@ step
 goto 70.24,83.24
 |tip Use the door on your left.
 'Open _Silsailen_ |q Teldur's End/Talk to Elenwen
-|tip Manually skip to the next step.
 step
 goto 70.70,83.20
 'Use _Skyshard_ |q Teldur's End/Talk to Elenwen
-|tip Manually skip to the next step.
 step
 goto 70.61,83.00
 |tip Drop down to the ground.
 'Open _Valano Manor_ |q Teldur's End/Talk to Elenwen
-|tip Manually skip to the next step.
 step
 goto 70.14,83.14
 talk Elenwen
@@ -1303,7 +1246,6 @@ step
 goto 46.94,86.01
 |tip It's inside the building.
 'Open _Lighthouse Beacon_ |q The Serpent's Beacon/Destroy Lighthouse Beacon
-|tip Manually skip to the next step.
 step
 goto 46.78,85.99
 'Destroy _Lighthouse Beacon Brazier_ |q The Serpent's Beacon/Destroy Lighthouse Beacon
@@ -1316,7 +1258,6 @@ turnin The Serpent's Beacon
 step
 'Open _Auridon_ Map
 'Travel to _Phaer_ |q Plague of Phaer |future
-|tip Manually skip to the next step.
 step
 goto 59.98,73.96
 |tip She walks to this spot.
@@ -1339,7 +1280,6 @@ wayshrine Tanzelwil
 step
 goto 54.31,69.87
 'Open _Ondil_ |q Plague of Phaer/Return to Hendil |future
-|tip Manually skip to the next step.
 step
 goto ondil_base 21.78,70.88
 'Take _Untold Legends_ |q Long Lost Lore/.*Retrieve the Tomes.* |count 1 |future
@@ -1355,7 +1295,6 @@ goto 31.79,15.67 |q Plague of Phaer/Return to Hendil
 step
 goto 50.48,26.90
 kill Aluvus |q Plague of Phaer/Return to Hendil
-|tip Manually skip to the next step.
 step
 goto 62.71,28.77
 'Examine _Summoning Rituals of the Arch-Mage_ |q Long Lost Lore/.*Retrieve the Tomes.* |count 3
@@ -1369,7 +1308,6 @@ goto 64.92,54.45 |q Plague of Phaer/Return to Hendil
 step
 goto 83.76,62.32
 'Use _Skyshard_ |q Plague of Phaer/Return to Hendil
-|tip Manually skip to the next step.
 step
 goto 61.33,58.04 |q Plague of Phaer/Return to Hendil
 step
@@ -1379,7 +1317,6 @@ goto 29.65,85.10 |q Plague of Phaer/Return to Hendil
 step
 goto 7.37,85.75
 'Open _Auridon_ |q Plague of Phaer/Return to Hendil
-|tip Manually skip to the next step.
 step
 goto auridon_base 59.23,71.16
 |tip Inside the building.
@@ -1418,21 +1355,21 @@ step
 goto 59.82,69.84
 |tip Go upstairs inside the building and Equip Phaer Mercenary Disguise.
 'Search _Cabinet_ |q The First Patient/Find a Way into the Cave
-|tip Manually skip to the next step.
 step
 goto 58.55,69.16
 'Open _Phaer Catacombs_ |q The First Patient/Find a Way into the Cave |future
-|tip Manually skip to the next step.
 step
-goto phaercatacombs_base 68.25,28.39 |q The First Patient/Follow Hendil |future
+goto phaercatacombs_base 68.25,28.39
+'Follow _Hendil_ |q The First Patient/Follow Hendil |future
 step
 goto 63.77,25.78
-talk Nelulin |q The First Patient/Talk to Nelulin |future
+talk Nelulin |q The First Patient/Talk to Nelulin
 step
-goto 38.06,46.46 |q The First Patient/Follow Hendil in the Catacombs
+goto 38.06,46.46
+'Follow _Hendil in the Catacombs_ |q The First Patient/Follow Hendil in the Catacombs
 step
 goto 24.67,55.49
-kill Amuur |q The First Patient/Defeat Amuur |future
+kill Amuur |q The First Patient/Defeat Amuur
 step
 goto 39.57,73.64
 talk Hendil |q The First Patient/Find Hendil
@@ -1445,7 +1382,6 @@ talk Hendil |q The First Patient/Talk to Hendil
 step
 goto 88.52,41.42
 'Open _Phaer_ |q The First Patient/Return to Phaer
-|tip Manually skip to the next step.
 step
 goto auridon_base 58.97,69.82
 talk Velatosse |q The First Patient/Talk to Velatosse |future
@@ -1456,7 +1392,6 @@ turnin The First Patient
 step
 'Open _Auridon_ Map
 'Travel to _Tanzelwil_ |q To Tanzelwil/Find the Queen's Entourage at Tanzelwil
-|tip Manually skip to the next step.
 step
 goto 50.87,75.94
 talk Prince Naemon
@@ -1485,15 +1420,12 @@ goto 43.79,76.59
 step
 goto 43.88,77.45
 talk Priestess Aranwen |q In the Name of the Queen/Aid the Priestess at the West Ritual Site
-|tip Manually skip to the next step.
 step
 goto 43.32,77.58
 'Use _Skyshard_ |q In the Name of the Queen/Aid the Priestess at the West Ritual Site
-|tip Manually skip to the next step.
 step
 goto 43.96,76.87
 kill Colanwe |q In the Name of the Queen/Aid the Priestess at the West Ritual Site
-|tip Manually skip to the next step.
 step
 goto 44.46,76.52
 'Wait for _Priestess to Perform Ritual_ |q In the Name of the Queen/Aid the Priestess at the West Ritual Site
@@ -1529,17 +1461,14 @@ talk Queen Ayrenn |q Rites of the Queen/Talk to Queen Ayrenn
 step
 goto 43.58,70.64
 'Open _Inner Tanzelwil_ |q Rites of the Queen/Enter Inner Tanzelwil |future
-|tip Manually skip to the next step.
 step
 goto innertanzelwil_base 74.91,50.36 |q Rites of the Queen/Continue to Follow Queen Ayrenn|future |tip Protect Queen Ayrenn
 step
 goto 86.48,49.16
 'Destroy the _Crystal_ |q Rites of the Queen/Destroy the Crystal to Open the Door |future
-|tip Manually skip to the next step.
 step
 goto 66.57,49.59
 'Open _Inner Tanzelwil_ |q Rites of the Queen/Continue to Follow Queen Ayrenn |future
-|tip Manually skip to the next step.
 step
 goto 38.91,32.22 |q Rites of the Queen/Continue to Follow Queen Ayrenn |tip Protect Queen Ayrenn
 step
@@ -1555,7 +1484,6 @@ goto 21.43,44.33
 step
 goto 22.03,65.65
 'Use _Tanzelwil_ |q Rites of the Queen/Talk to Queen Ayrenn
-|tip Manually skip to the next step.
 step
 goto auridon_base 43.74,70.81
 talk Queen Ayrenn
@@ -1583,7 +1511,6 @@ goto 46.22,61.63 |q Depths of Madness/Investigate the Vale
 step
 goto 43.91,62.03
 'Open _Tower of the Vale_ |q Depths of Madness/Investigate the Vale |future
-|tip Manually skip to the next step.
 step
 goto temple_base 45.32,66.98
 talk Lanitaale |q Depths of Madness/Talk to Lanitaale |future
@@ -1593,7 +1520,6 @@ talk Projection of Sanessalmo |q Depths of Madness/Talk to Projection of Sanessa
 step
 goto 41.19,33.57
 'Use _Portal to Minantille's Rage_ |q Depths of Madness/Find Minantille
-|tip Manually skip to the next step.
 step
 goto rage_base 43.27,31.49 |q Depths of Madness/Find Minantille
 step
@@ -1678,7 +1604,6 @@ goto lair_base 48.95,39.36
 kill Sanessalmo |q Depths of Madness/Confront Sanessalmo
 step
 'Use _Teleport Scroll_ |q Depths of Madness/Return to Eminelya |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 46.02,65.23
 talk Eminelya
@@ -1699,7 +1624,6 @@ step
 goto 51.03,56.58
 'Use _Mathiisen_
 'Travel to _Vulkhel Guard_ |q Long Lost Lore/Return to the Mages Guild
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 22.98,53.34
@@ -1708,10 +1632,11 @@ goto vulkhelguard_base 22.98,53.34
 step
 goto 21.50,49.26
 talk Valaste |q Long Lost Lore/Talk to Valaste
+|tip She's inside the Mages Guild building.
 |only Aldmeri Dominion
 step
 goto 17.94,50.00
-'Examine _Arcane Brazier_ |q Long Lost Lore/Place the Tome on the Arcane Brazier
+'Examine _The Arcane Brazier_ |q Long Lost Lore/Place the Tome on the Arcane Brazier
 |only Aldmeri Dominion
 step
 goto 21.40,49.20
@@ -1728,7 +1653,6 @@ talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 step
 goto 23.01,48.64
 'Use _Portal to Cheesemonger's Hollow_ |q Long Lost Lore/Enter the Portal to Sheogorath's Shrine |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto cheesemongershollow_base 13.29,62.58
@@ -1742,16 +1666,70 @@ goto 13.40,56.50
 step
 goto 13.29,62.58
 talk Haskill |q Long Lost Lore/Talk to Haskill
+|only Aldm
+goto 51.03,56.58
+'Use _Mathiisen_
+'Travel to the _Vulkhel Guard_ |q Long Lost Lore/Return to the Mages Guild
 |only Aldmeri Dominion
 step
-goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow |future
+goto vulkhelguard_base 22.98,53.34
+'Open _Mages Guild_ |q Long Lost Lore/Return to the Mages Guild
+|only Aldmeri Dominion
+step
+goto 21.50,49.26
+|tip She's inside the Mages Guild building.
+talk Valaste |q Long Lost Lore/Talk to Valaste
+|only Aldmeri Dominion
+step
+goto 17.94,50.00
+'Examine _The Arcane Brazier_ |q Long Lost Lore/Place the Tome on the Arcane Brazier
+|only Aldmeri Dominion
+step
+goto 21.40,49.20
+talk Valaste |q Long Lost Lore/Talk to Valaste
+|only Aldmeri Dominion
+step
+goto 21.90,49.96
+'Attune _Ritual Orb_ |q Long Lost Lore/Summon Arch-Mage Shalidor
+|only Aldmeri Dominion
+step
+goto 22.80,49.98
+talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
+|only Aldmeri Dominion
+step
+goto 23.01,48.64
+'Use _Portal to Cheesemonger's Hollow_ |q Long Lost Lore/Enter the Portal to Sheogorath's Shrine |future
+|only Aldmeri Dominion
+step
+goto cheesemongershollow_base 13.29,62.58
+talk Haskill |q Long Lost Lore/Talk to Haskill |future
+|only Aldmeri Dominion
+step
+goto 13.40,56.50
+|tip kill the enemies that appear
+'Close _The Portal_ |q Long Lost Lore/Close the Portal
+|only Aldmeri Dominion
+step
+goto cheesemongershollow_base 13.29,62.58
+talk Haskill |q Long Lost Lore/Talk to Haskill
+|only Aldmeri Dominion
+step
+goto 13.80,67.68
+'Wait for _Haskill to Open the Door_ |q Long Lost Lore/Wait for Haskill to Open the Door
+|only Aldmeri Dominion
+step
+goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow
 |only Aldmeri Dominion
 step
 goto 28.24,75.45 |q Long Lost Lore/Explore the Hollow
 |only Aldmeri Dominion
 step
+goto 69.89,35.54
+'Explore _The Hollow_ |q Long Lost Lore/Explore the Hollow
+|only Aldmeri Dominion
+step
 goto 78.72,25.73
-kill Gutsripper |q Long Lost Lore/Kill Gutsripper |future
+kill Gutsripper |q Long Lost Lore/Kill Gutsripper
 |only Aldmeri Dominion
 step
 goto 79.59,25.44
@@ -1762,9 +1740,12 @@ goto 76.87,27.16
 talk Sheogorath |q Long Lost Lore/Talk to Sheogorath
 |only Aldmeri Dominion
 step
+goto 77.35,27.49
+'Observe _The Conversation_ |q Long Lost Lore/Observe the Conversation
+|only Aldmeri Dominion
+step
 goto 77.53,27.97
-|tip Watch the dialogue.
-talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor |future
+talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 19.76,49.40
@@ -1778,7 +1759,6 @@ step
 goto 54.85,41.07
 'Use _Vulkhel Guard_
 'Travel to _Mathiisen_ |q To Mathiisen/Meet with Razum-dar near Mathiisen
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 55.64,59.00
@@ -1788,13 +1768,11 @@ goto 55.21,58.96 |q To Mathiisen/Meet with Razum-dar near Mathiisen
 step
 goto 56.03,55.79
 'Open _Entila's Folly_ |q To Mathiisen/Meet with Razum-dar near Mathiisen
-|tip Manually skip to the next step.
 step
 goto entilasfolly_base 61.79,54.14 |q To Mathiisen/Meet with Razum-dar near Mathiisen
 step
 goto 81.81,79.12
 'Use _Skyshard_ |q To Mathiisen/Meet with Razum-dar near Mathiisen
-|tip Manually skip to the next step.
 step
 goto 62.63,74.67 |q To Mathiisen/Meet with Razum-dar near Mathiisen
 step
@@ -1806,13 +1784,11 @@ goto 33.33,41.97 |q To Mathiisen/Meet with Razum-dar near Mathiisen
 step
 goto 9.86,46.65
 kill Bakhig |q To Mathiisen/Meet with Razum-dar near Mathiisen
-|tip Manually skip to the next step.
 step
 goto 61.31,34.71 |q To Mathiisen/Meet with Razum-dar near Mathiisen
 step
 goto 81.33,17.66
 'Open _Auridon_ |q To Mathiisen/Meet with Razum-dar near Mathiisen
-|tip Manually skip to the next step.
 step
 goto auridon_base 54.37,60.81
 talk Razum-dar
@@ -1840,14 +1816,12 @@ step
 goto 61.10,62.66
 |tip Run upstairs.
 'Open _Mathiisen Forge_ |q Putting the Pieces Together/Search the Forge
-|tip Manually skip to the next step.
 step
 goto 63.08,61.72
 'Examine _Armament Inventory_ |q Putting the Pieces Together/Search the Forge
 step
 goto 61.16,60.45
 'Open _Mathiisen_ |q Putting the Pieces Together/Talk to Razum-dar
-|tip Manually skip to the next step.
 step
 goto 60.76,60.95
 talk Razum-dar |q Putting the Pieces Together/Talk to Razum-dar
@@ -1864,7 +1838,6 @@ accept The Unveiling
 step
 goto 59.39,61.69
 talk Sergeant Iralundore |q The Unveiling/Enter the Barracks
-|tip Manually skip to the next step.
 step
 goto 59.47,61.71
 'Open _Barracks_ |q The Unveiling/Enter the Barracks
@@ -1879,7 +1852,6 @@ goto 60.39,61.74 |q The Unveiling/Defeat Condalin |tip Open the Barracks.
 step
 goto 59.49,61.73
 'Open _Mathiisen_ |q The Unveiling/Defeat Condalin
-|tip Manually skip to the next step.
 step
 goto 58.02,63.77
 |tip He's inside the building.
@@ -1890,11 +1862,9 @@ talk Razum-dar |q The Unveiling/Talk to Razum-dar
 step
 goto 61.08,62.67
 'Open _Mathiisen Forge_ |q The Unveiling/Defeat Malanie
-|tip Manually skip to the next step.
 step
 goto 62.58,63.02
 'Open _Smuggler's Tunnel_ |q The Unveiling/Defeat Malanie
-|tip Manually skip to the next step.
 step
 goto smugglerstunnel_base 42.18,25.99
 |tip Follow the path.
@@ -1902,7 +1872,6 @@ kill Malanie |q The Unveiling/Defeat Malanie
 step
 goto 33.73,18.47
 'Open _Mathiisen_ |q The Unveiling/Meet Razum-dar Outside
-|tip Manually skip to the next step.
 step
 goto auridon_base 62.25,58.97
 talk Razum-dar
@@ -1941,7 +1910,6 @@ talk Merormo |q Silent Village/Talk to Merormo
 step
 goto 47.26,53.22
 'Use _Skyshard_ |q Silent Village/Use Binding Gem on Weakened Bear
-|tip Manually skip to the next step.
 step
 goto 47.83,53.87
 |tip Bears are all around this area.
@@ -1951,23 +1919,36 @@ goto 47.17,53.54
 'Open _Merormo's Tower_ |q Silent Village/Go to Merormo 's Tower
 step
 goto 46.80,53.53
-|tip Watch the dialogue.
+'Watch the _Banishing Ritual_ |q Silent Village/Watch the Banishing Ritual
+step
+goto 46.80,53.53
 talk Merormo
 turnin Silent Village
 accept A Village Awakened
 step
 goto 48.16,48.48
-talk Anenwen |q A Village Awakened/Talk to Anenwen |future
+|tip Go outside.
+'Find the _Cave_ |q A Village Awakened/Find the Cave
+step
+goto 48.16,48.48
+talk Anenwen |q A Village Awakened/Talk to Anenwen
 step
 goto 50.05,45.25
+|tip Follow the path in the cave.
 kill Akata |q A Village Awakened/Kill the Daedra Leader
 step
 goto 48.16,48.48
+|tip Go outside.
 talk Anenwen |q A Village Awakened/Return to Anenwen
 step
-|tip Watch the dialogue.
+goto 52.61,50.66
+'Confront _Merormo_ |q A Village Awakened/Confront Merormo
+step
+goto 52.61,50.66
+'Watch _Anenwen Confront Merormo_ |q A Village Awakened/Watch Anenwen Confront Merormo
+step
+goto 52.61,50.66
 talk Merormo |q A Village Awakened/Talk to Merormo |future
-|tip Manually skip to the next step.
 step
 goto 52.74,50.95
 talk Canonreeve Pinanande or Merormo
@@ -2002,17 +1983,14 @@ talk Neetra
 accept Assisting the Assistant
 step
 goto 36.87,26.59
-|tip Pick the lock only when the area is clear of nearby guards.
 |tip Go upstairs in the house.
 'Search _Ambarel's Storage_ |q Assisting the Assistant/Collect Dwemer Ring
 step
 goto 25.62,29.72
-|tip Pick the lock only when the area is clear of nearby guards.
 |tip Go upstairs in the house.
 'Search _Tuunerol's Trunk_ |q Assisting the Assistant/Collect Dwemer Tube
 step
 goto 30.04,39.66
-|tip Pick the lock only when the area is clear of nearby guards.
 |tip Go upstairs in the building.
 'Search _Ingamircil's Chest_ |q Assisting the Assistant/Collect Dwemer Gear
 step
@@ -2022,7 +2000,6 @@ turnin Assisting the Assistant
 step
 goto 59.91,47.11
 'Open _Skywatch Manor_ |q Lifting the Veil/Find Razum-dar
-|tip Manually skip to the next step.
 step
 goto 64.47,47.94
 talk Skywatch Noble |q Lifting the Veil/Talk to the Noble |future
@@ -2035,9 +2012,8 @@ step
 goto 60.20,47.13 |q The Racer |future
 step
 goto 54.68,55.47
-|tip Located upstairs in the Fighters Guild, on the exterior balcony.
+|tip It's upstairs in the Fighters Guild, outside on a balcony.
 'Use _Skyshard_ |q The Racer |future
-|tip Manually skip to the next step.
 step
 goto 44.66,62.26
 talk Firtoril
@@ -2047,9 +2023,14 @@ goto 42.68,59.38
 talk Hadras |q The Racer/Get a Frog
 |tip Intimidate him.
 step
+goto 44.42,62.19
+'Use _Bag of Frog Chow_ |q The Racer/Put Frog in Starting Basket
+step
 goto 42.64,62.42
-|tip Use the Bag of Frog Chow, then Examine the Frog after each feeding. Continue feeding and examining the frog until the message indicates that the frog looks full.
 'Use _Starting Basket_ |q The Racer/Put Frog in Starting Basket
+step
+goto 42.64,62.42
+'Win Race |q The Racer/Win Race
 step
 goto 44.67,62.23
 talk Firtoril
@@ -2136,7 +2117,6 @@ accept The Veil Falls
 step
 goto 83.01,49.49
 'Open _Veiled Keep_ |q The Veil Falls/Enter the Veiled Keep |future
-|tip Manually skip to the next step.
 step
 goto veiledKeepBase 60.96,17.25
 'Discover _Veiled Heritance Leader_ |q The Veil Falls/Discover the Veiled Heritance Leader |future
@@ -2160,13 +2140,16 @@ kill Nenaronald |q The Veil Falls/Defeat the Leaders of the Veiled Heritance |fu
 step
 goto 60.97,8.11
 'Open _Errinorne Island_ |q The Veil Falls/Return to Skywatch
-|tip Manually skip to the next step.
 step
 goto auridon_base 78.31,51.48
 'Use _Boat to Skywatch_ |q The Veil Falls/Return to Skywatch
 step
 goto skywatch_base 53.56,47.79
 talk Razum-dar |q The Veil Falls/Talk to Razum-dar
+step
+goto 65.65,46.88
+|tip Inside Skywatch Manor.
+'Confront _Estre_ |q The Veil Falls/Confront Estre
 step
 goto 66.18,47.02
 talk Queen Ayrenn
@@ -2176,21 +2159,27 @@ step
 goto 17.10,47.23 |q To Dawnbreak/Talk to Canonreeve Sinyon in Dawnbreak
 step
 goto auridon_base 60.88,53.73
-kill Daedra |q Anchors from the Harbour/Help Aelif Defeat Daedra |future
+'Help _Aelif Defeat Daedra_ |q Anchors from the Harbour/Help Aelif Defeat Daedra |future
+|only Aldmeri Dominion
+step
+goto 62.46,55.69
+'Find _Merric_ |q Anchors from the Harbour/Find Merric
 |only Aldmeri Dominion
 step
 goto 62.54,55.45
-|tip Watch the dialogue.
-talk Aelif |q Anchors from the Harbour/Speak with Aelif |future
+talk Aelif |q Anchors from the Harbour/Speak with Aelif
 |only Aldmeri Dominion
 step
 goto 66.99,61.17
-talk Jofnir Iceblade |q Anchors from the Harbour/Speak with the Ghost |future
+'Find _The Island Tower_ |q Anchors from the Harbour/Find the Island Tower
+|only Aldmeri Dominion
+step
+goto 66.99,61.17
+talk Jofnir Iceblade |q Anchors from the Harbour/Speak with the Ghost
 |only Aldmeri Dominion
 step
 goto 69.78,62.98
 'Open _Buraniim_ |q Anchors from the Harbour/Enter Doshia's Lair |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto buraniim_base 65.87,49.58
@@ -2207,7 +2196,6 @@ goto 56.99,40.47
 step
 goto 11.43,32.15
 'Open _Auridon_ |q Anchors from the Harbour/Report to Sees-All-Colors
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.30,63.08
@@ -2217,12 +2205,10 @@ turnin Anchors from the Harbour
 step
 'Open _Auridon_ Map
 'Travel to _The Harborage_ |q Daughter of Giants/Go to the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 69.65,92.86
 'Open _The Harborage_ |q Daughter of Giants/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.19,36.25
@@ -2231,29 +2217,27 @@ talk The Prophet |q Daughter of Giants/Talk to the Prophet |future
 step
 goto 60.27,30.68
 'Use _Portal to Coldharbour_ |q Daughter of Giants/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto foundryofwoe_base 7.68,32.73
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn |future
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris |future
 |only Aldmeri Dominion
 step
 goto 9.68,43.50
 'Open _Cliffside Graveyard_ |q Daughter of Giants/Enter the Foundry
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto 14.03,48.54 |q Daughter of Giants/Enter the Foundry
+goto 14.03,48.54
+'Enter _The Foundry_ |q Daughter of Giants/Enter the Foundry
 |only Aldmeri Dominion
 step
 goto 20.40,55.40
 |tip Watch the dialogue.
-talk Gjalder |q Daughter of Giants/Settle Lyris's Regret |future
+talk Gjalder |q Daughter of Giants/Settle Lyris's Regret
 |only Aldmeri Dominion
 step
 goto 24.63,51.71
 'Open _Imperial Encampment_ |q Daughter of Giants/Advance into the Foundry |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 29.79,48.33
@@ -2265,63 +2249,56 @@ goto 31.67,48.17
 |only Aldmeri Dominion
 step
 goto 29.89,53.28
-|tip Kill the guards on your way to make Lyris follow you.
 'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Armor |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-'Next to you:
+goto 26.87,49.95
 talk Lyris Titanborn |q Daughter of Giants/Assuage Lyris's Solitude
 |only Aldmeri Dominion
 step
 goto 33.37,50.17
 'Open _Paths of Toil_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 36.03,61.61
 'Open _Clannfear Roost_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
+|only Aldmeri Dominion
+step
+goto 36.61,67.19 |q Daughter of Giants/Resolve Lyris's Uncertainty |future
 |only Aldmeri Dominion
 step
 goto 39.68,69.44
 |tip Watch dialogue between Lyris Titanborn and Abnur Tharn.
-'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty |future
+'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty
 |only Aldmeri Dominion
 step
 goto 39.68,69.44
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris
 |only Aldmeri Dominion
 step
 goto 42.35,65.35
 'Go To the _Rock Wall_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 40.88,47.99
 'Open _Prison of Echoes_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto 41.34,44.51 |q Daughter of Giants/Advance into the Foundry
+goto 41.34,44.51
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
 |only Aldmeri Dominion
 step
 goto 46.72,42.03
 |tip Watch the dialogue.
-talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber |future
+talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber
 |only Aldmeri Dominion
 step
 goto 47.61,39.33
 'Use _Door Lever_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
-|only Aldmeri Dominion
-step
-goto 47.67,36.50 |q Daughter of Giants/Advance into the Foundry
 |only Aldmeri Dominion
 step
 goto 65.36,36.07
 'Open _Crucible of Terror_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 76.70,40.91
@@ -2330,24 +2307,24 @@ kill Manifestation of Terror |q Daughter of Giants/Vanquish Lyris's Terror |futu
 step
 goto 78.87,42.42
 'Use _Portal to the Harborage_ |q Daughter of Giants/Escape the Foundry of Woe |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 61.05,35.17
-|tip Watch the dialogue.
+'Watch _Exchange_ |q Daughter of Giants/Watch the Exchange |future
+|only Aldmeri Dominion
+step
+goto 61.05,35.17
 talk The Prophet
 turnin Daughter of Giants
 |only Aldmeri Dominion
 step
 goto 28.85,77.38
 'Open _Auridon_ |q Spirited Away/.*Pray for Ancalin's Children.* |count 1
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto skywatch_base 18.35,42.01
 'Use _Skywatch_
 'Travel to _Vulkhel Guard_ |q Spirited Away/.*Pray for Ancalin's Children.* |count 1
-|tip Manually skip to the next step.
 |only not Aldmeri Dominion
 step
 goto vulkhelguard_base 55.99,56.62 |q Spirited Away/.*Pray for Ancalin's Children.* |count 1
@@ -2364,7 +2341,6 @@ goto 83.29,38.27
 step
 'Open _Auridon_ Map
 'Travel to _Phaer_ |q Spirited Away/.*Pray for Ancalin's Children.* |count 2
-|tip Manually skip to the next step.
 step
 goto auridon_base 66.84,75.62 |q Spirited Away/.*Pray for Ancalin's Children.* |count 2
 step
@@ -2376,7 +2352,6 @@ step
 goto 58.92,76.11
 'Use _Phaer_
 'Travel to _Tanzelwil_ |q Spirited Away/.*Pray for Ancalin's Children.* |count 3
-|tip Manually skip to the next step.
 step
 goto 39.67,70.02
 'Pray _Wirande's Grave Marker_ |q Spirited Away/.*Pray for Ancalin's Children.* |count 3
@@ -2384,7 +2359,6 @@ step
 goto 52.64,72.84
 'Use _Tanzelwil_
 'Travel to _Skywatch_ |q Final Blows |future
-|tip Manually skip to the next step.
 step
 goto skywatch_base 14.65,44.91
 talk Egranor
@@ -2436,14 +2410,15 @@ goto 62.33,40.10
 step
 goto 62.33,40.10
 'Open _Ezduiin Undercroft_ |q The Mallari-Mora/Enter the Ezduiin Undercroft |future
-|tip Manually skip to the next step.
 step
-goto ezduiin_base 42.51,57.99
-talk Meldil |q The Mallari-Mora/Talk to Meldil |future
+goto ezduiin_base 42.33,58.01
+'Search for the _Missing Researchers_ |q The Mallari-Mora/Search for Missing Researchers |future
+step
+goto 42.51,57.99
+talk Meldil |q The Mallari-Mora/Talk to Meldil
 step
 goto 42.19,58.13
 talk Andewen |q The Mallari-Mora/.*Release Assistants.* |count 1
-|tip Manually skip to the next step.
 step
 goto 53.58,55.46 |q The Mallari-Mora/.*Release Assistants.* |count 1
 step
@@ -2469,35 +2444,32 @@ goto 52.70,58.39 |q The Mallari-Mora/Enter the Inner Sanctum |future
 step
 goto 46.29,50.35
 talk Andewen |q The Mallari-Mora/Enter the Inner Sanctum |future
-|tip Manually skip to the next step.
 step
 goto 42.63,60.94
 'Open _Ezduiin Gate_ |q The Mallari-Mora/Enter the Inner Sanctum |future
-|tip Manually skip to the next step.
 step
 goto 42.61,69.34
 talk Uricantar |q The Mallari-Mora/Talk to Uricantar's Projection |future
 step
 goto 34.92,69.23
 'Open _Ezduiin Inner Sanctum_ |q The Mallari-Mora/Seek out Uricantar
-|tip Manually skip to the next step.
+step
+goto 31.73,75.25
+'Find _Uricantar_ |q The Mallari-Mora/Seek out Uricantar
 step
 goto 31.61,83.42
 kill Uricantar
 kill Thundermaul
-'Collect _Mallari-Mora_ |q The Mallari-Mora/Recover the Mallari-Mora |future
+'Collect _Mallari-Mora_ |q The Mallari-Mora/Recover the Mallari-Mora
 step
 goto 33.66,69.19
 'Open _Ezduiin Undercroft_ |q The Mallari-Mora/Talk to Telenger the Artificer
-|tip Manually skip to the next step.
 step
 goto 42.50,61.28
 'Open _Ezduiin Gate_ |q The Mallari-Mora/Talk to Telenger the Artificer
-|tip Manually skip to the next step.
 step
 goto 16.32,58.17
 'Open _Ezduiin_ |q The Mallari-Mora/Talk to Telenger the Artificer
-|tip Manually skip to the next step.
 step
 goto auridon_base 63.37,39.15
 talk Quaronaldil Duure |q An Act of Kindness/Talk to the Spirit at the Ancient Vault
@@ -2505,20 +2477,24 @@ talk Quaronaldil Duure |q An Act of Kindness/Talk to the Spirit at the Ancient V
 step
 goto 63.35,38.94
 'Open _Ezduiin Vault_ |q An Act of Kindness/Solve the Puzzle
-|tip Manually skip to the next step.
 step
 goto 63.27,37.56
-.'Activate _The Mage_
-.'Activate _The Serpent_
-.'Activate _The Warrior_
-.'Activate _The Thief_ |q An Act of Kindness/Solve the Puzzle
+'Activate _The Mage_ |q An Act of Kindness/Solve the Puzzle
+step
+goto 63.40,37.43
+'Activate _The Serpent_ |q An Act of Kindness/Solve the Puzzle
+step
+goto 63.15,37.10
+'Activate _The Warrior_ |q An Act of Kindness/Solve the Puzzle
+step
+goto 63.29,36.98
+'Activate _The Thief_ |q An Act of Kindness/Solve the Puzzle
 step
 goto 63.40,37.20
 'Search _Ancient Aldmeri Chest_ |q An Act of Kindness/Collect the Relic
 step
 goto 63.35,38.67
 'Open _Ezduiin_ |q An Act of Kindness/Talk to Sirinque
-|tip Manually skip to the next step.
 step
 goto 63.32,39.20
 talk Sirinque |q An Act of Kindness/Talk to Sirinque
@@ -2538,7 +2514,6 @@ turnin The Mallari-Mora
 step
 goto 59.64,39.76
 'Use _Skyshard_ |q The Veiled Choice |future
-|tip Manually skip to the next step.
 step
 goto 57.99,40.92 |q The Veiled Choice |future
 step
@@ -2575,23 +2550,19 @@ goto 60.13,30.05
 step
 goto 57.72,32.23
 'Open _Wansalen_ |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
-|tip Manually skip to the next step.
 step
 goto wansalen_base 41.92,36.38 |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
 step
 goto 28.02,54.46
 'Use _Skyshard_ |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
-|tip Manually skip to the next step.
 step
 goto 37.81,87.90
 kill Nolonir |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
-|tip Manually skip to the next step.
 step
 goto 46.47,26.74 |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
 step
 goto 78.77,6.83
 'Open _Auridon_ |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
-|tip Manually skip to the next step.
 step
 goto auridon_base 60.63,32.23
 'Destroy _Arcane Cargo_ |q Preventative Measure/.*Destroy the Arcane Supplies.* |count 6
@@ -2604,7 +2575,6 @@ talk Palith |q The Veiled Choice/Find Palith
 step
 goto 90.94,27.50
 'Open _Quendeluun_ |q The Veiled Choice/Enter the North Ruins
-|tip Manually skip to the next step.
 step
 goto auridon_base 63.22,30.04
 'Open _North Ruins_ |q The Veiled Choice/Enter the North Ruins
@@ -2618,7 +2588,6 @@ step
 goto 62.90,30.29
 |tip Equip the Quendeluun Veiled Heritance Disguise in your inventory.
 'Open _Quendeluun_ |q The Veiled Choice/Enter the Ship's Lower Deck
-|tip Manually skip to the next step.
 step
 goto 67.33,30.33
 'Open _The Tribunal's Spear_ |q The Veiled Choice/Enter the Ship's Lower Deck
@@ -2636,14 +2605,15 @@ talk Eranamo |q The Veiled Choice/Talk to Eranamo
 step
 goto 66.93,29.77
 'Open _The Tribunal's Spear_ |q Preventative Measure/Meet Delves-Deeply on the Ship
-|tip Manually skip to the next step.
 step
 goto 66.80,29.64
 talk Delves-Deeply |q Preventative Measure/Meet Delves-Deeply on the Ship
 step
 goto 66.86,29.61
-|tip Watch the dialogue.
-'Use _Crystal_ |q Preventative Measure/Use the Crystal to Amplify the Spell |future
+'Wait for _Delves-Deeply to Attune the Crystal_ |q Preventative Measure/Wait for Delves-Deeply to Prepare the Spell
+step
+goto 66.86,29.61
+'Use _Crystal_ |q Preventative Measure/Use the Crystal to Amplify the Spell
 step
 goto 66.82,29.66
 talk Delves-Deeply
@@ -2655,11 +2625,15 @@ goto 58.75,39.55
 talk Rolancano |q The Veiled Choice/Talk to Rolancano Outside of Quendeluun
 step
 goto 58.75,39.55
-|tip Watch the dialogue.
-talk Rolancano |q The Veiled Choice/Talk to Rolancano |future
+'Witness the _Reunion_ |q The Veiled Choice/Witness the Reunion
 step
 goto 58.75,39.55
-|tip Watch the dialogue.
+talk Rolancano |q The Veiled Choice/Talk to Rolancano
+step
+goto 58.75,39.55
+'Witness _Eranamo's Sentencing_ |q The Veiled Choice/Witness Eranamo's Sentencing
+step
+goto 58.75,39.55
 talk Rolancano
 turnin The Veiled Choice
 step
@@ -2677,12 +2651,12 @@ talk Captain Landare
 accept Through the Ashes
 step
 goto 49.60,39.02
-|tip Persuade her.
 talk Elannie |q Through the Ashes/.*Find People in Dawnbreak.* |count 1
+|tip Persuade her.
 step
 goto 48.04,38.81
-|tip Intimidate him.
 talk Fasaran |q Through the Ashes/.*Find People in Dawnbreak.* |count 2
+|tip Intimidate him.
 step
 goto 48.53,37.01
 'Examine _Almion_ |q Through the Ashes/.*Find People in Dawnbreak.* |count 3
@@ -2698,7 +2672,6 @@ goto 47.49,36.28 |q Through the Ashes/Talk to Captain Landare at the Manor House
 step
 goto 47.18,35.28
 'Use _Skyshard_ |q Through the Ashes/Talk to Captain Landare at the Manor House
-|tip Manually skip to the next step.
 step
 goto 47.10,36.53
 talk Captain Landare |q Through the Ashes/Talk to Captain Landare at the Manor House
@@ -2710,7 +2683,6 @@ goto 47.10,36.53
 talk Captain Landare |q Through the Ashes/Talk to Captain Landare
 step
 goto 49.99,35.60
-|tip All around this area.
 'Rescue _Patrolling Marines_ |q Through the Ashes/.*Rescue Patrolling Marines.*
 step
 'Next to you:
@@ -2728,7 +2700,6 @@ kill the Daedra guarding the portal |q Through the Ashes/Stop the Ritual
 step
 goto 56.48,85.07
 'Open _Dawnbreak_ |q Through the Ashes/Find Landare at the Manor House
-|tip Manually skip to the next step.
 step
 goto auridon_base 48.08,36.63
 talk Captain Landare
@@ -2737,7 +2708,6 @@ accept To Firsthold
 step
 goto 43.45,40.18
 'Open _Bewan_ |q Lost Bet |future
-|tip Manually skip to the next step.
 step
 goto bewan_base 49.65,45.18 |q Lost Bet |future
 step
@@ -2750,19 +2720,16 @@ talk Beddi Alielle |q Lost Bet/Talk to the Ghost
 step
 goto 87.40,69.86
 'Use _Skyshard_ |q Final Blows/.*Find the Veiled Heritance Leaders.* |count 2
-|tip Manually skip to the next step.
 step
 goto 79.17,43.57 |q Final Blows/.*Find the Veiled Heritance Leaders.* |count 2
 step
 goto 56.27,21.54
 kill Camandar |q Final Blows/.*Find the Veiled Heritance Leaders.* |count 2
-|tip Manually skip to the next step.
 step
 goto 52.67,12.63 |q Final Blows/.*Find the Veiled Heritance Leaders.* |count 2
 step
 goto 12.94,05.73
 'Open _Auridon_ |q Final Blows/.*Find the Veiled Heritance Leaders.* |count 2
-|tip Manually skip to the next step.
 step
 goto auridon_base 40.21,36.27
 'Examine _The Lay of Firsthold_ |lorebook The Lay of Firsthold/1/25/3
@@ -2779,7 +2746,6 @@ goto 40.73,32.51 |lorebook Varieties of Faith: The High Elves/1/25/4 |tip Jump u
 step
 goto 41.79,31.81
 'Use _Skyshard_ |q Harsh Lesson |future
-|tip Manually skip to the next step.
 step
 goto 51.10,30.59
 wayshrine College
@@ -2833,7 +2799,6 @@ step
 goto 51.87,24.64
 |tip Go upstairs in the building.
 talk Nurad |q Harsh Lesson/.*Give Healing Supplies to Students.* |count 1
-|tip Manually skip to the next step.
 step
 goto 52.61,25.84
 |tip Inside the building.
@@ -2856,13 +2821,11 @@ talk Baham |q Harsh Lesson/Talk to Baham
 step
 goto 53.07,21.35
 'Open _Saltspray Caves_ |q Harsh Lesson/Go to Saltspray Cave |future
-|tip Manually skip to the next step.
 step
 goto saltspray_base 63.91,21.04 |q Harsh Lesson/Defeat Tanion |future
 step
 goto 50.36,66.26
 'Open _Inner Cave_ |q Harsh Lesson/Defeat Tanion
-|tip Manually skip to the next step.
 step
 goto 46.40,80.41
 kill Tanion |q Harsh Lesson/Defeat Tanion
@@ -2874,7 +2837,6 @@ talk Ilara |q Harsh Lesson/Talk to Ilara
 step
 goto 22.93,67.36
 'Open _College of Aldmeri Propriety_ |q Harsh Lesson/Return to the College |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 54.42,21.45
 talk Baham
@@ -2892,7 +2854,6 @@ kill Calanyese
 step
 'Open _Auridon_ Map
 'Travel to _Skywatch_ |q Final Blows/Return to Egranor
-|tip Manually skip to the next step.
 step
 goto skywatch_base 14.74,45.40
 talk Egranor
@@ -2901,7 +2862,6 @@ step
 goto 18.15,41.87
 'Use _Skywatch_
 'Travel to _College_ |q Blessings of the Eight |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 45.48,30.87 |q Blessings of the Eight |future
 step
@@ -2911,18 +2871,15 @@ accept Blessings of the Eight
 step
 goto 44.01,28.51
 'Open _Shrine of Magnus and Syrabane_ |q Blessings of the Eight/.*Restore the Shrines.* |count 1
-|tip Manually skip to the next step.
 step
 goto torinaan3_base 82.46,69.43
 kill Dias |q Blessings of the Eight/.*Restore the Shrines.* |count 1
-|tip Manually skip to the next step.
 step
 goto 20.74,70.48
 kill Epha |q Blessings of the Eight/.*Restore the Shrines.* |count 1
 step
 goto 49.55,8.01
 'Open _Torinaan_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto auridon_base 42.87,28.43
 talk Monastic Nenaron
@@ -2939,30 +2896,24 @@ goto 39.69,29.27
 step
 goto 38.66,28.68
 'Open _Shrine of Anu and Y'ffre_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto torinaan2_base 70.65,59.12
 'Examine _Shrine Monastic_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto 66.68,77.86
 'Use _Blessed Waters_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto 85.46,70.32
 'Use _Water Chalice_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto 31.99,68.26
 'Use _Blessed Waters_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
-|tip Manually skip to the next step.
 step
 goto 15.11,68.47
 'Use _Water Chalice_ |q Blessings of the Eight/.*Restore the Shrines.* |count 2
 step
 goto 49.54,8.13
 'Open _Torinaan_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto auridon_base 37.87,26.50
 'Search _Reliquary_ |q Relic Rescue/.*Recover Relics.* |count 4
@@ -2975,34 +2926,27 @@ goto 37.53,23.81
 step
 goto 38.50,23.21
 'Open _Shrine of Trinimac and Xarxes_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto torinaan5_base 75.89,57.40
 'Examine _Shrine Monastic_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto 86.75,57.11
 'Use _Fire_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto 78.53,76.47
 'Use _Fire Rod_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto 13.06,58.87
 'Use _Fire_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto 32.32,67.76
 'Use _Fire Rod_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
-|tip Manually skip to the next step.
 step
 goto 13.42,76.49
 'Use _Fire Rod_ |q Blessings of the Eight/.*Restore the Shrines.* |count 3
 step
 goto 49.79,7.40
 'Open _Torinaan_ |q Blessings of the Eight/.*Restore the Shrines.* |count 4
-|tip Manually skip to the next step.
 step
 goto auridon_base 39.79,22.82
 'Search _Reliquary_ |q Relic Rescue/.*Recover Relics.* |count 6
@@ -3015,7 +2959,6 @@ goto 44.65,25.91
 step
 goto 43.85,23.06
 'Open _Shrine of Mara and Stendarr_ |q Blessings of the Eight/.*Restore the Shrines.* |count 4
-|tip Manually skip to the next step.
 step
 goto torinaan4_base 63.91,62.36 |q Blessings of the Eight/.*Restore the Shrines.* |count 4 |tip Use Brazier
 step
@@ -3037,7 +2980,6 @@ goto 31.13,75.83 |q Blessings of the Eight/.*Restore the Shrines.* |count 4 |tip
 step
 goto 49.77,8.07
 'Open _Torinaan_ |q Relic Rescue/Talk to Nenaron
-|tip Manually skip to the next step.
 step
 goto auridon_base 42.86,28.44
 talk Monastic Nenaron
@@ -3052,14 +2994,18 @@ step
 goto 13.77,41.14
 talk Aldarch Colaste |q Blessings of the Eight/Talk to Aldarch Colaste
 step
+goto 36.37,71.98
+'Follow _Aldarch Colaste_ |q Blessings of the Eight/Follow Aldarch Colaste
+step
+goto 36.37,71.98
+'Watch the _Vision_ |q Blessings of the Eight/Watch the Vision
+step
 goto 33.93,66.19
-|tip Watch the Vision.
 talk Aldarch Colaste
 turnin Blessings of the Eight
 step
 goto 90.98,51.10
 'Open _Torinaan_ |q Eye of the Ancients |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 42.60,26.64 |q Eye of the Ancients |future
 step
@@ -3089,8 +3035,6 @@ goto 24.21,31.96
 |tip Inside the building.
 'Search _Chest_ |q Eye of the Ancients/Messenger Tracker
 step
-goto 24.67,33.29 |q Eye of the Ancients/Place Welkynd Stones in Sconces
-step
 goto 25.09,35.63
 |tip Use both Sconces on the right, and the back left Sconce.
 'Place the _Welkynd Stones in the Sconces_ |q Eye of the Ancients/Place Welkynd Stones in Sconces
@@ -3117,7 +3061,6 @@ step
 goto 19.58,21.12
 |tip Drop down slowly on the right side of the waterfall.
 'Open _Mehrunes' Spite_ |q Take Me Home |future
-|tip Manually skip to the next step.
 step
 goto mehrunesspite_base 53.86,70.04
 talk Ozozur
@@ -3127,7 +3070,6 @@ goto 71.23,59.88 |q Lost Bet/Talk to Angrel in Vulkhel Guard
 step
 goto 69.39,25.62
 'Use _Skyshard_ |q Lost Bet/Talk to Angrel in Vulkhel Guard
-|tip Manually skip to the next step.
 step
 goto 58.84,20.18 |q Lost Bet/Talk to Angrel in Vulkhel Guard
 step
@@ -3135,15 +3077,12 @@ goto 56.62,36.94 |q Lost Bet/Talk to Angrel in Vulkhel Guard
 step
 goto 29.61,39.43
 kill Mati |q Lost Bet/Talk to Angrel in Vulkhel Guard
-|tip Manually skip to the next step.
 step
 'Open _Auridon_ Map
 'Travel to _Vulkhel Guard_ |q Lost Bet/Talk to Angrel in Vulkhel Guard
-|tip Manually skip to the next step.
 step
 goto vulkhelguard_base 22.99,53.34
 'Open _Mages Guild_ |q Lost Bet/Talk to Angrel in Vulkhel Guard
-|tip Manually skip to the next step.
 step
 goto 28.06,49.96
 talk Angrel
@@ -3156,7 +3095,6 @@ step
 goto 54.85,41.07
 'Use _Vulkhel Guard_
 'Travel to _Skywatch_ |q Take Me Home/Talk to Gaireth in Skywatch
-|tip Manually skip to the next step.
 step
 goto skywatch_base 50.07,39.35
 talk Gaireth
@@ -3165,7 +3103,6 @@ step
 goto 18.17,41.94
 'Use _Skywatch_
 'Travel to _College_ |q The Wayward Dagger |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 44.17,17.37
 talk Scout Endetuile
@@ -3181,7 +3118,6 @@ goto 43.73,11.62
 step
 goto 42.97,07.92
 'Open _The Talon's Grasp_ |q The Wayward Dagger/Find the Covenant Defector
-|tip Manually skip to the next step.
 step
 goto 43.83,07.81
 talk Lakhazga gro-Rimat |q The Wayward Dagger/Find the Covenant Defector
@@ -3201,12 +3137,10 @@ goto 37.85,13.29
 step
 |tip They are on the ground all around this whole town if you havent completed this objective already.
 'Bandage _Wounded Soldiers_ |q Eye Spy/Support the Troops
-|tip Manually skip to the next step.
 step
 goto 38.31,14.15
 |tip Inside the building.
 talk Cariel |q Eye Spy/Support the Troops
-|tip Manually skip to the next step.
 step
 goto 38.37,14.38
 'Burn _Empty Supply Crates_ |q Eye Spy/Support the Troops
@@ -3235,7 +3169,6 @@ step
 goto 41.48,12.90
 'Open _Lighthouse Overlook_
 'Use _Skyshard_ |q The Wayward Dagger/Talk to Lakhazga gro-Rimat |future
-|tip Manually skip to the next step.
 step
 goto 41.48,12.97
 |tip Go downstairs in the lighthouse.
@@ -3244,12 +3177,10 @@ turnin The Wayward Dagger
 step
 goto 41.48,12.97
 'Use _Portal to Skywatch_ |q Rightful Inheritance |future
-|tip Manually skip to the next step.
 step
 goto skywatch_base 18.17,41.93
 'Use _Skywatch_
 'Travel to _College_ |q Rightful Inheritance |future
-|tip Manually skip to the next step.
 step
 goto auridon_base 47.97,21.97 |q Rightful Inheritance |future
 step
@@ -3287,7 +3218,6 @@ goto 29.53,06.79
 step
 goto 29.43,06.86
 'Open _Antechamber_ |q The Jester's Joke/Defeat Falarel
-|tip Manually skip to the next step.
 step
 goto 29.64,09.53
 kill Falarel the Jester |q The Jester's Joke/Defeat Falarel
@@ -3297,7 +3227,6 @@ goto 29.62,09.23
 step
 goto 29.58,06.41
 'Open _Castle Rilis_ |q The Jester's Joke/Return to Lisondor
-|tip Manually skip to the next step.
 step
 goto 29.52,06.80
 talk Lisondor
@@ -3313,7 +3242,6 @@ talk Sorondil |q Rightful Inheritance/Return to Vault Entrance
 step
 goto 30.45,07.86
 'Open _The Vault of Exiles_ |q Rightful Inheritance/Follow Sorondil |future
-|tip Manually skip to the next step.
 step
 goto thevaultofexile_base 77.35,50.77
 'Protect _Sorondil_ |q Rightful Inheritance/Follow Sorondil |future
@@ -3323,7 +3251,6 @@ kill Sorondil |q Rightful Inheritance/Defeat Sorondil
 step
 goto 9.68,26.65
 'Open _Castle Rilis_ |q Rightful Inheritance/Return to Elanwe
-|tip Manually skip to the next step.
 step
 goto auridon_base 31.26,08.63
 talk Lady Elanwe
@@ -3363,34 +3290,28 @@ accept Sever All Ties
 step
 goto 50.87,43.57
 'Use _Portal to the Refuge of Dread_ |q Sever All Ties/.*Close the Portals.* |count 1
-|tip Manually skip to the next step.
 step
 goto therefugeofdread_base 73.45,89.87 |q Sever All Ties/.*Close the Portals.* |count 1
 step
 goto 70.91,72.81
 'Light _Brazier_ |q Sever All Ties/.*Close the Portals.* |count 3
-|tip Manually skip to the next step.
 step
 goto 71.85,73.67
 'Light _Brazier_ |q Sever All Ties/.*Close the Portals.* |count 1
-|tip Manually skip to the next step.
 step
 goto 71.83,72.00
 'Light _Brazier_ |q Sever All Ties/.*Close the Portals.* |count 1
-|tip Manually skip to the next step.
 step
 goto 69.22,68.83
 'Destroy _Sigil Stone_ |q Sever All Ties/.*Close the Portals.* |count 1
 step
 goto firsthold_base 50.06,41.60
 'Open _Firsthold Courtyard_ |q Sever All Ties/.*Close the Portals.* |count 2
-|tip Manually skip to the next step.
 step
 goto 40.72,36.40 |q Sever All Ties/.*Close the Portals.* |count 2
 step
 goto 34.37,25.78
 'Use _Portal to the Refuge of Dread_ |q Sever All Ties/.*Close the Portals.* |count 2
-|tip Manually skip to the next step.
 step
 goto therefugeofdread_base 36.46,57.60
 'Destroy _Sigil Stone_ |q Sever All Ties/.*Close the Portals.* |count 2
@@ -3401,7 +3322,6 @@ goto 59.09,33.86 |q Sever All Ties/.*Close the Portals.* |count 3
 step
 goto 64.34,24.62
 'Open _Portal to the Refuge of Dread_ |q Sever All Ties/.*Close the Portals.* |count 3
-|tip Manually skip to the next step.
 step
 goto therefugeofdread_base 57.11,38.31
 'Destroy _Sigil Stone_ |q Sever All Ties/.*Close the Portals.* |count 3 |future
@@ -3419,7 +3339,6 @@ goto 50.10,29.22
 step
 goto 50.04,23.17
 'Use _Portal to the Refuge of Dread_ |q Sever All Ties/Enter the Portal
-|tip Manually skip to the next step.
 step
 goto therefugeofdread_base 53.61,56.97
 kill High Kinlady Estre |q Sever All Ties/Defeat High Kinlady Estre |future
@@ -3435,9 +3354,13 @@ talk Queen Ayrenn
 turnin Sever All Ties
 accept The Great Tree
 step
+|tip You need Fighters Guild Rank 5 to complete the entire Fighters Guild Questline might as well do it now rather than do each level individually later.
+'Grind the _Domens in this zone till Fighters Guild Rank 5_ |q The Great Tree/Talk to Captain Jimila in Skywatch
+|tip They look like saw blades on your map.
+|only Aldmeri Dominion
+step
 'Open _Auridon_ Map
 'Travel to _Skywatch_ |q Spirited Away/Return to Ancalin
-|tip Manually skip to the next step.
 step
 goto skywatch_base 22.89,47.15 |q Spirited Away/Return to Ancalin
 step
@@ -3451,18 +3374,15 @@ step
 goto 18.30,42.02
 'Use _Skywatch_
 'Travel to _Vulkhel Guard_ |q The Great Tree/Talk to Captain Jimila in Vulkhel Guard
-|tip Manually skip to the next step.
 |only not Aldmeri Dominion
 step
 goto 18.30,42.02
 'Use _Skywatch_
 'Travel to _Harborage_ |q Chasing Shadows/Go to the Harborage
 |only Aldmeri Dominion
-|tip Manually skip to the next step.
 step
 goto auridon_base 69.65,92.86
 'Open _The Harborage_ |q Chasing Shadows/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.26,36.36
@@ -3471,7 +3391,6 @@ talk The Prophet |q Chasing Shadows/Talk to the Prophet |future
 step
 goto 29.03,77.24
 'Open _Auridon_ |q Chasing Shadows/Investigate Vulkhel Guard
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 85.77,61.51 |q Chasing Shadows/Investigate Vulkhel Guard
@@ -3481,26 +3400,21 @@ goto 67.32,61.07
 talk Mehdir |q Chasing Shadows/Talk to Mehdir
 |only Aldmeri Dominion
 step
-goto 54.64,46.64 |q Chasing Shadows/Investigate Vulkhel Guard
-|only Aldmeri Dominion
-step
 goto 44.68,46.33
 talk Diranor |q Chasing Shadows/Investigate Vulkhel Guard
 |tip Intimidate him.
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 62.25,29.69 |q Chasing Shadows/Investigate Vulkhel Guard
 |only Aldmeri Dominion
 step
-goto 69.81,42.63
-'Open _Vulkhel Guard Lighthouse_ |q Chasing Shadows/Investigate Vulkhel Guard
-|tip Manually skip to the next step.
+goto 73.08,42.45
+|tip Inside the Lighthouse.
+'Investigate _Vulkhel Guard Lighthouse_ |q Chasing Shadows/Investigate Vulkhel Guard
 |only Aldmeri Dominion
 step
 goto 73.08,42.45
 'Open _Abandoned Cellar_ |q Chasing Shadows/Enter the Cellar |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto thewormsretreat_base 52.08,87.16
@@ -3515,22 +3429,15 @@ talk Abnur Tharn |q Chasing Shadows/Talk to Abnur Tharn
 step
 goto 27.17,17.31
 'Climb _Vulkhel Guard Lighthouse_ |q Chasing Shadows/Return to the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto vulkhelguard_base 71.84,41.89
-'Open _Auridon_ |q Chasing Shadows/Return to the Harborage
-|tip Manually skip to the next step.
-step
-goto 55.08,41.05
+goto vulkhelguard_base 55.08,41.05
 'Use _Vulkhel Guard_
-'Travel to _The Harborage_ |q Chasing Shadows/Return to the Harborage |future
-|tip Manually skip to the next step.
+'Travel to _The Harborage_ |q Chasing Shadows/Return to the Harborage
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.86
 'Open _The Harborage_ |q Chasing Shadows/Return to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.26,36.36
@@ -3544,19 +3451,9 @@ turnin Chasing Shadows
 step
 'Open _Auridon_ Map
 'Travel to _Vulkhel Guard_ |q The Great Tree/Talk to Captain Jimila in Vulkhel Guard
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto vulkhelguard_base 16.84,59.36
-|tip Fighters Guild has to be at Rank 2 if not Grind Dolmen's until Rank 2.
-talk Bera Moorsmith
-accept The Dangerous Past
-|only Aldmeri Dominion
-step
-goto 56.83,57.35 |q The Great Tree/Talk to Captain Jimila in Vulkhel Guard |future
-|only Aldmeri Dominion
-step
-goto 59.98,66.83
+goto vulkhelguard_base 59.98,66.83
 talk Captain Jimila |q The Great Tree/Talk to Captain Jimila in Vulkhel Guard |future |next Aldmeri Dominion Leveling Guides\\Grahtwood
 ]])
 
@@ -3606,7 +3503,6 @@ goto 39.78,25.33
 step
 goto 38.37,25.02
 'Use _Skyshard_ |q A Little on the Side/Find Khezuli's Contact in the Mages Guild
-|tip Manually skip to the next step.
 step
 goto 35.94,23.89
 |tip Inside the building.
@@ -3642,7 +3538,6 @@ turnin A Little on the Side
 step
 goto 22.82,68.54
 'Open _Aquifer_ |q Unsafe Haven/Enter Aquifer |future
-|tip Manually skip to the next step.
 step
 goto havensewers_base 28.11,81.62 |q Unsafe Haven/Enter Fort |future
 step
@@ -3656,7 +3551,6 @@ goto 46.59,52.11 |q Unsafe Haven/Enter Fort
 step
 goto 50.05,9.49
 'Climb _Fort_ |q Unsafe Haven/Enter Fort |future
-|tip Manually skip to the next step.
 step
 goto haven_base 48.23,42.68
 |tip Inside the building.
@@ -3664,7 +3558,6 @@ goto haven_base 48.23,42.68
 step
 goto 49.99,43.52
 'Open _Haven_ |q Unsafe Haven/Talk to Lord Gharesh-ri
-|tip Manually skip to the next step.
 step
 goto 51.59,43.65
 talk Lord Gharesh-ri |q Unsafe Haven/Talk to Lord Gharesh-ri
@@ -3686,7 +3579,6 @@ talk Lieutenant Kazargi |q Unsafe Haven/Talk to Lieutenant Kazargi
 step
 goto 48.43,45.77
 'Open _Haven_ |q Unsafe Haven/Talk to Lord Gharesh-ri
-|tip Manually skip to the next step.
 step
 goto 38.80,38.66
 talk Lord Gharesh-ri
@@ -3694,7 +3586,6 @@ turnin Unsafe Haven
 step
 goto 41.13,17.78
 'Open _Haven City Gates_ |q Bosmer Insight |future
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 75.44,62.54
 talk Eringor
@@ -3705,7 +3596,6 @@ goto 78.30,60.35
 talk Glaras |q Bosmer Insight/Talk to Glaras
 step
 goto 76.38,60.69
-|tip Watch the dialogue.
 'Use _Snake Brazier_ |q Bosmer Insight/S
 step
 goto 76.69,60.24
@@ -3716,11 +3606,9 @@ talk Mendil
 accept A Silken Garb
 step
 goto 76.90,62.51
-|tip Watch the dialogue.
 'Use _Tiger Brazier_ |q Bosmer Insight/T
 step
 goto 77.81,62.09
-|tip Watch the dialogue.
 'Use _Wolf Brazier_ |q Bosmer Insight/Perform the Initiation Ritual
 step
 goto 76.74,61.71
@@ -3729,7 +3617,7 @@ step
 goto 82.15,56.84 |q Bosmer Insight/Capture a Falinesti Peeper
 step
 goto sacredleapgrotto_base 81.63,47.26
-'Take _Falinesti Peeper_ |q Bosmer Insight/Capture a Falinesti Peeper
+'Capture _Falinesti Peeper_ |q Bosmer Insight/Capture a Falinesti Peeper
 step
 goto 70.64,53.71
 'Examine _Ayleid Survivals in Valenwood_ |lorebook Ayleid Survivals in Valenwood/1/26/7
@@ -3760,13 +3648,11 @@ goto 79.39,53.79 |q A Silken Garb/Rescue Firaelion
 step
 goto 80.62,50.88
 'Open _The Scuttle Pit_ |q A Silken Garb/Rescue Firaelion
-|tip Manually skip to the next step.
 step
 goto dessicatedcave_base 50.60,29.62 |q A Silken Garb/Rescue Firaelion
 step
 goto 61.87,46.43
 'Use _Skyshard_ |q A Silken Garb/Rescue Firaelion
-|tip Manually skip to the next step.
 step
 goto 57.61,69.11 |q A Silken Garb/Rescue Firaelion
 step
@@ -3780,7 +3666,6 @@ goto 52.17,28.89 |q A Silken Garb/Rescue Firaelion
 step
 goto 36.56,25.25
 kill Spider Queen |q A Silken Garb/Rescue Firaelion
-|tip Manually skip to the next step.
 step
 goto 30.95,27.38
 'Destroy _Cocoon_ |q A Silken Garb/Rescue Firaelion
@@ -3789,7 +3674,6 @@ goto 46.60,31.69 |q A Silken Garb/Talk to Firaelion |tip Drop down carefully her
 step
 goto 31.72,40.53
 'Open _Grahtwood_ |q A Silken Garb/Talk to Firaelion
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 79.41,51.78
 talk Firaelion
@@ -3811,8 +3695,10 @@ step
 goto 50.39,29.90
 'Take _Brackenkleaf's Heart_ |q Bosmer Insight/Take a Piece of Brackenleaf's Heart
 step
+goto 50.39,29.90
+'Listen to _Brackenleaf_ |q Bosmer Insight/Listen to Brackenleaf
+step
 goto grahtwood_base 76.15,62.02
-|tip Watch the dialogue.
 |tip She walks around so you may have to search for her.
 talk Glaras |q Bosmer Insight/Return to Glaras
 step
@@ -3828,7 +3714,6 @@ goto 65.99,64.50
 step
 goto 64.87,66.72
 'Use _Skyshard_ |q Carnival Conundrum |future
-|tip Manually skip to the next step.
 step
 goto 62.82,63.59
 talk Sarandel
@@ -3865,12 +3750,10 @@ wayshrine Elden Root
 step
 goto 19.70,50.82
 'Open _Upper Level_ |q The Great Tree/Talk to King Camoran Aeradan in Elden Root
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 82.38,49.04
 |tip Follow the path up.
 'Open _Mages Guild_ |q Carnival Conundrum |future
-|tip Manually skip to the next step.
 step
 goto eldenrootmagesguilddown_base 36.95,54.28
 talk Valaste |q Simply Misplaced/Talk to Valaste
@@ -3879,21 +3762,18 @@ step
 goto 66.79,34.61
 |tip He's in a shop area beneath the huge ramp walkway.
 talk Scholar Glaurolin |q Carnival Conundrum |future
-|tip Manually skip to the next step.
 step
 goto 64.68,36.39
 |tip Wait for Scholar Glaurolin.
 'Take _Akaviri Cultural Infiltration Document_ |q Carnival Conundrum |future
-|tip Manually skip to the next step.
 step
 goto 63.15,49.05
-|tip Watch the dialogue.
-talk Arch-Mage Shalidor |q Simply Misplaced/Talk to Shalidor
+talk Arch-Mage Shalidor
+'Wait for _Shalidor to Open the Portal_ |q Simply Misplaced/Wait for Shalidor to Open the Portal
 |only Aldmeri Dominion
 step
 goto eldenrootmagesguilddown_base 62.43,45.67
 'Use _Portal to the Shivering Isles_ |q Simply Misplaced/Enter Portal |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto gladeofthedivineshivering_base 50.15,56.46
@@ -3904,27 +3784,25 @@ goto 49.48,57.57
 'Enter _Portal to Vuldngrav_ |q Simply Misplaced/Enter the Portal
 |only Aldmeri Dominion
 step
-goto gladeofthedivinevuldngrav_base 49.54,70.34
-'Open _Vuldngrav Catacombs_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
+goto gladeofthedivinevuldngrav_base 58.94,64.02
+'Explore _Vuldngrav_ |q Simply Misplaced/Explore Vuldngrav
 |only Aldmeri Dominion
 step
 goto 60.97,64.09
-'Search _Chest_ |q Simply Misplaced/Examine the Chest |future
+'Search _Chest_ |q Simply Misplaced/Examine the Chest
 |only Aldmeri Dominion
 step
 goto 53.75,64.08
-kill Draugr |q Simply Misplaced/Defeat the Draugr
+'Defeat the _Draugr_ |q Simply Misplaced/Defeat the Draugr
 |only Aldmeri Dominion
 step
-goto 49.34,58.87
-'Use _Gate_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
+goto 49.65,31.47
+'Explore _Vuldngrav_ |q Simply Misplaced/Explore Vuldngrav
 |only Aldmeri Dominion
 step
 goto 50.06,25.32
 kill Korthor
-'Collect _Fork_ |q Simply Misplaced/Retrieve the Fork |future
+'Collect _Fork_ |q Simply Misplaced/Retrieve the Fork
 |only Aldmeri Dominion
 step
 goto 49.46,15.54
@@ -3963,11 +3841,8 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Aldmeri Dominion
 step
 goto 63.38,38.27
-kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
-|only Aldmeri Dominion
-step
-goto 63.38,38.27
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
+kill Rashomta the Spider
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
 |only Aldmeri Dominion
 step
 goto 51.14,45.94
@@ -3978,11 +3853,8 @@ goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
 |only Aldmeri Dominion
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
-|only Aldmeri Dominion
-step
-goto 30.23,46.39
-'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
+kill Sahdina the Scorpion
+'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
 |only Aldmeri Dominion
 step
 goto 44.05,47.80
@@ -4030,11 +3902,9 @@ turnin Simply Misplaced
 step
 goto 30.10,24.54
 'Open _Upper Level_ |q The Great Tree/Talk to King Camoran Aeradan in Elden Root
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 77.78,68.15
 'Open _Throne Room_ |q The Great Tree/Talk to King Camoran Aeradan in Elden Root
-|tip Manually skip to the next step.
 step
 goto eldenrootthroneroom_base 33.52,43.03
 talk King Camoran Aeradan
@@ -4047,26 +3917,27 @@ talk Prince Naemon |q The Honor of the Queen/Talk to Prince Naemon
 step
 goto 70.21,61.56
 'Open _Upper Level_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 64.65,82.33
 'Open _Fighters Guild_ |q The Dangerous Past |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto eldenrootfightersguildup_base 64.86,63.44
 |tip Go up the ramp.
-talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-All-Colors |future
+talk Guildmaster Sees-All-Colors 
+accept The Dangerous Past
+|only Aldmeri Dominion
+step
+goto 67.07,63.33
+'Wait for _Guildmaster Sees-All-Colors_ |q The Dangerous Past/Wait for Guildmaster Sees-All-Colors
 |only Aldmeri Dominion
 step
 goto 69.93,64.11
 'Use _Portal to Mzeneldt_ |q The Dangerous Past/Talk to Sees-All-Colors |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 'Next to you:
 talk Guildmaster Sees-All-Colors |q The Dangerous Past/Explore Mzeneldt |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto mzendeldt_base 18.24,50.22 |q The Dangerous Past/Explore Mzeneldt
@@ -4079,26 +3950,26 @@ goto 18.15,26.67
 step
 goto 28.06,20.19
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 42.56,20.20
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 63.82,20.15
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 83.98,43.62
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
 |only Aldmeri Dominion
 step
+goto 83.75,47.41
+'Witness _Scene_ |q The Dangerous Past/Witness the Scene
+|only Aldmeri Dominion
+step
 goto 83.49,47.77
-|tip Watch the dialogue.
-'Examine _Valasha's Journal_ |lorebook Valasha's Journal/3/13/17
+'Read _Valasha's Journal_ |q The Dangerous Past/Examine Valasha's Journal
 |only Aldmeri Dominion
 step
 goto 83.24,47.02
@@ -4107,7 +3978,6 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 step
 goto 83.86,64.71
 'Open _Heavy Door_ |q The Dangerous Past/Search Mzeneldt
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 62.30,71.94
@@ -4115,19 +3985,17 @@ goto 62.30,71.94
 |only Aldmeri Dominion
 step
 goto 51.80,71.30
-'Examine _Endarre's Log_ |lorebook Endarre's Log/3/22/22
+'Read _Endarre's Log_ |lorebook Endarre's Log/3/22/22
 |only Aldmeri Dominion
 step
 goto 44.87,65.55
 |tip Collect 2 Red Crystals.
 kill Dwarven Spiders
 'Collect _Red Crystal_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 44.80,65.69
 'Use _Crystal Stand_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 44.74,71.38
@@ -4143,11 +4011,10 @@ goto 39.13,92.08
 step
 goto 37.06,62.85
 'Open _Heavy Door_ |q The Dangerous Past/Retrieve the Crystal and the Tome
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 37.34,48.42
-'Examine _Ostarand's Diary_ |lorebook Ostarand's Diary/3/4/23
+'Read _Ostarand's Diary_ |lorebook Ostarand's Diary/3/4/23
 |only Aldmeri Dominion
 step
 goto 37.34,48.42
@@ -4163,13 +4030,15 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 |only Aldmeri Dominion
 step
 goto 36.28,45.64
-|tip Watch the dialogue.
-talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade |future
+'Wait for _Sees-All-Colors_ |q The Dangerous Past/Wait for Sees-All-Colors
+|only Aldmeri Dominion
+step
+goto 36.28,45.64
+talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade
 |only Aldmeri Dominion
 step
 goto 37.04,45.50
 'Use _Portal to the Guildhall_ |q The Dangerous Past/Talk to Merric at-Aswala |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto eldenrootfightersguildup_base 65.81,61.38
@@ -4179,36 +4048,26 @@ turnin The Dangerous Past
 step
 goto eldenrootfightersguildown_base 29.29,24.16
 'Open _Upper Level_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto eldenrootcrafting_base 61.84,79.87
-talk Bera Moorsmith
-accept The Prismatic Core
-step
-goto 14.45,53.61
+goto eldenrootcrafting_base 14.45,53.61
 'Open _Ground Level_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto eldenrootservices_base 53.44,50.84
 'Use _Elden Root_
 'Travel to _Haven_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 81.25,63.71
 |tip Collect 12 mudcrab eyes.
 kill Mudcrabs |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto haven_base 58.44,35.20
 'Open _Haven City Gates_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto 25.21,49.91 |q Carnival Conundrum/.*Aid Carnival Performers.*
 step
 goto 34.39,70.95
 'Open _Mystical Trunk_ |q Carnival Conundrum/.*Aid Carnival Performers.*
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 64.72,74.09
 talk Enda
@@ -4232,20 +4091,16 @@ step
 goto 60.97,75.13
 talk Captain Linwen |q Luck of the Albatross/Enter the Cave of Broken Sails |future
 'Tell her _That's all i need to know._
-|tip Manually skip to the next step.
 step
 goto 61.11,75.50
 'Open _Cave of Broken Sails_ |q Luck of the Albatross/Enter the Cave of Broken Sails |future
-|tip Manually skip to the next step.
 step
 goto caveofbrokensails_base 77.34,71.94
 'Search _Albatross Crewman_ |q Luck of the Albatross/Search for Survivors |future
-|tip Manually skip to the next step.
 step
 goto 79.97,79.52
 |tip Follow the path.
 'Search _Albatross Crewman_ |q Luck of the Albatross/Search for Survivors
-|tip Manually skip to the next step.
 step
 goto 81.94,86.74
 'Search _Albatross Crewman_ |q Luck of the Albatross/Search for Survivors
@@ -4273,7 +4128,6 @@ talk Decius |q Forever Bound/Talk to Decius
 step
 goto 62.42,81.29
 'Use _Hidden Lever_ |q Forever Bound/.*Disrupt the Ritual.*
-|tip Manually skip to the next step.
 step
 goto 67.99,81.23
 'Use _Musius's Skull_ |q Forever Bound/.*Disrupt the Ritual.* |count 1
@@ -4287,6 +4141,9 @@ step
 goto 67.62,81.37
 talk Decius
 turnin Forever Bound
+step
+goto 46.67,81.30
+'Locate the _Imperial Vault_ |q Luck of the Albatross/Locate the Imperial Vault
 step
 goto 42.05,89.55
 'Examine _Sanctuary: Final Assessment_ |lorebook Sanctuary: Final Assessment/3/10/43
@@ -4338,7 +4195,6 @@ turnin Luck of the Albatross
 step
 goto 44.94,7.64
 'Open _Grahtwood_ |q Scars Never Fade |future
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 55.79,76.78
 talk Soldier Alque
@@ -4355,7 +4211,6 @@ goto 51.31,75.18
 step
 goto 51.16,75.68
 talk No-Fingers |q Scars Never Fade/Question Tribal Leadership
-|tip Manually skip to the next step.
 step
 goto 51.81,75.35
 'Take _Bucket of Water_ |q Scars Never Fade/Bucket of Water
@@ -4368,24 +4223,26 @@ goto 51.47,78.72
 talk Slim-Jah |q Scars Never Fade/Question Tribal Leadership
 |tip Persaude her.
 step
+goto 51.59,76.57
+'Attend the _Meeting_ |q Scars Never Fade/Attend the Meeting
+step
+goto 51.59,76.57
+'Observe the _Meeting_ |q Scars Never Fade/Observe the Meeting
+step
 goto 51.60,76.53
-|tip Watch the dialogue.
-talk No-Fingers |q Scars Never Fade/Talk to No-Fingers |future
+talk No-Fingers |q Scars Never Fade/Talk to No-Fingers
 step
 goto 55.06,78.65
 'Search for _Hunters_
 kill Gray Mire Hunter |q Scars Never Fade/Track Down and Kill Slim-Jah's Hunters
-|tip Manually skip to the next step.
 step
 goto 51.69,79.57
 'Search for _Hunters_
 kill Gray Mire Hunter |q Scars Never Fade/Track Down and Kill Slim-Jah's Hunters
-|tip Manually skip to the next step.
 step
 goto 50.07,77.59
 'Search for _Hunters_
 kill Gray Mire Hunter |q Scars Never Fade/Track Down and Kill Slim-Jah's Hunters
-|tip Manually skip to the next step.
 step
 goto 48.58,79.85
 kill Gray Mire Hunter |q Scars Never Fade/Track Down and Kill Slim-Jah's Hunters
@@ -4397,7 +4254,6 @@ talk No-Fingers |q Scars Never Fade/Meet No-Fingers
 step
 goto 46.85,80.04
 'Open _Sea Cave_ |q Scars Never Fade/Kill Slim-Jah and Mother Lightning
-|tip Manually skip to the next step.
 step
 goto greymire_base 76.32,72.80 |q Scars Never Fade/Kill Slim-Jah and Mother Lightning
 step
@@ -4408,7 +4264,6 @@ kill Slim-Jah and Mother Lightning |q Scars Never Fade/Kill Slim-Jah and Mother 
 step
 goto 48.82,90.60
 'Open _The Gray Mire_ |q Scars Never Fade/Return to the Gray Mire
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 48.71,81.12 |q Scars Never Fade/Return to the Gray Mire
 step
@@ -4430,8 +4285,9 @@ talk Dringoth
 accept Keeper of Bones
 step
 goto 47.04,68.47
+'Open _Sacks of Bones_ |q Keeper of Bones/Recover Dringoth's Bones from the Worm Cult
 kill Worm Cult enemies
-'Collect _Dringoth's Bones from the Worm Cult_ |q Keeper of Bones/Recover Dringoth's Bones from the Worm Cult
+'Recover _Dringoth's Bones from the Worm Cult_ |q Keeper of Bones/Recover Dringoth's Bones from the Worm Cult
 step
 'Use _Complete Skeleton_ |q Keeper of Bones/Assemble Dringoth
 |tip You need to walk a bit to get the prompt.
@@ -4439,8 +4295,7 @@ step
 talk Dringoth |q Keeper of Bones/Talk to Dringoth
 step
 goto 49.87,66.26
-|tip Watch the dialogue.
-'Investigate _Dig Site_ |q Keeper of Bones/Investigate Dig Site
+'Investigate the _Dig Site_ |q Keeper of Bones/Investigate Dig Site
 step
 talk Dringoth |q Keeper of Bones/Talk to Dringoth
 step
@@ -4459,28 +4314,26 @@ goto boneorchard_base 62.99,42.33
 'Use _Nirenan's Horn_ |q Keeper of Bones/Awaken Nirenan
 step
 goto 62.99,42.33
-|tip Watch the dialogue.
 'Open _Heart of the Barrowbough_ |q Keeper of Bones/Enter the Heart of the Barrowbough
 step
+goto 29.44,35.35
+'Witness the _Gathering of Old Bones_ |q Keeper of Bones/Witness the Gathering of Old Bones
+step
 goto 31.61,37.89
-|tip Watch the dialogue.
-talk Olphras|q Keeper of Bones/Talk to Olphras |future
+talk Olphras|q Keeper of Bones/Talk to Olphras
 |tip Persuade her.
 step
 goto 42.89,42.67
 'Open _Barrobough Alcove_ |q Keeper of Bones/Repel the Worm Cult
-|tip Manually skip to the next step.
 step
 goto 47.56,62.95
 kill the enemies |q Keeper of Bones/Repel the Worm Cult
 step
 goto 49.41,67.12
 'Open _Barrowbough Exit_ |q Keeper of Bones/Talk to Dringoth Outside
-|tip Manually skip to the next step.
 step
 goto 56.89,91.07
 'Open _Bone Orchard_ |q Keeper of Bones/Talk to Dringoth Outside
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 47.65,65.93
 talk Dringoth
@@ -4492,7 +4345,6 @@ accept The Grip of Madness
 step
 goto 44.75,72.37
 'Use _Skyshard_ |q The Grip of Madness/Talk to Captain Elonthor
-|tip Manually skip to the next step.
 step
 goto 44.59,75.80
 wayshrine Southpoint
@@ -4529,7 +4381,6 @@ step
 goto 39.35,78.64
 |tip dismiss companion as not to kill him
 'Hit _Scout Fironthor enough to keep his attention_ |q The Grip of Madness/Save the Scouts
-|tip Manually skip to the next step.
 step
 goto 39.12,72.92
 'Hit _Scout Malvir enough to keep his attention_ |q The Grip of Madness/Save the Scouts
@@ -4550,7 +4401,6 @@ talk Rufinus |q The Grip of Madness/Talk to Rufinus
 step
 goto 36.53,73.20
 'Open _Daraneth's Basement Laboratory_ |q The Grip of Madness/Collect the Old Scroll
-|tip Manually skip to the next step.
 step
 goto 36.84,72.78
 'Take _Old Scroll_ |q The Grip of Madness/Collect the Old Scroll
@@ -4560,7 +4410,6 @@ step
 goto 37.42,77.48
 'Use _Old Scroll on Locked Door_
 'Open _Cathedral of the Golden Path_ |q The Grip of Madness/Enter the Cathedral |future
-|tip Manually skip to the next step.
 step
 goto southpoint_base 48.72,81.60
 'Confront the _Mayor_ |q The Grip of Madness/Confront the Mayor |future
@@ -4571,53 +4420,46 @@ step
 goto 56.78,19.88
 talk Sheogorath |q The Grip of Madness/Talk to Sheogorath
 step
-goto 45.39,19.24 |q The Grip of Madness/Find a Way Out of the Catacombs |tip Talk to Rufinus if you didn't kill him earlier.
+goto 45.39,19.24
+talk Rufinus |q The Grip of Madness/Find a Way Out of the Catacombs
 step
 goto 33.59,27.06
 'Open _Central Catacombs_ |q The Grip of Madness/Find a Way Out of the Catacombs
-|tip Manually skip to the next step.
 step
 goto 61.13,27.43 |q The Grip of Madness/Find a Way Out of the Catacombs
 step
 goto 61.47,16.23 |q The Grip of Madness/Find a Way Out of the Catacombs
 step
-goto 49.00,23.14 |q The Grip of Madness/Find a Way Out of the Catacombs
+goto 49.00,23.14
+'Find a _Way Out of the Catacombs_ |q The Grip of Madness/Find a Way Out of the Catacombs
 step
 goto 63.32,17.09
-'Open _East Sepulchre_ |q The Grip of Madness/Lower the Bridge |future
-|tip Manually skip to the next step.
-step
-goto 81.79,17.17 |q The Grip of Madness/Lower the Bridge
+'Open _East Sepulchre_ |q The Grip of Madness/Lower the Bridge
 step
 goto 76.65,30.19
 'Use _Lever_ |q The Grip of Madness/Lower the Bridge
 step
 goto 64.32,17.38
 'Open _Central Catacombs_ |q The Grip of Madness/Cross the Bridge
-|tip Manually skip to the next step.
 step
 goto 47.61,37.68
 talk Sheogorath |q The Grip of Madness/Cross the Bridge
-'Tell him _I'll fight your friend._
 step
 goto 47.61,37.68
 kill Free Will |q The Grip of Madness/Destroy Free Will
 step
 goto 48.98,61.65
 'Open _Cathedral_ |q The Grip of Madness/Confront the Mayor
-|tip Manually skip to the next step.
 step
 goto 48.70,80.12
 talk Mayor Aulus |q The Grip of Madness/Confront the Mayor
 step
 goto 48.49,83.56
-|tip Watch the dialogue.
 talk Sheogorath
 turnin The Grip of Madness
 step
 'Open _Grahtwood_ Map
 'Travel to _Gray Mire_ |q The Wandering Minstrel/Find Sorion at Sweetbreeze Cottage
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 53.55,66.48 |q Passage Denied |future
 step
@@ -4627,7 +4469,6 @@ accept Passage Denied
 step
 goto 56.55,66.50
 'Open _Ne Salas_ |q Passage Denied/Shut Down the Covenant Portal
-|tip Manually skip to the next step.
 step
 goto nesalas_base 12.91,33.73 |q Passage Denied/Shut Down the Covenant Portal
 step
@@ -4635,18 +4476,15 @@ goto 15.66,76.01 |q Passage Denied/Shut Down the Covenant Portal
 step
 goto 57.43,57.64
 'Use _Skyshard_ |q Passage Denied/Shut Down the Covenant Portal
-|tip Manually skip to the next step.
 step
 goto 64.11,72.37
 kill Lieutenant Khari |q Passage Denied/Shut Down the Covenant Portal
-|tip Manually skip to the next step.
 step
 goto 73.93,72.32
 'Use _Ayleid Wand of Blockade_ |q Passage Denied/Shut Down the Covenant Portal
 step
 goto 83.58,9.27
 'Open _Grahtwood_ |q Passage Denied/Talk to Cirmo
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 55.37,66.35
 talk Cirmo
@@ -4667,13 +4505,11 @@ goto 53.45,64.17
 step
 goto 53.08,64.03
 'Climb _Grahtwood_ |q The Wandering Minstrel/Talk to Enda
-|tip Manually skip to the next step.
 step
 goto 49.14,59.60 |q Wanted: Sgolag |future
 step
 goto 52.45,59.84
 'Open _Mobar Mine_ |q Wanted: Sgolag |future
-|tip Manually skip to the next step.
 step
 goto mobarmine_base 88.30,75.21
 talk Adainurr
@@ -4686,7 +4522,6 @@ step
 goto 39.13,47.71
 |tip Up on the wooden walkway.
 'Use _Skyshard_ |q Wanted: Sgolag/Collect Sgolag's Head
-|tip Manually skip to the next step.
 step
 goto 17.02,51.27 |q Wanted: Sgolag/Collect Sgolag's Head
 step
@@ -4695,7 +4530,6 @@ kill Sgolag |q Wanted: Sgolag/Collect Sgolag's Head
 step
 goto 88.50,81.18
 'Open _Grahtwood_ |q Wanted: Sgolag/Talk to Curinaire
-|tip Manually skip to the next step.
 step
 goto eldenrootgroundfloor_base 28.84,85.23 |q Wanted: Sgolag/Talk to Curinaire
 step
@@ -4708,7 +4542,6 @@ step
 goto eldenrootservices_base 53.44,51.66
 'Use _Elden Root_
 'Travel to _Gray Mire_ |q The Wandering Minstrel/Talk to Enda
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 64.51,74.13
 talk Enda
@@ -4736,7 +4569,6 @@ goto eldenrootgroundfloor_base 74.35,73.46
 step
 goto 75.40,62.54
 'Use _Skyshard_ |q The Honor of the Queen/Talk to Ambassador Tarinwe
-|tip Manually skip to the next step.
 step
 goto 34.77,75.37
 |tip Go upstairs inside Altmer Embassy.
@@ -4745,7 +4577,6 @@ step
 goto 45.07,80.87
 talk Corporal Malin |q The Honor of the Queen/Investigate the Storeroom
 |tip Intimidate him.
-|tip Manually skip to the next step.
 step
 goto 45.25,81.30
 'Open _Storehouse_ |q The Honor of the Queen/Investigate the Storeroom
@@ -4759,9 +4590,11 @@ step
 goto 45.05,80.44
 talk Prince Naemon |q The Honor of the Queen/Return to the Altmer Embassy
 step
+goto 31.97,56.14
+'Go to the _Ancient Ruins_ |q The Honor of the Queen/Go to the Ancient Ruins
+step
 goto 31.23,54.12
-'Examine _Wood Elf Worker_ |q The Honor of the Queen/Search the Ancient Ruins |future
-|tip Manually skip to the next step.
+'Examine _Wood Elf Worker_ |q The Honor of the Queen/Search the Ancient Ruins
 step
 goto 25.33,49.32
 'Search _Broken Cart_ |q The Honor of the Queen/Search the Ancient Ruins
@@ -4782,7 +4615,6 @@ talk Azareth |q The Honor of the Queen/Talk to Azareth
 step
 goto 62.89,37.69
 'Open _The Middens_ |q The Honor of the Queen/Enter the Middens |future
-|tip Manually skip to the next step.
 step
 goto themiddens_base 48.72,39.91 |q The Honor of the Queen/Search the Middens for Ambassador Tarinwe |future
 step
@@ -4801,11 +4633,9 @@ kill Falion |q The Honor of the Queen/Search the Middens for Ambassador Tarinwe 
 step
 'Open _Grahtwood_ Map
 'Travel to _Elden Root_ |q The Honor of the Queen/Return to Elden Root |future
-|tip Manually skip to the next step.
 step
 goto eldenrootservices_base 32.70,26.16
 'Open _Upper Level_ |q The Honor of the Queen/Return to the Elden Root Throne Room |future
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 78.02,67.63
 |tip Go up the ramp.
@@ -4824,7 +4654,6 @@ talk Meleras |q Fit to Rule/Talk to Meleras
 step
 goto 70.27,61.45
 'Open _Upper Level_ |q The Unquiet Dead |future
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 29.69,24.11
 'Open _Ground Level_ |q The Unquiet Dead |future
@@ -4851,11 +4680,9 @@ goto 70.21,36.06 |q Storgh's Bow |future
 step
 goto 72.19,36.19
 'Open _Vinedeath Cave_ |q Storgh's Bow |future
-|tip Manually skip to the next step.
 step
 goto vindeathcave_base 73.72,74.56
 'Use _Skyshard_ |q Storgh's Bow |future
-|tip Manually skip to the next step.
 step
 goto 66.04,72.00
 'Examine _Storgh's Bow_
@@ -4866,12 +4693,10 @@ goto 65.48,71.76
 step
 goto 32.24,76.68
 kill Madruin |q Storgh's Bow/Deliver the Bow to Orthelos
-|tip Manually skip to the next step.
 step
 goto 15.64,26.00
 |tip Follow the path through the vine door.
 'Open _Grahtwood_ |q Storgh's Bow/Deliver the Bow to Orthelos
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 72.75,40.47
 talk Valarril
@@ -4879,14 +4704,12 @@ accept The Unquiet Dead
 step
 goto 72.66,43.79
 'Rescue _Eleril_ |q The Unquiet Dead/Rescue Acolytes
-|tip Manually skip to the next step.
 step
 goto 70.06,43.76
 'Examine _Magic from the Sky_ |lorebook Magic from the Sky/1/15/3
 step
 goto 68.73,46.23
 'Rescue _Yalorasse_ |q The Unquiet Dead/Rescue Acolytes
-|tip Manually skip to the next step.
 step
 goto 71.23,49.32
 'Rescue _Kelumend_ |q The Unquiet Dead/Rescue Acolytes
@@ -4909,7 +4732,6 @@ talk Pale Sentinel |q The Unquiet Dead/Talk to the Pale Sentinel
 step
 goto 71.91,46.05
 'Open _Ossuary Crypt_ |q The Unquiet Dead/Enter Ossuary Crypt |future
-|tip Manually skip to the next step.
 step
 'Next to you:
 talk Pale Sentinel |q The Unquiet Dead/Talk to the Pale Sentinel |future
@@ -4969,12 +4791,10 @@ turnin The Unquiet Dead
 step
 goto 47.89,82.20
 'Use _Portal to Ossuary of Telacar_ |q Until Death/Use Dog Whistle
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 71.28,52.91
 'Use _Ossuary_
 'Travel to _Elden Root Temple_ |q Until Death/Use Dog Whistle
-|tip Manually skip to the next step.
 step
 goto 58.30,40.17
 'Use the _Dog Whistle_ |q Until Death/Use Dog Whistle
@@ -4998,7 +4818,6 @@ goto 56.37,36.65
 step
 goto 58.97,31.98
 'Use _Skyshard_ |q Eyes of Azura |future
-|tip Manually skip to the next step.
 step
 goto 60.20,32.02
 |tip In the tree house.
@@ -5024,7 +4843,6 @@ step
 goto 55.09,27.04
 'Use _Cormount_
 'Travel to _Elden Root Temple_ |q Rare Imports/Talk to Enthoras
-|tip Manually skip to the next step.
 step
 goto 51.64,40.32
 talk Enthoras |q Rare Imports/Talk to Enthoras
@@ -5064,15 +4882,16 @@ goto 52.23,32.20
 step
 goto 51.92,31.60
 'Open _Laeloria Ruins_ |q Eyes of Azura/Find Culanwe
-|tip Manually skip to the next step.
 step
-goto laeloriaruins_base 53.02,80.96
+goto laeloriaruins_base 59.44,81.36
+'Find _Culanwe_ |q Eyes of Azura/Find Culanwe
+step
+goto 53.02,80.96
 |tip Watch the dialogue.
-kill Irrai |q Eyes of Azura/Defeat Irrai |future
+kill Irrai |q Eyes of Azura/Defeat Irrai
 step
 goto 44.93,83.00
 talk Vastarie |q Eyes of Azura/Pursue Irrai
-|tip Manually skip to the next step.
 step
 goto 42.05,81.32
 talk Irrai |q Eyes of Azura/Pursue Irrai
@@ -5088,15 +4907,12 @@ step
 goto 70.17,18.89
 |tip Watch the dialogue.
 'Use _Portal to Coldharbour_ |q Eyes of Azura/Close Portal to Coldharbour
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 52.94,30.41
 'Destroy _Soul Prison_ |q Eyes of Azura/Close Portal to Coldharbour
-|tip Manually skip to the next step.
 step
 goto 52.60,30.50
 'Destroy _Soul Prison_ |q Eyes of Azura/Close Portal to Coldharbour
-|tip Manually skip to the next step.
 step
 goto 52.80,30.69
 |tip Go upstairs.
@@ -5107,11 +4923,9 @@ talk Vastarie |q Eyes of Azura/Talk to Vastarie
 step
 goto 52.77,30.48
 'Use _Portal to Laeloria_ |q Eyes of Azura/Return to Azura Shrine
-|tip Manually skip to the next step.
 step
 goto 52.27,32.21
 talk Vastarie |q Eyes of Azura/Return to Azura Shrine
-|tip Manually skip to the next step.
 step
 goto 53.40,35.08
 talk Azura Shrine
@@ -5119,13 +4933,11 @@ turnin Eyes of Azura
 step
 'Open _Grahtwood_ Map
 'Travel to _Cormount_ |q Pact Advocate/Talk to Treethane Rolon
-|tip Manually skip to the next step.
 step
 goto 62.70,28.21 |q Pact Advocate/Talk to Treethane Rolon
 step
 goto 68.38,31.54
 'Open _Sacred Cave_ |q Pact Advocate/Talk to Treethane Rolon
-|tip Manually skip to the next step.
 step
 goto karthdar_base 31.03,31.11
 talk Treethane Rolon |q Pact Advocate/Talk to Treethane Rolon
@@ -5141,7 +4953,6 @@ talk Orchelos |q Pact Advocate/.*Find Evidence Against Spinner Eranas.* |count 1
 step
 goto 12.97,31.03
 'Open _Karthdar_ |q Pact Advocate/Collect Testimony and Evidence
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 66.70,30.37 |q Pact Advocate/Collect Testimony and Evidence
 step
@@ -5171,7 +4982,6 @@ goto 64.78,31.84
 step
 goto 68.38,31.54
 'Open _Sacred Cave_ |q Pact Advocate/Make an Accusation
-|tip Manually skip to the next step.
 step
 goto karthdar_base 63.32,31.36
 talk Treethane Rolon |q Pact Advocate/Make an Accusation
@@ -5198,7 +5008,6 @@ talk Aranak |q Pact Advocate/Talk to Aranak |or |future
 step
 goto 46.17,50.51
 'Open _Judgment Chamber_ |q Pact Advocate/Escort Gathiel to the Judgment Chamber |future
-|tip Manually skip to the next step.
 step
 goto 75.75,76.49
 'Escort _Gathiel to the Judgment Chamber_ |q Pact Advocate/Escort Gathiel to the Judgment Chamber |or |future
@@ -5212,7 +5021,6 @@ goto 75.75,76.49
 step
 goto 46.68,53.62
 'Open _Sacred Cave_ |q Pact Advocate/Return to Treethane Rolon
-|tip Manually skip to the next step.
 step
 goto 34.95,31.89
 talk Treethane Rolon
@@ -5220,18 +5028,15 @@ turnin Pact Advocate
 step
 goto grahtwood_base 68.50,31.53
 'Open _Karthdar_ |q The Blacksap's Hold |future
-|tip Manually skip to the next step.
 step
 goto 64.85,36.29
 'Use _Skyshard_ |q The Blacksap's Hold |future
-|tip Manually skip to the next step.
 step
 goto 65.21,39.59 |q The Blacksap's Hold |future |tip Drop down the waterfall carefully.
 step
 goto 61.93,39.57
 'Use _Elden Root Temple_
 'Travel to _Cormount_ |q The Blacksap's Hold |future
-|tip Manually skip to the next step.
 step
 goto 58.10,27.05 |q The Blacksap's Hold |future
 step
@@ -5247,7 +5052,6 @@ talk Maeroth |q The Blacksap's Hold/Talk to Maeroth
 step
 goto 75.56,49.33
 talk Gelthior |q The Blacksap's Hold/Leave the Secure Location
-|tip Manually skip to the next step.
 step
 goto 39.08,46.28
 talk Forinor |q The Blacksap's Hold/Talk to Forinor to Open Portal
@@ -5257,26 +5061,24 @@ goto 29.93,49.08
 step
 goto grahtwood_base 57.79,21.30
 'Use _Foyer_ |q The Blacksap's Hold/Meet Treethane Iirdel
-|tip Manually skip to the next step.
 step
 goto 57.69,22.03
 'Use _Treethane Audience Hall_ |q The Blacksap's Hold/Meet Treethane Iirdel
-|tip Manually skip to the next step.
 step
 goto 57.58,21.16
-|tip Watch the dialogue.
-talk Treethane lierdel |q The Blacksap's Hold/Talk to Treethane Iirdel |future
+'Listen to _Dispute_ |q The Blacksap's Hold/Meet Treethane Iirdel
+step
+goto 57.58,21.16
+talk Treethane lierdel |q The Blacksap's Hold/Talk to Treethane Iirdel
 step
 goto 57.55,21.15
 'Take _Iirdel's Journal_ |q The Blacksap's Hold/Collect Iirdel's Journal
 step
 goto 57.66,22.05
-'Open _Foyer_ |q The Blacksap's Hold/Secure a Meeting with Lorchon
-|tip Manually skip to the next step.
+'Use _Foyer_ |q The Blacksap's Hold/Secure a Meeting with Lorchon
 step
 goto 57.78,21.44
 'Open _Cormount_ |q The Blacksap's Hold/Secure a Meeting with Lorchon
-|tip Manually skip to the next step.
 step
 goto 56.38,20.42
 talk Nallion |q The Blacksap's Hold/Secure a Meeting with Lorchon
@@ -5295,7 +5097,6 @@ accept Lost in Study
 step
 goto 47.70,22.61
 'Open _Reliquary Ruins_ |q Lost in Study/Talk to Laranalda
-|tip Manually skip to the next step.
 step
 goto reliquaryofstars_base 52.35,87.93 |q Lost in Study/Talk to Laranalda
 step
@@ -5304,7 +5105,6 @@ talk Laranalda |q Lost in Study/Talk to Laranalda
 step
 goto 48.17,55.78
 'Open _Flesh Gardens_ |q Lost in Study/Find Tedryni
-|tip Manually skip to the next step.
 step
 goto 48.32,43.78
 talk Ukaezai |q Lost in Study/Find Tedryni
@@ -5319,7 +5119,6 @@ talk Tedryni |q Lost in Study/Find Tedryni
 step
 goto 39.29,21.60
 'Open _Hall of Wisdom_ |q Lost in Study/Find Behelir
-|tip Manually skip to the next step.
 step
 goto 24.22,24.23 |q Lost in Study/Find Behelir
 step
@@ -5334,12 +5133,10 @@ goto 24.95,31.83
 step
 goto 22.38,34.64
 talk Behelir |q Lost in Study/Find Behelir
-|tip Manually skip to the next step.
 step
 goto 10.82,26.82
 kill Watcher
 'Collect _Watcher Eye_ |q Lost in Study/Acquire Watcher Eye |future
-|tip Manually skip to the next step.
 step
 goto 8.65,29.34
 'Unlock _Sealed Chest_ |q Forbidden Love/Find What the Mates of Metal Unlock
@@ -5355,7 +5152,6 @@ goto 23.06,35.72
 step
 goto 23.38,33.69
 'Deactivate _Lens_ |q Lost in Study/Find Behelir
-|tip Manually skip to the next step.
 step
 goto 22.37,34.60
 talk Behelir |q Lost in Study/Find Behelir
@@ -5374,7 +5170,6 @@ goto 29.80,56.55 |q Lost in Study/Return to Laranalda
 step
 goto 36.99,57.59
 'Open _Reliquary Ruins_ |q Lost in Study/Return to Laranalda
-|tip Manually skip to the next step.
 step
 goto 42.93,74.09
 talk Laranalda
@@ -5388,7 +5183,6 @@ goto 48.06,57.56 |q Heart of the Matter/Explore the Hall of Might
 step
 goto 55.17,57.54
 'Open _Hall of Might_ |q Heart of the Matter/Explore the Hall of Might
-|tip Manually skip to the next step.
 step
 goto 70.56,32.83
 'Examine _The Black Year_ |lorebook The Black Year/3/16/32
@@ -5414,27 +5208,26 @@ goto 76.53,50.02 |q Heart of the Matter/Pursue Ukaezai
 step
 goto 75.11,59.07
 'Use _Hall of Might Switch_ |q Heart of the Matter/Pursue Ukaezai
-|tip Manually skip to the next step.
 step
 goto 70.47,53.78
 talk Laranalda |q Heart of the Matter/Pursue Ukaezai
-|tip Manually skip to the next step.
 step
 goto 71.44,50.40
 'Open _Reliquary Vault_ |q Heart of the Matter/Pursue Ukaezai |future
-|tip Manually skip to the next step.
+step
+goto reliquaryvaulttop_base 53.72,52.47
+'Confront _Ukaezai_ |q Heart of the Matter/Confront Ukaezai |future
 step
 goto reliquaryvaultbottom_base 61.68,25.84
-|tip Watch the dialogue.
-'Take _Heart of Anumaril_ |q Heart of the Matter/Recover the Heart of Anumaril |future
+'Take _Heart of Anumaril_ |q Heart of the Matter/Recover the Heart of Anumaril
 step
 goto 54.71,62.94
 |tip Use the Heart of Anumaril on the Fractured Essences that leave her body
+|tip This happens 3 times.
 kill Ukaezai |q Heart of the Matter/Defeat Ukaezai
 step
 goto 21.06,88.20
 'Open _Reliquary of Stars_ |q Heart of the Matter/Bring the Heart of Anumaril to Laranalda
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 46.83,26.79
 talk Laranalda
@@ -5446,34 +5239,33 @@ step
 goto 48.26,27.49 |q The Blacksap's Hold/Find the Site of the Massacre
 step
 goto 49.69,20.38
-talk Lorchon |q The Blacksap's Hold/Talk to Lorchon |future
+'Find the _Site of the Massacre_ |q The Blacksap's Hold/Find the Site of the Massacre
+step
+goto 49.69,20.38
+talk Lorchon |q The Blacksap's Hold/Talk to Lorchon
 step
 goto 55.95,24.58 |q The Blacksap's Hold/Locate Gorinir
 step
 goto 63.79,24.86
 'Open _Ancient Cave_ |q The Blacksap's Hold/Locate Gorinir
-|tip Manually skip to the next step.
 step
-goto coromount_base 44.26,13.90 |q The Blacksap's Hold/Locate Gorinir |future
+goto coromount_base 44.26,13.90
+'Locate _Gorinir_ |q The Blacksap's Hold/Locate Gorinir
 step
 goto 57.33,14.95
-talk Gorinir |q The Blacksap's Hold/Talk to Gorinir |future
+talk Gorinir |q The Blacksap's Hold/Talk to Gorinir
 step
 'Open _Grahtwood_ Map
 'Travel to _Cormount_ |q The Blacksap's Hold/Defend Dominion Camps from Blacksap Constructs
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 58.40,25.88
 kill Lurcher |q The Blacksap's Hold/Defend Dominion Camps from Blacksap Constructs
-|tip Manually skip to the next step.
 step
 goto 56.68,25.59
 kill Lurcher |q The Blacksap's Hold/Defend Dominion Camps from Blacksap Constructs
-|tip Manually skip to the next step.
 step
 goto 54.19,25.34
 kill Lurcher |q The Blacksap's Hold/Defend Dominion Camps from Blacksap Constructs
-|tip Manually skip to the next step.
 step
 goto 53.81,22.99
 kill Lurcher |q The Blacksap's Hold/Defend Dominion Camps from Blacksap Constructs
@@ -5481,8 +5273,10 @@ step
 goto 53.61,24.63 |q The Blacksap's Hold/Rendezvous with the Vinedusk in Cormount
 step
 goto 55.46,22.67
-'Use _Portal to Secure Location_ |q The Blacksap's Hold/Talk to Maeroth |future
-|tip Manually skip to the next step.
+'Redezvous with the _Vinedusk in Cormount_ |q The Blacksap's Hold/Rendezvous with the Vinedusk in Cormount
+step
+goto 55.46,22.67
+'Use _Portal to Secure Location_ |q The Blacksap's Hold/Talk to Maeroth
 step
 goto cormountprison_base 59.42,40.74
 |tip Watch the dialogue.
@@ -5491,12 +5285,10 @@ turnin The Blacksap's Hold
 step
 goto 29.56,49.07
 'Use _Portal to Cormount_ |q The Wounded Wood |future
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 55.09,27.02
 'Use _Cormount_
 'Travel to _Elden Root Temple_ |q The Wounded Wood |future
-|tip Manually skip to the next step.
 step
 goto 56.42,40.19 |q The Wounded Wood |future
 step
@@ -5586,7 +5378,10 @@ goto 25.63,24.50
 accept Enemies at the Gate
 step
 goto 24.00,27.67
-talk Sharnag gro-Barkbite |q Enemies at the Gate/Talk to Sharnag |future
+'Go to _Barkbite Stronghold_ |q Enemies at the Gate/Go to Barkbite Stronghold
+step
+goto 24.00,27.67
+talk Sharnag gro-Barkbite |q Enemies at the Gate/Talk to Sharnag
 step
 goto 20.72,28.17
 |tip Inside the building.
@@ -5610,8 +5405,10 @@ goto 21.02,28.73
 talk Shaman Bogham |q Enemies at the Gate/Give the Items to Shaman Bogham
 step
 goto 21.02,28.73
-|tip Watch the dialogue.
-talk Shaman Bogham |q Enemies at the Gate/Talk to Shaman Bogham |future
+'Wait for _Shaman Bogham to Complete His Testing_ |q Enemies at the Gate/Wait for Shaman Bogham to Complete His Testing
+step
+goto 21.02,28.73
+talk Shaman Bogham |q Enemies at the Gate/Talk to Shaman Bogham
 step
 goto 21.50,28.23 |q Enemies at the Gate/Collect Venom Sac from Broodmother
 step
@@ -5622,7 +5419,10 @@ kill Broodmother
 'Collect _Venom Sac from Broodmother_ |q Enemies at the Gate/Collect Venom Sac from Broodmother
 step
 goto 59.11,10.70
-talk Namoroth |q Enemies at the Gate/Talk to Namoroth |future
+'Return to _Reman's Bluff_ |q Enemies at the Gate/Return to Reman's Bluff
+step
+goto 59.11,10.70
+talk Namoroth |q Enemies at the Gate/Talk to Namoroth
 step
 goto grahtwood_base 22.72,26.42
 kill the Red Sun Bandits |q Enemies at the Gate/Kill the Red Sun Bandits
@@ -5684,11 +5484,9 @@ goto 28.00,22.71
 step
 goto 28.78,22.41
 'Use _Skyshard_ |q A Chief Concern/Meet Gargak's Ally in Abandoned Iron Mine
-|tip Manually skip to the next step.
 step
 goto 28.64,22.13
 'Open _Abandoned Iron Mine_ |q A Chief Concern/Meet Gargak's Ally in Abandoned Iron Mine
-|tip Manually skip to the next step.
 step
 goto barkbitemine_base 32.05,33.75
 'Meet _Gargak's Ally in Abandoned Iron Mine_ |q A Chief Concern/Meet Gargak's Ally in Abandoned Iron Mine
@@ -5704,7 +5502,6 @@ goto 85.40,78.50
 step
 goto 19.72,37.64
 'Open _Reman's Bluff_ |q A Chief Concern/Return to Gargak
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 23.30,22.38
 talk Gargak
@@ -5735,7 +5532,6 @@ step
 goto 67.58,73.73
 talk Valirr |q Flipping the Coin/Talk to Tulira |future
 |tip Persuade him
-|tip Manually skip to the next step.
 step
 goto 50.99,50.80
 talk Aranecarne |q Rare Imports/Talk to Aranecarne
@@ -5755,31 +5551,24 @@ goto tombofanahbi_base 20.12,53.64 |q Flipping the Coin/Survive the Gauntlet
 step
 goto 49.36,53.08
 'Open _Reliquary of Anahbi_ |q Flipping the Coin/Survive the Gauntlet |future
-|tip Manually skip to the next step.
 step
 goto 69.30,54.23
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary |future
-|tip Manually skip to the next step.
 step
 goto 71.53,54.15
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
-|tip Manually skip to the next step.
 step
 goto 73.99,54.32
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
-|tip Manually skip to the next step.
 step
 goto 75.84,54.42
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
-|tip Manually skip to the next step.
 step
 goto 76.01,52.18
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
-|tip Manually skip to the next step.
 step
 goto 75.80,49.91
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
-|tip Manually skip to the next step.
 step
 goto 73.65,49.96
 'Activate _Tile_ |q Flipping the Coin/Unlock the Reliquary
@@ -5817,7 +5606,6 @@ turnin Flipping the Coin
 step
 goto 51.66,50.70
 talk Aranecarne |q Rare Imports/Talk to Enthoras
-|tip Manually skip to the next step.
 step
 goto 27.79,42.28
 |tip Go upstairs and behind the building.
@@ -5834,7 +5622,6 @@ step
 goto 41.14,75.65
 'Use _Redfur Trading Post_
 'Travel to _Elden Root_ |q Storgh's Bow/Deliver the Bow to Orthelos
-|tip Manually skip to the next step.
 step
 goto eldenrootgroundfloor_base 67.40,35.11
 talk Orthelos
@@ -5849,7 +5636,6 @@ talk Enthoras |q Rare Imports/Talk to Enthoras
 step
 goto 48.42,44.49
 'Open _Burroot Kwama Mine_ |q Caring for Kwama |future
-|tip Manually skip to the next step.
 step
 goto burrootkwamamine_base 40.33,77.79 |q Caring for Kwama |future
 step
@@ -5857,7 +5643,6 @@ goto 67.97,76.37 |q Caring for Kwama |future
 step
 goto 75.75,51.95
 kill Stormhead the Ravenous |q Caring for Kwama |future
-|tip Manually skip to the next step.
 step
 goto 73.57,47.25
 'Read _Nimriell's Research_
@@ -5865,15 +5650,16 @@ accept Caring for Kwama
 step
 goto 78.10,44.28
 'Use _Skyshard_ |q Caring for Kwama/Find Nimriell in Grahtwood
-|tip Manually skip to the next step.
 step
 goto 61.43,47.80 |q Caring for Kwama/Find Nimriell in Grahtwood
 step
 goto 9.51,23.73
 'Open _Grahtwood_ |q Caring for Kwama/Find Nimriell in Grahtwood
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 46.91,43.09
+'Find _Nimriell in Grahtwood_ |q Caring for Kwama/Find Nimriell in Grahtwood
+step
+goto 46.91,43.09
 talk Nimriell
 turnin Caring for Kwama
 step
@@ -5891,7 +5677,6 @@ step
 goto 55.07,26.98
 'Use _Cormount_
 'Travel to _Gil-Var-Delle_ |q Rare Imports/Deliver the Crate to Alyxe
-|tip Manually skip to the next step.
 step
 goto 37.99,39.21
 talk Alyxe |q Rare Imports/Deliver the Crate to Alyxe
@@ -5915,7 +5700,6 @@ goto 29.91,43.30
 step
 goto 34.59,46.42
 'Open _Abandoned Cave_ |q The Wakening Dark/Search for Survivors
-|tip Manually skip to the next step.
 step
 goto gilvardelleabandoncave 66.12,51.19
 |tip Watch the dialogue.
@@ -5985,17 +5769,14 @@ talk Brelor |q A Lasting Winter/Talk to Brelor
 step
 goto 47.42,53.67
 'Use _Skyshard_ |q A Lasting Winter/Bring Brelor to the Welkynd Stones
-|tip Manually skip to the next step.
 step
 goto 45.61,50.65
 |tip Watch the dialogue
 'Visit the _Eastern Welkynd Stone_ |q A Lasting Winter/Bring Brelor to the Welkynd Stones
-|tip Manually skip to the next step.
 step
 goto 41.08,50.97
 |tip Cross the bridge.
 'Visit the _Northern Welkynd Stone_ |q A Lasting Winter/Bring Brelor to the Welkynd Stones
-|tip Manually skip to the next step.
 step
 goto 40.07,54.30
 |tip Watch the dialogue.
@@ -6017,7 +5798,6 @@ goto 34.21,59.97
 step
 goto 32.44,60.02
 'Use _Skyshard_ |q Ancient Stones, Ancient Words/Find the Corner Fragment
-|tip Manually skip to the next step.
 step
 goto 32.33,60.74
 'Examine _Monomyth: "Shezarr's Song"_ |lorebook Monomyth: "Shezarr's Song"/1/10/5
@@ -6033,7 +5813,6 @@ goto 31.99,57.11
 step
 'Open _Grahtwood_ Map
 'Travel to _Falinesti Winter_ |q A Lasting Winter/Enter the Dig Site
-|tip Manually skip to the next step.
 step
 goto 40.23,54.36 |q A Lasting Winter/Enter the Dig Site
 step
@@ -6052,7 +5831,6 @@ goto 43.10,56.27 |q A Lasting Winter/Enter the Vault
 step
 goto 43.04,58.73
 'Open _Nairume's Prison_ |q A Lasting Winter/Enter the Vault |future
-|tip Manually skip to the next step.
 step
 goto rajhinsvault_base 64.56,76.41
 talk Nairume |q A Lasting Winter/Talk to Nairume |future
@@ -6068,7 +5846,10 @@ step
 goto 55.83,21.11 |q A Lasting Winter/Locate Rajhin's Mantle
 step
 goto 78.04,46.62
-talk General Endare |q A Lasting Winter/Talk to General Endare |future
+'Locate _Rajhin's Mantle_ |q A Lasting Winter/Locate Rajhin's Mantle
+step
+goto 78.04,46.62
+talk General Endare |q A Lasting Winter/Talk to General Endare
 step
 goto 78.04,46.62
 kill General Endare |q A Lasting Winter/Defeat General Endare
@@ -6078,7 +5859,6 @@ goto 78.04,46.62
 step
 goto 79.56,68.84
 'Open _Nairume's Prison_ |q A Lasting Winter/Talk to Nairume
-|tip Manually skip to the next step.
 step
 goto rajhinsvaultsmallroom_base 66.32,75.71
 talk Nairume |q A Lasting Winter/Talk to Nairume
@@ -6092,7 +5872,6 @@ talk Nairume |q A Lasting Winter/Talk to Nairume
 step
 'Open _Grahtwood_ Map
 'Travel to _Falinesti Winter_ |q A Lasting Winter/Talk to Brelor
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 42.51,57.28
 talk Brelor
@@ -6113,16 +5892,13 @@ turnin Ancient Stones, Ancient Words
 step
 'Open _Grahtwood_ Map
 'Travel to _Elden Root_ |q Fit to Rule/Talk to Meleras
-|tip Manually skip to the next step.
 step
 goto eldenrootservices_base 20.05,50.84
 'Open _Upper Level_ |q Fit to Rule/Talk to Meleras
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 78.04,67.58
 |tip Go up the ramp.
 'Open _Throne Room_ |q Fit to Rule/Talk to Meleras
-|tip Manually skip to the next step.
 step
 goto eldenrootthroneroom_base 40.27,53.45
 talk Meleras
@@ -6131,17 +5907,14 @@ accept The Orrery of Elden Root
 step
 goto 70.28,61.44
 'Open _Upper Level_ |q The Orrery of Elden Root/Enter the Orrery
-|tip Manually skip to the next step.
 step
 goto eldenrootcrafting_base 14.27,53.71
 'Open _Ground Level_ |q The Orrery of Elden Root/Enter the Orrery
-|tip Manually skip to the next step.
 step
 goto eldenrootservices_base 51.62,89.10 |q The Orrery of Elden Root/Enter the Orrery
 step
 goto eldenrootgroundfloor_base 44.07,55.42
 'Open _The Orrery_ |q The Orrery of Elden Root/Enter the Orrery |future
-|tip Manually skip to the next step.
 step
 goto orrery_base 12.18,25.10 |q The Orrery of Elden Root/Talk to Conservator Daraneth |future
 step
@@ -6177,20 +5950,20 @@ step
 goto 61.25,50.18
 talk Queen Ayrenn |q The Orrery of Elden Root/Talk to Queen Ayrenn
 step
+goto 61.25,50.18
+'Wait for _Queen Ayrenn's Emergence_ |q The Orrery of Elden Root/Wait for Queen Ayrenn's Emergence
+step
 goto 60.56,47.22
-|tip Watch the dialogue.
 talk Queen Ayrenn
 turnin The Orrery of Elden Root
 accept The Staff of Magnus
 step
 'Open _Auridon_ Map
 'Travel to _The Harborage_ |q Castle of the Worm/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.87
 'Open _The Harborage_ |q Castle of the Worm/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.55,35.55
@@ -6203,7 +5976,6 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 step
 goto 60.30,31.13
 'Use _Portal to Coldharbour_ |q Castle of the Worm/Talk to Abnur |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto castleoftheworm1_base 44.32,76.82
@@ -6211,7 +5983,7 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
 |only Aldmeri Dominion
 step
 goto 45.03,75.02
-talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris
 |only Aldmeri Dominion
 step
 goto 59.24,41.20
@@ -6238,7 +6010,6 @@ goto 55.51,26.09 |q Castle of the Worm/Follow Cadwell
 step
 goto 55.51,26.09
 talk Cadwell |q Castle of the Worm/Enter the Keep |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 64.51,25.00
@@ -6283,14 +6054,20 @@ goto 66.77,41.98
 'Use _Ritual of Atronach Binding_ |q Castle of the Worm/Read from the Ritual Book
 |only Aldmeri Dominion
 step
+goto 63.47,42.82
+'Wait for the _Flesh Atronach_ |q Castle of the Worm/Wait for the Flesh Atronach
+|only Aldmeri Dominion
+step
 goto 59.67,37.34
-|tip Watch the dialogue.
-'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn |future
-|tip Manually skip to the next step.
+'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn
+|only Aldmeri Dominion
+step
+goto 37.31,50.36
+'Find _Abnur Tharn_ |q Castle of the Worm/Find Abnur Tharn
 |only Aldmeri Dominion
 step
 goto 33.13,51.23
-talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
+talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Aldmeri Dominion
 step
 goto 32.59,50.71
@@ -6302,21 +6079,32 @@ goto 34.72,50.89
 talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Aldmeri Dominion
 step
+goto 19.29,63.42
+'Flee _Tower Summit_ |q Castle of the Worm/Flee the Tower Summit
+|only Aldmeri Dominion
+step
 goto 19.10,63.88
-talk Cadwell |q Castle of the Worm/Talk to Cadwell |future
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Aldmeri Dominion
 step
 goto 11.57,66.59
 'Open _Path of the Scorned_ |q Castle of the Worm/Flee the Tower Summit
 |only Aldmeri Dominion
 step
+goto 14.13,75.24
+'Traverse _Path of the Scorned_ |q Castle of the Worm/Traverse the Path of the Scorned
+|only Aldmeri Dominion
+step
 goto 15.41,77.99
 'Use _Portal to the Harborage_ |q Castle of the Worm/Talk to Abnur Tharn |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 61.01,33.65
 talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
+|only Aldmeri Dominion
+step
+goto 61.01,33.65
+'Observe the _Scene_ |q Castle of the Worm/Observe the Scene
 |only Aldmeri Dominion
 step
 goto 60.21,35.93
@@ -6326,7 +6114,6 @@ turnin Castle of the Worm
 step
 'Open _Grahtwood_ Map
 'Travel to _Redfur Trading Post_ |q The Staff of Magnus/Find Captain Sarandil
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 19.51,13.20
 talk Archimbert Dantaine
@@ -6334,11 +6121,9 @@ accept Light in the Darkness
 step
 goto 18.38,14.62
 'Open _Wormroot Depths_ |q Light in the Darkness/Fill the Gem at the Ayleid Well
-|tip Manually skip to the next step.
 step
 goto wormrootdepths_base 18.62,70.50
 'Use _Skyshard_ |q Light in the Darkness/Fill the Gem at the Ayleid Well
-|tip Manually skip to the next step.
 step
 goto 34.45,77.66 |q Light in the Darkness/Fill the Gem at the Ayleid Well
 step
@@ -6346,7 +6131,6 @@ goto 77.15,78.67 |q Light in the Darkness/Fill the Gem at the Ayleid Well
 step
 goto 68.77,34.66
 kill Raynia |q Light in the Darkness/Fill the Gem at the Ayleid Well
-|tip Manually skip to the next step.
 step
 goto 68.81,33.18
 'Use _Ayleid Well_ |q Light in the Darkness/Fill the Gem at the Ayleid Well
@@ -6355,7 +6139,6 @@ goto 64.88,20.27 |q Light in the Darkness/Talk to Archimbert Dantaine
 step
 goto 10.03,10.54
 'Open _Grahtwood_ |q Light in the Darkness/Talk to Archimbert Dantaine
-|tip Manually skip to the next step.
 step
 goto grahtwood_base 19.51,13.20
 talk Archimbert Dantaine
@@ -6365,7 +6148,6 @@ goto 22.04,17.00 |q The Staff of Magnus/Find Captain Sarandil
 step
 goto 17.52,19.50
 'Open _Greenshade_ |q The Staff of Magnus/Find Captain Sarandil
-|tip Manually skip to the next step.
 step
 goto marbruk_base 73.50,35.60
 'Examine _Monomyth: The Heart of the World_ |lorebook Monomyth: The Heart of the World/1/10/7 |next Aldmeri Dominion Leveling Guides\\Greenshade
@@ -6381,22 +6163,20 @@ step
 goto 34.48,31.65
 'Open _Mages Guild_ |q The Staff of Magnus/Follow Captain Sarandil to the Mages Guild
 step
+goto 24.40,33.84
+'Wait for _Captain Sarandil to Unlock the Vault_ |q The Staff of Magnus/Wait for Captain Sarandil to Unlock the Vault
+step
 goto 24.18,33.69
-|tip Watch the dialogue.
 'Open _Primary Vault_ |q The Staff of Magnus/Enter Marbruk's Vault |future
-|tip Manually skip to the next step.
 step
 goto 28.72,18.10
 talk Captain Sarandil |q The Staff of Magnus/Enter the Relic Room |future
-|tip Manually skip to the next step.
 step
 goto 28.36,17.57
 'Open _Relic Room_ |q The Staff of Magnus/Enter the Inner Vault |future
-|tip Manually skip to the next step.
 step
 goto greenshade_base 66.54,47.76
 talk Captain Sarandil |q The Staff of Magnus/Enter the Inner Vault |future
-|tip Manually skip to the next step.
 step
 goto 66.48,47.68
 'Open _Inner Vault_ |q The Staff of Magnus/Enter the Inner Vault
@@ -6409,11 +6189,9 @@ talk Captain Sarandil |q The Staff of Magnus/Talk to Captain Sarandil
 step
 goto 66.40,47.62
 'Open _Relic Room_ |q The Staff of Magnus/Return to the Grand Hall
-|tip Manually skip to the next step.
 step
 goto marbruk_base 27.87,17.22
 'Open _Primary Vault_ |q The Staff of Magnus/Return to the Grand Hall
-|tip Manually skip to the next step.
 step
 goto 32.01,19.82
 'Open _Mages Guild_ |q The Staff of Magnus/Return to the Grand Hall
@@ -6430,8 +6208,7 @@ accept Circus of Cheerful Slaughter
 |only Aldmeri Dominion
 step
 goto 30.40,24.97
-'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Talk to Sheogorath |future
-|tip Manually skip to the next step.
+'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Talk to Sheogorath
 |only Aldmeri Dominion
 step
 goto circusofcheerfulslaughter_base 57.93,71.95
@@ -6470,19 +6247,16 @@ kill Queen Ayrenn |q Circus of Cheerful Slaughter/Kill Queen Ayrenn
 |only Aldmeri Dominion
 step
 goto 26.07,60.23
+|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Find Sheogorath in Daggerwaymore
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 22.87,65.45
-|tip Watch the dialogue.
 'Save _Vanus Galerion_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 28.99,60.03
-'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
+'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members
 |only Aldmeri Dominion
 step
 goto 28.32,67.71
@@ -6508,12 +6282,10 @@ turnin Circus of Cheerful Slaughter
 step
 goto 31.99,21.61
 'Open _Marbruk_ |q Troublemakers |future
-|tip Manually skip to the next step.
 step
 goto 33.39,19.69
 |tip Go upstairs.
 'Use _Skyshard_ |q Troublemakers |future
-|tip Manually skip to the next step.
 step
 goto 39.82,27.92
 talk Adamir
@@ -6534,15 +6306,12 @@ accept Frighten the Fearsome
 step
 goto 47.95,49.34
 'Examine _Rat_ |q Troublemakers/Collect Rat Parts
-|tip Manually skip to the next step.
 step
 goto 41.64,45.00
 'Examine _Rat_ |q Troublemakers/Collect Rat Parts
-|tip Manually skip to the next step.
 step
 goto 47.85,37.70
 'Examine _Rat _|q Troublemakers/Collect Rat Parts
-|tip Manually skip to the next step.
 step
 goto 35.35,40.36
 'Examine _Rat_ |q Troublemakers/Collect Rat Parts
@@ -6555,26 +6324,18 @@ step
 step
 goto 53.72,66.32
 talk Talqua |q The Artisan/Deduce the Artisan's Identity
-|tip Manually skip to the next step.
 step
 goto 60.90,44.61
 talk Rilding |q The Artisan/Deduce the Artisan's Identity
-|tip Manually skip to the next step.
-step
-goto 73.02,40.00
-|tip Fighters Guild has to be at Rank 3 if not Grind Dolmen's until Rank 3
-talk Bera Moorsmith
-accept The Prismatic Core
-|only Aldmeri Dominion
 step
 goto 68.05,28.33
 |tip Inside the Fighters Guild.
-talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-All-Colors
+talk Guildmaster Sees-All-Colors
+accept The Prismatic Core
 |only Aldmeri Dominion
 step
 goto 68.80,29.27
 'Enter _Portal to Abagarlas_ |q The Prismatic Core/Enter Portal |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto abagarlas_base 51.20,11.08
@@ -6582,9 +6343,6 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 |only Aldmeri Dominion
 step
 goto 56.05,14.60 |q The Prismatic Core/Explore Abagarlas
-|only Aldmeri Dominion
-step
-goto 49.52,30.13 |q The Prismatic Core/Explore Abagarlas
 |only Aldmeri Dominion
 step
 goto 28.16,45.71 |q The Prismatic Core/Explore Abagarlas
@@ -6597,8 +6355,12 @@ step
 goto 38.86,63.11 |q The Prismatic Core/Explore Abagarlas
 |only Aldmeri Dominion
 step
+goto 39.11,70.49
+'Explore _Abagarlas_ |q The Prismatic Core/Explore Abagarlas
+|only Aldmeri Dominion
+step
 goto 39.06,74.40
-kill Queen Palolel |q The Prismatic Core/Kill Queen Palolel |future
+kill Queen Palolel |q The Prismatic Core/Kill Queen Palolel
 |only Aldmeri Dominion
 step
 goto 39.28,80.74
@@ -6612,7 +6374,6 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 step
 goto 38.95,81.21
 'Enter _Portal to the Earth Forge_ |q The Prismatic Core/Go to The Earth Forge |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto theearthforge_base 69.88,63.48
@@ -6625,29 +6386,45 @@ step
 goto 70.70,24.43 |q The Prismatic Core/Follow Merric into the Earth Forge |tip Follow Merric at-Aswala
 |only Aldmeri Dominion
 step
-goto 39.01,24.12
-talk Merric at-Aswala |q The Prismatic Core/Get Instructions from Merric |future
+goto 39.10,24.17
+'Follow _Merric into the Earth Forge_ |q The Prismatic Core/Follow Merric into the Earth Forge
 |only Aldmeri Dominion
 step
-|tip Watch the dialogue.
+goto 39.01,24.12
+talk Merric at-Aswala |q The Prismatic Core/Get Instructions from Merric
+|only Aldmeri Dominion
+step
+goto 37.63,24.31
 'Use _Forge Valve_
 'Use _Bellows_ twice |q The Prismatic Core/Stoke a Small Fire
 |only Aldmeri Dominion
 step
-|tip Watch the dialogue.
-'Use _Forge Valve_
-'Use _Coals_
-'Use _Bellows_ Three times |q The Prismatic Core/Stoke a Medium-Sized Fire |future
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
 |only Aldmeri Dominion
 step
-|tip Watch the dialogue.
+goto 37.63,24.31
+'Use _Forge Valve_
+'Use _Coals_
+'Use _Bellows_ Three times |q The Prismatic Core/Stoke a Medium-Sized Fire
+|only Aldmeri Dominion
+step
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
+|only Aldmeri Dominion
+step
+goto 37.63,24.31
 'Use _Forge Valve_ Three times
 'Use _Coals_
-'Use _Bellows_ Three Times |q The Prismatic Core/Stoke a Large Fire |future
+'Use _Bellows_ Three Times |q The Prismatic Core/Stoke a Large Fire
+|only Aldmeri Dominion
+step
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
 |only Aldmeri Dominion
 step
 goto 39.35,24.47
-talk Merric at-Aswala |q The Prismatic Core/Talk to Merric |future
+talk Merric at-Aswala |q The Prismatic Core/Talk to Merric
 |only Aldmeri Dominion
 step
 goto 39.35,24.47
@@ -6661,10 +6438,13 @@ step
 goto 52.47,24.06 |q The Prismatic Core/Travel with Merric to Find Aelif
 |only Aldmeri Dominion
 step
+goto 73.67,44.11
+|tip Listen to conversation between Merric and Aelif
+'Travel with _Merric to Find Aelif_ |q The Prismatic Core/Travel with Merric to Find Aelif
+|only Aldmeri Dominion
+step
 goto 73.49,42.23
-|tip Watch the dialogue.
-talk Merric at-Aswala |q The Prismatic Core |future
-|tip Manually skip to the next step.
+talk Merric at-Aswala |q The Prismatic Core/Talk to Merric
 |only Aldmeri Dominion
 step
 goto marbruk_base 68.04,28.32
@@ -6684,7 +6464,6 @@ turnin Troublemakers
 step
 goto 53.91,46.52
 talk Mendreval |q The Artisan/Deduce the Artisan's Identity
-|tip Manually skip to the next step.
 step
 goto 53.36,66.47
 |tip Go upstairs inside the building.
@@ -6730,21 +6509,18 @@ talk Aranias |q Frighten the Fearsome/Talk to Aranias |future
 step
 goto 71.16,64.88
 talk Andur |q Frighten the Fearsome/Gather Seeds
-|tip Manually skip to the next step.
 step
 goto 70.87,64.75
 'Search _Shimmering Kollopi Tree_ |q Frighten the Fearsome/Gather Seeds
 step
 goto 70.68,66.40
 'Open _Passage to the Wood Orc Camp_ |q Frighten the Fearsome/Plant Northern Seed
-|tip Manually skip to the next step.
 step
 goto 74.83,62.77
 'Examine _Ancient Scrolls of the Dwemer XI_ |lorebook Ancient Scrolls of the Dwemer XI/1/12/7
 step
 goto 73.90,60.88
 'Open _Gurzag's Mine_ |q Forthor's Cursed Axe |future
-|tip Manually skip to the next step.
 step
 goto gurzagsmine_base 34.62,47.03 |q Forthor's Cursed Axe |future
 step
@@ -6757,11 +6533,9 @@ step
 goto 61.76,57.14
 |tip Up the Ramp
 'Use _Skyshard_ |q Forthor's Cursed Axe |future
-|tip Manually skip to the next step.
 step
 goto 75.72,47.38
 kill Retribution |q Forthor's Cursed Axe |future
-|tip Manually skip to the next step.
 step
 goto 72.83,47.38
 'Search _Backpack_
@@ -6771,7 +6545,6 @@ goto 52.24,46.72 |q Forthor's Cursed Axe/Go to Marbruk
 step
 goto 9.83,23.66
 'Open _Greenshade_ |q Forthor's Cursed Axe/Go to Marbruk
-|tip Manually skip to the next step.
 step
 goto greenshade_base 74.80,63.01
 |tip Open bag and use Kollopi Essence
@@ -6797,7 +6570,6 @@ goto 11.98,38.98 |q Frighten the Fearsome/Talk to the Treethane
 step
 goto greenshade_base 71.33,66.68
 'Open _Passage to Bramblebreach_ |q Frighten the Fearsome/Talk to the Treethane
-|tip Manually skip to the next step.
 step
 goto 64.52,65.75
 |tip Go up the ramp in the tree house.
@@ -6877,10 +6649,12 @@ step
 goto 69.96,78.56
 |tip Inside the cave.
 'Open _Shrouded Hollow_ |q The Fading Tree/Explore Shrouded Hollow
-|tip Manually skip to the next step.
 step
-goto shroudedhollowarea1_base 52.50,27.21
-talk Laniriel |q The Fading Tree/Talk to Laniriel |future
+goto shroudedhollowarea1_base 52.35,23.59
+'Explore _Shrouded Hollow_ |q The Fading Tree/Explore Shrouded Hollow
+step
+goto 52.50,27.21
+talk Laniriel |q The Fading Tree/Talk to Laniriel
 step
 goto 52.72,35.70 |q The Fading Tree/Talk to Erunor
 step
@@ -6888,7 +6662,6 @@ goto 29.65,35.47 |q The Fading Tree/Talk to Erunor
 step
 goto 27.68,44.50
 'Open _Fading Tree_ |q The Fading Tree/Talk to Erunor
-|tip Manually skip to the next step.
 step
 goto shroudedhollowcenter_base 52.15,57.86
 talk Erunor |q The Fading Tree/Talk to Erunor
@@ -6896,13 +6669,15 @@ step
 goto 52.32,61.98
 talk Henodras |q The Fading Tree/Talk to Henodras
 step
+goto 52.32,61.98
+'Watch the _Choosing of the Caretaker_ |q The Fading Tree/Watch the Choosing of the Caretaker
+step
 goto 51.73,56.13
-|tip Watch the dialogue.
-talk Laniriel |q The Fading Tree/Talk to Laniriel |future
+|tip She will run upto this point.
+talk Laniriel |q The Fading Tree/Talk to Laniriel
 step
 goto 39.65,32.10
 'Open _Shrouded Hollow_ |q The Fading Tree/.*Burn Orc Tents.* |count 1
-|tip Manually skip to the next step.
 step
 goto shroudedhollowarea1_base 35.03,35.00 |q The Fading Tree/.*Burn Orc Tents.* |count 1
 step
@@ -6914,7 +6689,6 @@ goto 48.69,67.06 |q The Fading Tree/.*Burn Orc Tents.* |count 1
 step
 goto 56.29,93.55
 'Open _Greenshade_ |q The Fading Tree/.*Burn Orc Tents.* |count 1
-|tip Manually skip to the next step.
 step
 goto greenshade_base 69.17,84.97
 'Burn _Tent_ |q The Fading Tree/.*Burn Orc Tents.* |count 1
@@ -6934,7 +6708,6 @@ kill War Captain Muzgash |q The Fading Tree/Kill War Captain Muzgash
 step
 goto 69.32,81.99
 'Open _Shrouded Hollow_ |q The Fading Tree/Return to Shrouded Hollow |future
-|tip Manually skip to the next step.
 step
 goto shroudedhollowarea1_base 39.71,54.18
 talk Laniriel |q The Fading Tree/Talk to Laniriel |future
@@ -6945,15 +6718,15 @@ goto 52.23,34.90 |q The Fading Tree/Watch the Changing of the Caretaker
 step
 goto 27.98,45.04
 'Open _Fading Tree_ |q The Fading Tree/Watch the Changing of the Caretaker
-|tip Manually skip to the next step.
 step
-goto shroudedhollowcenter_base 52.10,61.61
-|tip Watch the dialogue.
-talk Erunor |q The Fading Tree/Talk to Erunor |future
+goto shroudedhollowcenter_base 52.39,59.72
+'Watch the _Changing of the Caretaker_ |q The Fading Tree/Watch the Changing of the Caretaker
+step
+goto 52.10,61.61
+talk Erunor |q The Fading Tree/Talk to Erunor
 step
 goto 39.28,31.80
-'Open _Shrouded Hollow_ |q The Fading Tree/Return to Shrouded Hollow |future
-|tip Manually skip to the next step.
+'Open _Shrouded Hollow_ |q The Fading Tree/Return to Shrouded Hollow
 step
 goto shroudedhollowarea2_base 59.18,19.44
 talk Erunor or Laniriel
@@ -6961,7 +6734,6 @@ turnin The Fading Tree
 step
 goto 37.14,7.16
 'Open _Greenshade_ |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 goto greenshade_base 69.77,76.48 |q The Spinner's Tale/Talk to Maruin
 step
@@ -6974,7 +6746,6 @@ goto 60.83,87.96
 step
 goto 58.00,89.01
 'Open _Carac Dena_ |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 goto caracdena_base 15.03,30.23 |q The Spinner's Tale/Talk to Maruin
 step
@@ -6982,22 +6753,18 @@ goto 16.25,71.84 |q The Spinner's Tale/Talk to Maruin
 step
 goto 58.39,63.10
 kill Urrumaz the Terrifying |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 goto 54.21,49.61
 'Use _Skyshard_ |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 'Open _Greenshade_ Map
 'Travel to _Labyrinth_ |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 goto greenshade_base 64.80,78.83 |q The Spinner's Tale/Talk to Maruin
 step
 goto 62.87,79.48
 |tip Climb the spiral rock.
 'Use _Skyshard_ |q The Spinner's Tale/Talk to Maruin
-|tip Manually skip to the next step.
 step
 goto 62.46,78.90
 'Examine _Visions of the Green Pact Bosmer_ |lorebook Visions of the Green Pact Bosmer/1/27/5
@@ -7012,7 +6779,6 @@ talk Maruin |q The Witch of Silatar/Talk to Maruin
 step
 goto 61.12,75.33
 talk Spinner Maruin |q The Witch of Silatar/Ask Maruin to Begin the Story |future
-|tip Manually skip to the next step.
 step
 goto silatar_base 43.11,36.01
 talk Aranias |q The Witch of Silatar/Talk to Aranias |future
@@ -7036,16 +6802,13 @@ goto 41.81,56.88
 'Witness _Aranias' Story_ |q The Witch of Silatar/Witness Aranias' Story
 step
 goto 41.07,57.14
-|tip Watch the dialogue.
 talk Spinner Maruin |q The Witch of Silatar/Talk to Maruin
 step
 goto 40.14,76.30
 'Open _Lighthouse_ |q The Witch of Silatar/Find the Lighthouse Story
-|tip Manually skip to the next step.
 step
 goto 38.95,74.33
 'Climb _Upper Level_ |q The Witch of Silatar/Find the Lighthouse Story
-|tip Manually skip to the next step.
 step
 goto 38.27,75.33
 'Find the _Lighthouse Story_ |q The Witch of Silatar/Find the Lighthouse Story
@@ -7063,18 +6826,15 @@ goto 52.06,30.58
 step
 goto 54.05,32.73
 'Open _Silatar_ |q The Witch of Silatar/Talk to Aranias in the Manor Garden
-|tip Manually skip to the next step.
 step
 goto 59.33,25.84
 talk Aranias |q The Witch of Silatar/Talk to Aranias in the Manor Garden
 step
 goto 51.66,22.15
 'Eavesdrop on _Lady Estre's Conversation_ |q The Witch of Silatar/Eavesdrop on Veiled Heritance Party-Goers
-|tip Manually skip to the next step.
 step
 goto 46.96,29.88
 'Eavesdrop on the _Veiled Heritance Party-Goers_ |q The Witch of Silatar/Eavesdrop on Veiled Heritance Party-Goers
-|tip Manually skip to the next step.
 step
 goto 48.05,17.87
 'Eavesdrop on _Ondendil's Conversation_ |q The Witch of Silatar/Eavesdrop on Veiled Heritance Party-Goers
@@ -7126,7 +6886,6 @@ accept Stone Cold
 step
 goto 52.80,65.63
 'Use _Skyshard_ |q Stone Cold/Talk to Indanas
-|tip Manually skip to the next step.
 step
 goto 53.48,65.59
 talk Indanas |q Stone Cold/Talk to Indanas
@@ -7142,18 +6901,21 @@ goto 53.21,63.14
 step
 goto 55.06,61.52
 'Open _Clan Holdfast_ |q Stone Cold/Go to the Clan Holdfast
-|tip Manually skip to the next step.
 step
 goto 55.05,57.04
-'Listen to the _Hollow Watchman_ |q Stone Cold/Listen to the Hollow Watchman |future
+'Go to the _Clan Holdfast_ |q Stone Cold/Go to the Clan Holdfast
+step
+goto 55.05,57.04
+'Listen to the _Hollow Watchman_ |q Stone Cold/Listen to the Hollow Watchman
 step
 goto 55.04,56.89
 'Enter _Greenshade_ |q Stone Cold/Follow Indanas
-|tip Manually skip to the next step.
+step
+goto 49.23,69.62
+'Follow _Indanas_ |q Stone Cold/Follow Indanas
 step
 goto 49.23,69.62
 talk Hollow Watchman |q Stone Cold/talk to the Hollow Watchman |future
-|tip Manually skip to the next step.
 step
 goto 43.85,68.04 |q Stone Cold/Find and Destroy the Hollow Watchman
 step
@@ -7165,7 +6927,6 @@ goto 28.74,62.47 |q Stone Cold/Find and Destroy the Hollow Watchman
 step
 goto 49.79,55.68
 'Open _Watchman's Retreat_ |q Stone Cold/Find and Destroy the Hollow Watchman
-|tip Manually skip to the next step.
 step
 goto 59.13,34.63
 kill The Hollow Watchman |q Stone Cold/Find and Destroy the Hollow Watchman
@@ -7174,7 +6935,6 @@ goto 70.08,38.68 |q Stone Cold/Talk to Indanas
 step
 goto 91.94,18.98
 'Climb _Shadow's Crawl_ |q Stone Cold/Talk to Indanas
-|tip Manually skip to the next step.
 step
 goto greenshade_base 55.34,57.68
 talk Indanas
@@ -7182,7 +6942,6 @@ turnin Stone Cold
 step
 'Open _Greenshade_ Map
 'Travel to _Labyrinth_ |q A Tangled Knot |future
-|tip Manually skip to the next step.
 step
 goto 57.51,73.40 |q A Tangled Knot |future
 step
@@ -7193,14 +6952,13 @@ step
 goto 59.81,79.34
 talk Sumiril |q A Tangled Knot/Talk to Sumiril
 step
-goto 59.81,79.34
-'Use _Sumiril's Book, Passage 1_ |q A Tangled Knot/Read Sumiril's Book
+'Read _Sumiril's Book_ |q A Tangled Knot/Read Sumiril's Book
 step
 goto 58.01,80.75
 'Stand on the _Gray Stone Square_ |q A Tangled Knot/Follow Words
 step
-goto 58.09,77.87
-'Use _Sumiril's Book, Passage Passage 2_ |q A Tangled Knot/Read the Next Passage
+goto 58.09,77.88
+'Read _Next Passage_ |q A Tangled Knot/Read the Next Passage
 step
 goto 59.78,78.60 |q A Tangled Knot/Follow Words
 step
@@ -7210,30 +6968,29 @@ goto 56.80,78.54
 'Stand on the _Gray Stone Square_ |q A Tangled Knot/Follow Words
 step
 goto 56.45,79.12
-'Use _Sumiril's Book, Passage Passage 3_ |q A Tangled Knot/Read Sumiril's Book
+'Read _Sumiril's Book_ |q A Tangled Knot/Read Sumiril's Book
 step
 goto 56.28,80.26
 'Stand on the _Gray Stone Square_ |q A Tangled Knot/Follow Words
 step
 goto 57.05,80.23
-'Use _Sumiril's Book, Passage Passage 4_ |q A Tangled Knot/Read Sumiril's Book
+'Read _Sumiril's Book_ |q A Tangled Knot/Read Sumiril's Book
 step
-goto 58.02,79.16
-'Stand on the _Gray Stone Square_ |q A Tangled Knot/Follow Words
+goto 58.03,79.13
+'Follow the _Words_ |q A Tangled Knot/Follow Words
 step
-goto 58.05,79.13
-'Use _Sumiril's Book, Passage Passage 5_ |q A Tangled Knot/Read Sumiril's Book |future
+goto 58.03,79.13
+'Read _Sumiril's Book_ |q A Tangled Knot/Read Sumiril's Book
 step
-goto 58.89,79.60
+goto 58.84,79.59
 'Stand on the _Gray Stone Square_ |q A Tangled Knot/Follow Words
 step
 goto 58.64,80.94
-'Use _Sumiril's Book, Passage Passage 6_ |q A Tangled Knot/Read Sumiril's Book
+'Read _Sumiril's Book_ |q A Tangled Knot/Read Sumiril's Book
 step
 goto 56.60,81.29
 talk Sumiril
 turnin A Tangled Knot
-accept Throne of the Wilderking
 step
 goto 55.53,82.35
 |tip You will accept the quest automatically.
@@ -7247,8 +7004,7 @@ goto 53.75,85.18
 wayshrine Greenheart
 step
 goto 53.41,84.29
-talk Wilderking |q Throne of the Wilderking |future
-|tip Manually skip to the next step.
+talk Wilderking |q Throne of the Wilderking/Talk to the Wilderking
 step
 goto 49.93,85.04
 |tip Inside the crumbled building.
@@ -7278,7 +7034,6 @@ goto 48.20,76.99 |q Throne of the Wilderking/Find Aranias and Andur |future
 step
 goto 46.19,79.60
 'Open _Throne Plateau_ |q Throne of the Wilderking/Find Aranias and Andur |future
-|tip Manually skip to the next step.
 step
 goto 47.76,79.25 |q Throne of the Wilderking/Talk to Aranias |future
 step
@@ -7290,8 +7045,11 @@ goto 45.13,85.12
 step
 goto 46.92,84.33 |q Throne of the Wilderking/Find the Wilderking
 step
+goto 46.92,80.57
+'Find the _Wilderking_ |q Throne of the Wilderking/Find the Wilderking
+step
 goto 45.55,79.98
-kill Andur |q Throne of the Wilderking/Kill Andur |future
+kill Andur |q Throne of the Wilderking/Kill Andur
 step
 goto 44.67,80.35 |q Throne of the Wilderking/Enter the Throne Tower
 step
@@ -7320,7 +7078,6 @@ accept Woodhearth
 step
 goto 44.88,83.91
 'Use _Portal_ |q Mist and Shadow |future
-|tip Manually skip to the next step.
 step
 goto 40.19,73.69
 'Examine _Varieties of Daedra, Part 1_ |lorebook Varieties of Daedra, Part 1/1/17/7
@@ -7331,7 +7088,6 @@ accept Mist and Shadow
 step
 goto 34.56,73.30
 'Use _Skyshard_ |q Mist and Shadow/Talk to Breduin
-|tip Manually skip to the next step.
 step
 goto 35.53,73.39 |q Mist and Shadow/Talk to Breduin
 step
@@ -7361,7 +7117,6 @@ goto 33.41,81.14
 step
 goto 34.06,81.00
 'Open _Shademist Enclave_ |q Mist and Shadow/Talk to Mel Adrys |future
-|tip Manually skip to the next step.
 step
 goto shademistenclave_base 20.80,56.71
 talk Mel Adrys |q Mist and Shadow/Talk to Mel Adrys |future
@@ -7405,9 +7160,11 @@ goto 36.50,20.45
 step
 goto 39.47,7.13
 'Open _Greenshade_ |q Mist and Shadow/Return to Longhaven
-|tip Manually skip to the next step.
 step
-goto greenshade_base 33.68,72.54
+goto greenshade_base 32.78,73.69
+'Return to _Longhaven_ |q Mist and Shadow/Return to Longhaven
+step
+goto 33.68,72.54
 talk Lucretia Fortunatus
 turnin Deadly Ambition
 step
@@ -7437,17 +7194,14 @@ goto 37.31,64.46 |q The Misuses of Knowledge |future
 step
 goto 37.14,68.40
 'Open _Naril Nagaia_ |q The Misuses of Knowledge |future
-|tip Manually skip to the next step.
 step
 goto narilnagaia_base 21.44,46.22 |q The Misuses of Knowledge |future
 step
 goto 26.56,73.08
 'Use _Skyshard_ |q The Misuses of Knowledge |future
-|tip Manually skip to the next step.
 step
 goto 75.19,62.64
 kill Archmage Camaano |q The Misuses of Knowledge |future
-|tip Manually skip to the next step.
 step
 goto 75.19,62.64
 'Examine _Mercano's Journal_
@@ -7462,7 +7216,6 @@ step
 goto 85.70,15.79
 |tip Follow the path through the metal gate.
 'Open _Greenshade_ |q The Misuses of Knowledge/Go to Woodhearth
-|tip Manually skip to the next step.
 step
 goto greenshade_base 33.62,67.39
 'Examine _The Firmament_ |lorebook The Firmament/1/16/6
@@ -7474,13 +7227,19 @@ talk Nivrilin
 turnin Scaled Captors
 step
 goto 31.51,77.11
-talk Elsenia |q Lost in the Mist/Talk to Elsenia |future
+'Search for _Elsenia_ |q Lost in the Mist/Search for Elsenia
+step
+goto 31.51,77.11
+talk Elsenia |q Lost in the Mist/Talk to Elsenia
 step
 goto 26.06,77.32
 'Examine _The Book of Daedra_ |lorebook The Book of Daedra/1/17/1
 step
 goto 23.09,76.07
-talk Galereth |q Lost in the Mist/Talk to Galereth |future
+'Find the _Wild Witch of Shademist_ |q Lost in the Mist/Find the Wild Witch of Shademist
+step
+goto 23.09,76.07
+talk Galereth |q Lost in the Mist/Talk to Galereth
 |tip Persaude her.
 step
 goto 28.11,74.35
@@ -7501,14 +7260,13 @@ accept Veil of Illusion
 step
 goto 48.56,74.13
 'Use _Skyshard_ |q Manthir's Debt |future
-|tip Manually skip to the next step.
 step
 goto 51.42,73.57
 |tip Inside the huge tree.
 'Examine _Sithis_ |lorebook Sithis/1/16/9
 step
 goto 44.25,70.67
-|tip Located upstairs, on the exterior balcony.
+|tip Go upstairs on the balcony of the house.
 talk Cold-Eyes
 accept Manthir's Debt
 step
@@ -7520,7 +7278,7 @@ talk Manthir |q Manthir's Debt/Talk to Manthir
 |tip Intimidate him.
 step
 goto 44.25,70.67
-|tip Located upstairs, on the exterior balcony.
+|tip Go upstairs on the balcony of the house.
 talk Cold-Eyes
 turnin Manthir's Debt
 step
@@ -7565,14 +7323,16 @@ turnin In the Belly of the Sea Hawk
 step
 goto 40.08,60.69
 'Open _Imperial Underground_ |q Veil of Illusion/Enter the Imperial Underground |future
-|tip Manually skip to the next step.
 step
-goto imperialundergroundpart1_base 32.02,31.36
-talk Razum-dar |q Veil of Illusion/Talk to Razum-dar |future
+goto imperialundergroundpart1_base 30.45,34.58
+|tip Watch dialogue
+'Meet _Asteril_ |q Veil of Illusion/Meet Asteril |future
+step
+goto 32.02,31.36
+talk Razum-dar |q Veil of Illusion/Talk to Razum-dar
 step
 goto 33.05,44.54
 'Open _Imperial Tunnels_ |q Veil of Illusion/Search the Old Imperial Tunnels for Asteril
-|tip Manually skip to the next step.
 step
 goto 78.57,72.40 |q Veil of Illusion/Search the Old Imperial Tunnels for Asteril
 step
@@ -7587,7 +7347,6 @@ talk Razum-dar |q Veil of Illusion/Talk to Razum-dar
 step
 goto 11.04,35.15
 'Climb _Woodhearth_ |q Veil of Illusion/Talk to Treethane Fariel
-|tip Manually skip to the next step.
 step
 goto woodhearth_base 52.73,53.76 |q Veil of Illusion/Talk to Treethane Fariel
 step
@@ -7619,7 +7378,6 @@ talk Oromin |q Double Jeopardy/Talk to Oromin
 step
 goto 17.70,62.13
 'Open _Imperial Underground_ |q Double Jeopardy/Explore the Hidden Passage |future
-|tip Manually skip to the next step.
 step
 goto imperialundergroundpart2_base 91.83,30.99
 'Examine _Letter to Laryaril_ |q Double Jeopardy/Search for Clues |future
@@ -7638,7 +7396,6 @@ step
 goto 6.34,59.62
 |tip Go through the door, drop down, and follow the path.
 'Open _Woodhearth_ |q Double Jeopardy/Return to Woodhearth |future
-|tip Manually skip to the next step.
 step
 goto woodhearth_base 53.66,54.11 |q Double Jeopardy/Talk to Treethane Fariel |future
 step
@@ -7658,7 +7415,6 @@ step
 goto 29.70,57.44
 |tip Between two big rocks.
 'Use _Skyshard_ |q The Flooded Grove/Talk to Orthenir
-|tip Manually skip to the next step.
 step
 goto 32.65,60.42
 talk Orthenir |q The Flooded Grove/Talk to Orthenir
@@ -7672,8 +7428,11 @@ step
 goto 35.00,58.55
 'Activate _Wardstone_ |q The Flooded Grove/.*Activate Wardstones.* |count 3
 step
+goto 32.64,60.40
+'Return to _Orthenir_ |q The Flooded Grove/Return to Orthenir
+step
 goto 32.26,60.34
-kill Watcher |q The Flooded Grove/Defeat the Watcher |future
+kill Watcher |q The Flooded Grove/Defeat the Watcher
 step
 goto 32.69,60.43
 'Use _Altar_ |q The Flooded Grove/Complete the Ritual
@@ -7683,14 +7442,16 @@ talk Orthenir |q The Flooded Grove/Talk to Orthenir
 step
 goto 36.99,61.51
 'Open _Ilmyris_ |q The Flooded Grove/Find the Vault of Memories
-|tip Manually skip to the next step.
 step
 goto ilmyris_base 67.37,48.96 |q The Flooded Grove/Find the Vault of Memories
 step
 goto 58.66,36.50 |q The Flooded Grove/Find the Vault of Memories
 step
 goto 27.05,37.59
-talk Saromir |q The Flooded Grove/Talk to Saromir |future
+'Find the _Vault of Memories_ |q The Flooded Grove/Find the Vault of Memories
+step
+goto 27.05,37.59
+talk Saromir |q The Flooded Grove/Talk to Saromir
 step
 goto 22.57,36.50
 'Activate _Shrine of Herma-Mora_ |q The Flooded Grove/Activate Hermaeus Mora's Shrine
@@ -7733,7 +7494,6 @@ turnin The Flooded Grove
 step
 goto 29.96,36.53
 'Use _Herma-Mora's Portal_ |q Hunting the Troll |future
-|tip Manually skip to the next step.
 step
 goto greenshade_base 25.17,56.21 |q Hunting the Troll |future
 step
@@ -7757,6 +7517,7 @@ turnin Hunting the Troll
 step
 goto 33.72,51.94
 kill Amronal Wispmother |q The Amronal of Valenwood/Defeat the Amronal Wispmother
+|tip She creates wisps and copies of herself.  Just focus on killing and knocking back the original Wispmother quickly and you should be able to kill her pretty easily.
 step
 goto 32.91,50.02
 talk Elaldor
@@ -7764,7 +7525,6 @@ turnin The Amronal of Valenwood
 step
 goto 27.54,49.95
 'Open _Serpent's Grotto_ |q The Serpent Lord |future
-|tip Manually skip to the next step.
 step
 goto serpentsgrotto_base 35.33,22.64
 talk Priestess Sendel
@@ -7793,7 +7553,6 @@ talk Priestess Sendel |q The Serpent Lord/Talk to Priestess Sendel |future
 step
 goto 79.08,22.30
 'Open _Binding Pool_ |q The Serpent Lord/Go out to the Binding Pool |future
-|tip Manually skip to the next step.
 step
 goto greenshade_base 11.30,46.95
 kill Eilgun the Serpent Lord |q The Serpent Lord/Defeat the Maormer Mage |future
@@ -7806,12 +7565,11 @@ talk Priestess Sendel
 turnin The Serpent Lord
 step
 'Open _Auridon_ Map
-'Travel to _Vulkhel Guard_ |q The Tharn Speaks/Go to the Vulkhel Guard Mages Guild |future
-|tip Manually skip to the next step.
+'Travel to _Vulkhel Guard_ |q The Tharn Speaks/Go to the Vulkhel Guard Mages Guild
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 22.98,53.34
-'Open _Mages Guild_ |q The Tharn Speaks/Go to the Vulkhel Guard Mages Guild |future
+'Open _Mages Guild_ |q The Tharn Speaks/Go to the Vulkhel Guard Mages Guild
 |only Aldmeri Dominion
 step
 goto 25.28,51.04
@@ -7824,7 +7582,6 @@ step
 goto 54.85,41.04
 'Use _Vulkhel Guard_
 'Travel to _Redfur Trading Port_ in Grahtwood |q The Tharn Speaks/Search for Information in Wormroot Depths
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto redfurtradingpost_base 19.38,58.05 |q The Tharn Speaks/Search for Information in Wormroot Depths
@@ -7832,7 +7589,6 @@ goto redfurtradingpost_base 19.38,58.05 |q The Tharn Speaks/Search for Informati
 step
 goto grahtwood_base 18.39,14.61
 'Open _Wormroot Depths_ |q The Tharn Speaks/Search for Information in Wormroot Depths
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto wormrootdepths_base 49.87,62.08
@@ -7841,7 +7597,6 @@ goto wormrootdepths_base 49.87,62.08
 step
 goto 34.24,80.53
 'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information in Wormroot Depths
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 76.77,79.98 |q The Tharn Speaks/Search for Information in Wormroot Depths
@@ -7861,12 +7616,10 @@ talk Abnur Tharn |q The Tharn Speaks/Talk to Abnur Tharn
 step
 'Open _Auridon_ Map
 'Travel to _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.64,92.85
 'Open _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.10,36.01
@@ -7876,15 +7629,12 @@ turnin The Tharn Speaks
 step
 'Open _Greenshade_ Map
 'Travel to _Serpent's Grotto_ |q Before the Storm/Travel to Seaside Sanctuary
-|tip Manually skip to the next step.
 step
 goto greenshade_base 27.54,49.96
 'Open _Serpent's Grotto_ |q Before the Storm/Travel to Seaside Sanctuary
-|tip Manually skip to the next step.
 step
 goto serpentsgrotto_base 50.73,27.33
 'Open _Greenshade_ |q Before the Storm/Talk to Major Cirenwe |future
-|tip Manually skip to the next step.
 step
 goto greenshade_base 28.25,40.35
 talk Major Cirenwe
@@ -7903,7 +7653,6 @@ wayshrine Seaside Sanctuary
 step
 goto 31.07,40.56
 'Open _The Underroot_ |q A Storm Upon the Shore/Kill Commander Ilyria
-|tip Manually skip to the next step.
 step
 goto theunderroot_base 46.48,27.66 |q A Storm Upon the Shore/Kill Commander Ilyria
 step
@@ -7919,23 +7668,19 @@ goto 44.20,28.41 |q A Storm Upon the Shore/Kill Commander Ilyria
 step
 goto 33.17,27.49
 kill Domina Ssaranth |q A Storm Upon the Shore/Kill Commander Ilyria
-|tip Manually skip to the next step.
 step
 goto 46.48,23.95
 |tip Carefully jump over to the rock.
 'Use _Skyshard_ |q A Storm Upon the Shore/Kill Commander Ilyria
-|tip Manually skip to the next step.
 step
 goto 34.03,30.28 |q A Storm Upon the Shore/Kill Commander Ilyria
 step
 goto 31.30,40.32
 'Open _Greenshade_ |q A Storm Upon the Shore/Kill Commander Ilyria
-|tip Manually skip to the next step.
 step
 goto greenshade_base 28.21,40.38
 |tip Equip the Sea Viper Armor in your bags.
 'Take _Larnil's Gear_ |q A Storm Upon the Shore/Kill Commander Ilyria
-|tip Manually skip to the next step.
 step
 goto 28.24,34.75 |q A Storm Upon the Shore/Kill Commander Ilyria
 step
@@ -7963,11 +7708,9 @@ talk Telonde |q A Storm Upon the Shore/Talk to Telonde
 step
 goto 21.38,28.89
 'Open _Second Level_ |q A Storm Upon the Shore/Light the Beacon to Signal the Dominion Troops
-|tip Manually skip to the next step.
 step
 goto 21.48,28.85
 'Climb _Top Level_ |q A Storm Upon the Shore/Light the Beacon to Signal the Dominion Troops
-|tip Manually skip to the next step.
 step
 goto 21.54,28.99
 'Light _Light Beacon_ |q A Storm Upon the Shore/Light the Beacon to Signal the Dominion Troops
@@ -8001,14 +7744,12 @@ kill the enemies that appear on the ship |q Pelidil's End/Repel Maorrmer Boarder
 step
 goto 39.97,63.60
 'Use _Portal to the Maormer Ship_ |q Pelidil's End/Kill Vicereeve Pelidil
-|tip Manually skip to the next step.
 step
 goto 85.44,48.49
 kill Vicereeve Pelidil |q Pelidil's End/Kill Vicereeve Pelidil
 step
 goto 77.20,37.18
 'Use _Portal to the Prowler_ |q Pelidil's End/Return to Seaside Sanctuary |future
-|tip Manually skip to the next step.
 step
 goto greenshade_base 21.49,36.82
 talk Captain Jimila
@@ -8035,7 +7776,6 @@ goto 46.14,36.00 |q Naemon's Return/Talk to Scout Catannie at Driladan Pass
 step
 goto 42.90,12.04
 'Open _Driladan Pass_ |q Naemon's Return/Talk to Scout Catannie at Driladan Pass
-|tip Manually skip to the next step.
 step
 goto greenshade_base 70.37,45.93
 talk Scout Catannie
@@ -8047,7 +7787,6 @@ accept Retaking the Pass
 step
 goto 70.62,41.32
 'Open _Old Merchant Tunnel_ |q Retaking the Pass/Find Mane Akkhuz-ri
-|tip Manually skip to the next step.
 step
 goto oldmerchantcaves_base 63.93,59.40 |q Retaking the Pass/Find Mane Akkhuz-ri
 step
@@ -8055,18 +7794,18 @@ goto 59.12,87.49 |q Retaking the Pass/Find Mane Akkhuz-ri
 step
 goto 49.47,44.11
 'Open _Old Imperial Checkpoint_ |q Retaking the Pass/Find Mane Akkhuz-ri
-|tip Manually skip to the next step.
 step
 goto 49.60,28.79
 talk Mane Akkhuz-ri |q Retaking the Pass/Find Mane Akkhuz-ri
 step
 goto 46.77,30.80
-|tip Watch the dialogue. |future
+'Allow _Akkhuz-ri and Indaenir to Speak_ |q Retaking the Pass/Allow Akkhuz-ri and Indaenir to Speak
+step
+goto 46.77,30.80
 talk Indaenir |q Retaking the Pass/Talk to Indaenir
 step
 goto 49.47,13.77
 'Open _Driladan Pass_ |q Retaking the Pass/Meet Indaenir Outside
-|tip Manually skip to the next step.
 step
 goto greenshade_base 71.50,38.76
 talk Indaenir |q Retaking the Pass/Meet Indaenir Outside
@@ -8098,7 +7837,6 @@ talk Indaenir |q Retaking the Pass/Interrogate the Skulls with Indaenir
 .'Use _Skull of Ethril_ |q Retaking the Pass/Talk to Skull of Ethril and Decide Her Fate |future
 .'Use _Skull of Ollion_ |q Retaking the Pass/Talk to Skull of Ollion and Decide His Fate |future
 .'Use _Skull of Thraul_ |q Retaking the Pass/Interrogate the Skulls with Indaenir |future
-|tip Manually skip to the next step.
 step
 goto 66.99,38.03
 talk Indaenir |q Retaking the Pass/Interrogate the Skulls with Indaenir
@@ -8125,11 +7863,9 @@ kill Skeletal Mages |q Retaking the Pass/.*Close the Shadow Rifts.* |count 3
 step
 'Next to you:
 talk Indaenir |q Retaking the Pass/Defeat the Servant of Naemon
-|tip Manually skip to the next step.
 step
 goto 60.31,40.43
 'Use _Skyshard_ |q Retaking the Pass/Defeat the Servant of Naemon
-|tip Manually skip to the next step.
 step
 goto 66.64,37.91
 kill Servant of Naemon |q Retaking the Pass/Defeat the Servant of Naemon
@@ -8142,7 +7878,6 @@ step
 goto 66.55,38.79 |q Retaking the Pass/Talk to Bodring
 step
 goto 69.21,43.92
-|tip Cross the bridge and do not go down to ground.
 talk Bodring
 turnin Retaking the Pass
 accept Shades of Green
@@ -8173,20 +7908,16 @@ kill Mammoth
 step
 goto 63.16,45.17
 'Open _Harridan's Lair_ |q Mourning the Lost/Find Erinel
-|tip Manually skip to the next step.
 step
 goto harridanslair_base 73.55,74.56
 'Use _Skyshard_ |q Mourning the Lost/Find Erinel
-|tip Manually skip to the next step.
 step
 goto 22.90,77.22
 kill Razorclaw |q Mourning the Lost/Find Erinel
-|tip Manually skip to the next step.
 step
 goto 15.40,25.93
 |tip Follow the path through the vine door.
 'Open _Greenshade_ |q Mourning the Lost/Find Erinel
-|tip Manually skip to the next step.
 step
 goto greenshade_base 58.14,44.29 |q Mourning the Lost/Find Erinel
 step
@@ -8197,12 +7928,15 @@ step
 goto 52.62,37.39
 'Examine _Modern Heretics_ |lorebook Modern Heretics/1/8/6
 step
+goto 50.70,36.01
+'Find _Erinel_ |q Mourning the Lost/Find Erinel
+step
 goto 51.13,35.80
-talk Erinel |q Mourning the Lost/Talk to Erinel |future
+talk Erinel |q Mourning the Lost/Talk to Erinel
 step
 goto 51.13,35.80
 talk Erinel |q The Blight of the Bosmer |future
-|tip Manually skip to the next step.
+'Tell her _No, you love him and he loves you. Don't hide behind your cultural differences._
 step
 goto 54.16,34.54
 |tip He approaches you.
@@ -8226,11 +7960,13 @@ step
 goto 56.70,29.15 |q The Blight of the Bosmer/Approach Eldest Den
 step
 goto 56.58,28.16
-talk Indaenir |q The Blight of the Bosmer/Talk to Indaenir |future
+'Approach _Eldest Den_ |q The Blight of the Bosmer/Approach Eldest Den
+step
+'Next to you:
+talk Indaenir |q The Blight of the Bosmer/Talk to Indaenir
 step
 goto 56.26,27.58
 'Open _Eldest Den_ |q The Blight of the Bosmer/Kill the Eldest and Extract Its Heart
-|tip Manually skip to the next step.
 step
 goto 55.67,26.25
 kill the Eldest
@@ -8242,7 +7978,6 @@ talk Indaenir |q The Blight of the Bosmer/Talk to Indaenir
 step
 goto 56.17,27.43
 'Open _Greenshade_ |q The Blight of the Bosmer/Kill West Corrupted Tree Spirit
-|tip Manually skip to the next step.
 step
 goto 54.34,31.69
 kill Corrupted Tree Spirit |q The Blight of the Bosmer/Kill West Corrupted Tree Spirit
@@ -8255,8 +7990,11 @@ kill Corrupted Tree Spirit |q The Blight of the Bosmer/Kill East Corrupted Tree 
 step
 goto 59.25,32.04 |q The Blight of the Bosmer/Find Indaenir
 step
+goto 57.53,30.14
+'Find _Indaenir_ |q The Blight of the Bosmer/Find Indaenir
+step
 goto 56.90,30.50
-kill Servant of Naemon |q The Blight of the Bosmer/Defeat the Servant of Naemon |future
+kill Servant of Naemon |q The Blight of the Bosmer/Defeat the Servant of Naemon
 step
 goto 56.66,30.94
 talk Indaenir
@@ -8300,11 +8038,13 @@ goto 38.58,36.90
 'Watch the _Scene of the Past_ |q Right of Theft/.*Watch Scenes of the Past.* |count 5
 step
 goto 38.64,37.87
-talk Indaenir |q Right of Theft/Talk to Indaenir |future
+'Find the _Nereid Temple_ |q Right of Theft/Find the Nereid Temple
+step
+'Next to you:
+talk Indaenir |q Right of Theft/Talk to Indaenir
 step
 goto 38.36,38.12
 'Open _Nereid Temple_ |q Right of Theft/Enter the Nereid Temple |future
-|tip Manually skip to the next step.
 step
 goto nereidtemple_base 32.87,31.30 |q Right of Theft/Find General Malgoth's Remains |future
 step
@@ -8321,11 +8061,9 @@ goto 21.61,44.95 |q Right of Theft/Take the Bow from the Servant of Naemon
 step
 goto 10.34,44.79
 'Open _Dread Vullain_ |q Right of Theft/Take the Bow from the Servant of Naemon
-|tip Manually skip to the next step.
 step
 goto greenshade_base 38.88,37.15
 talk Indaenir |q Right of Theft/Take the Bow from the Servant of Naemon
-|tip Manually skip to the next step.
 step
 goto 38.72,36.99
 'Close _Shadow Rift_ |q Right of Theft/.*Close the Shadow Rifts.* |count 1
@@ -8343,12 +8081,10 @@ goto 41.42,31.29
 step
 goto 44.25,33.11
 'Close _Shadow Rift_ |q Right of Theft/Take the Bow from the Servant of Naemon
-|tip Manually skip to the next step.
 step
 goto 44.26,33.16
 talk Elphirion |q Right of Theft/Take the Bow from the Servant of Naemon
 |tip Persaude her.
-|tip Manually skip to the next step.
 step
 goto 39.32,30.15 |q Right of Theft/Take the Bow from the Servant of Naemon
 step
@@ -8368,7 +8104,6 @@ turnin Right of Theft
 step
 'Open _Greenshade_ Map
 'Travel to _Falinesti_ |q Mourning the Lost/Talk to Laurosse
-|tip Manually skip to the next step.
 step
 goto 57.93,38.07 |q Mourning the Lost/Talk to Laurosse
 step
@@ -8416,29 +8151,30 @@ goto 50.68,49.19
 step
 goto falinesticaveupper_base 79.29,46.26
 'Examine _Disturbed Vegetation_ |q Beasts of Falinesti/Find Pariel
-|tip Manually skip to the next step.
 step
 goto 46.31,45.23
 'Examine _Muddy Prints_ |q Beasts of Falinesti/Find Pariel
-|tip Manually skip to the next step.
 step
 goto 37.52,50.78
 'Search _Lhurgash Warrior_ |q Beasts of Falinesti/Find Pariel
-|tip Manually skip to the next step.
 step
 goto 37.53,53.50
 'Climb _Hanging Vine_ |q Beasts of Falinesti/Find Pariel
-|tip Manually skip to the next step.
 step
 goto falinesticave_base 43.21,45.83
 'Examine _Bloodstained Leaves_ |q Beasts of Falinesti/Find Pariel
-|tip Manually skip to the next step.
+step
+goto 53.04,44.62
+'Find _Pariel_ |q Beasts of Falinesti/Find Pariel
 step
 goto 56.05,42.78
-kill Pariel |q Beasts of Falinesti/Subdue Pariel |future
+kill Pariel |q Beasts of Falinesti/Subdue Pariel
+step
+goto 33.55,12.83
+'Track _Down Pariel_ |q Beasts of Falinesti/Track Down Pariel
 step
 goto 35.06,8.56
-talk Thonoras |q Beasts of Falinesti/Talk to Thonoras |future
+talk Thonoras |q Beasts of Falinesti/Talk to Thonoras
 step
 goto 35.06,8.56
 talk Thonoras |q Beasts of Falinesti/Force Thonoras to Kill Her
@@ -8466,7 +8202,6 @@ kill Roog
 step
 goto 55.77,47.24
 'Use _Skyshard_ |q The Falinesti Faithful/Collect Grashla's Head
-|tip Manually skip to the next step.
 step
 goto 52.58,50.03
 |tip Inside this building.
@@ -8476,8 +8211,11 @@ step
 goto 52.46,46.11
 talk Fanrel |q The Falinesti Faithful/Bring Heads to Fanrel
 step
+goto 55.15,36.09
+'Reach the _Ritual Site_ |q The Falinesti Faithful/Reach Ritual Site
+step
 goto 54.89,35.77
-'Use _Empty Pike_ |q The Falinesti Faithful/Mount Dushgor's Head |future
+'Use _Empty Pike_ |q The Falinesti Faithful/Mount Dushgor's Head
 step
 goto 54.95,35.75
 'Use _Empty Pike_ |q The Falinesti Faithful/Mount Thushbeg's Head
@@ -8499,7 +8237,6 @@ step
 goto 59.32,41.31
 'Use _Falinesti_
 'Travel to _Verrant Morass_ |q Shades of Green/Travel to Hectahame
-|tip Manually skip to the next step.
 step
 goto 48.40,29.55
 'Travel to _Hectahame_ |q Shades of Green/Travel to Hectahame
@@ -8520,74 +8257,68 @@ talk Indaenir |q Striking at the Heart/Talk to Indaenir
 step
 goto 47.12,25.52
 'Open _Hectahame_ |q Striking at the Heart/Enter the Hectahame Grotto
-|tip Manually skip to the next step.
 step
 goto 45.24,19.89
 'Open _Hectahame Grotto_ |q Striking at the Heart/Enter the Hectahame Grotto |future
-|tip Manually skip to the next step.
 step
-goto hectahamegrottomain_base 36.19,42.38
-|tip Watch the dialogue.
-talk Indaenir |q Striking at the Heart/Talk to Indaenir |future
+goto hectahamegrottomain_base 36.42,42.30
+'Search for the _Shade_ |q Striking at the Heart/Search for the Shade in Hectahame |future
+step
+goto 36.42,42.30
+'Wait for _Indaenir to Assess_ |q Striking at the Heart/Wait for Indaenir to Assess
+step
+goto 36.19,42.38
+talk Indaenir |q Striking at the Heart/Talk to Indaenir
 step
 goto 30.16,46.79 |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 1
 step
 goto 35.88,57.02
 'Open _Arboretum_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 1
-|tip Manually skip to the next step.
 step
 goto hectahamegrottoarboretum_base 35.84,93.87
 'Take _Arboretum Keystone_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 1
-|tip Manually skip to the next step.
 step
 goto 35.75,57.87
 'Open _Hectahame Grotto_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 1
-|tip Manually skip to the next step.
 step
 goto hectahamegrottomain_base 35.99,43.22
 'Place _Pedestal_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 1
 step
 goto 36.16,42.42
 talk Indaenir |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 2
-|tip Manually skip to the next step.
 step
 goto 51.11,40.36
 'Open _Ritual Chambers_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 2
-|tip Manually skip to the next step.
 step
 goto hectahamegrottoritual_base 83.29,40.68
 'Take _Ritual Keystone_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 2
-|tip Manually skip to the next step.
 step
 goto 51.98,40.69
 'Open _Hectahame Grotto_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 2
-|tip Manually skip to the next step.
 step
 goto hectahamegrottomain_base 36.14,42.22
 'Place _Pedestal_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 2
 step
 goto 36.16,42.42
 talk Indaenir |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 3
-|tip Manually skip to the next step.
 step
 goto 36.25,30.31
 'Open _Armory_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 3
-|tip Manually skip to the next step.
 step
 goto hectahamegrottoarmory_base 33.44,4.34
 'Take _Armory Keystone_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 3
-|tip Manually skip to the next step.
 step
 goto 34.46,29.72
 'Open _Hectahame Grotto_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 3
-|tip Manually skip to the next step.
 step
 goto hectahamegrottomain_base 37.06,42.12
 'Place _Pedestal_ |q Striking at the Heart/.*Retrieve and Place the Keystones.* |count 3
 step
+goto 37.06,42.12
+'Wait for _Indaenir to Unseal the Door_ |q Striking at the Heart/Wait for Indaenir to Unseal the Door
+step
 goto 37.38,43.41
 'Open _Valenheart_ |q Striking at the Heart/Enter Valenheart |future
-|tip Manually skip to the next step.
 step
 goto hectahamegrottovalenheart_base 68.25,77.08
 kill Shade of Naemon
@@ -8597,37 +8328,39 @@ goto 68.60,72.80
 talk Indaenir |q Striking at the Heart/Talk to Indaenir
 step
 goto 68.25,77.08
-|tip Watch the dialogue.
-talk Mane Akkhuz-ri |q Striking at the Heart/Talk to Mane Akkhuz-ri |future
+'Wait for _Indaenir to Heal the Heart_ |q Striking at the Heart/Wait for Indaenir to Heal the Heart
 step
 goto 68.25,77.08
-|tip Watch the dialogue.
-talk Indaenir |q Striking at the Heart/Talk to Indaenir |future
+talk Mane Akkhuz-ri |q Striking at the Heart/Talk to Mane Akkhuz-ri
+step
+goto 68.25,77.08
+'Witness the _Ritual_ |q Striking at the Heart/Witness the Ritual
+step
+goto 68.25,77.08
+talk Indaenir |q Striking at the Heart/Talk to Indaenir
 step
 goto 68.10,57.61
 'Open _Hectahame Grotto_ |q Striking at the Heart/Talk to Queen Ayrenn
-|tip Manually skip to the next step.
 step
 goto hectahamegrottomain_base 33.89,41.76
 talk Razum-dar |q Striking at the Heart/Talk to Queen Ayrenn
-|tip Manually skip to the next step.
 step
 goto 31.08,37.90
 'Open _Hectahame_ |q Striking at the Heart/Talk to Queen Ayrenn
-|tip Manually skip to the next step.
 step
 goto greenshade_base 46.06,22.32
 talk Queen Ayrenn |q Striking at the Heart/Talk to Queen Ayrenn
 step
+goto 46.06,22.32
+'Allow _Queen Ayrenn to Speak to Indaenir_ |q Striking at the Heart/Allow Queen Ayrenn to Speak to Indaenir
+step
 goto 46.06,22.31
-|tip Watch the dialogue.
 talk Queen Ayrenn
 turnin Striking at the Heart
 accept To Velyn Harbor
 step
 goto 47.09,25.40
 'Open _Greenshade_ |q The Senche |future
-|tip Manually skip to the next step.
 step
 goto 46.76,28.05 |q The Senche |future
 step
@@ -8667,22 +8400,20 @@ step
 goto 28.21,20.49
 kill Dremora
 'Use _Warding Crystal_ |q Moonhenge's Tear/Unseal the Daedric Portal
-|tip Manually skip to the next step.
 step
 goto 28.84,21.53
 kill Dremora
 'Use _Warding Crystal_ |q Moonhenge's Tear/Unseal the Daedric Portal
-|tip Manually skip to the next step.
 step
 goto 27.55,21.64
 kill Dremora
 'Use _Warding Crystal_ |q Moonhenge's Tear/Unseal the Daedric Portal
 step
 goto 28.11,21.27
+|tip Make sure to kill all enemies in the area.
 'Use _Isles of Torment_ |q Moonhenge's Tear/Enter the Daedric Portal
 step
 goto islesoftorment_base 78.20,77.63
-|tip Watch the dialogue.
 talk Sinien |q Moonhenge's Tear/Rendezvous with Captain Ethrel's Squad
 step
 goto 72.00,71.09 |q Moonhenge's Tear/Find the Scout
@@ -8713,10 +8444,12 @@ goto 30.58,62.07
 step
 goto 31.69,58.67
 'Use _Daedric Portal_ |q Moonhenge's Tear/Find the Sigil Stone
-|tip Manually skip to the next step.
+step
+goto 58.91,29.82
+'Find the _Sigil Stone_ |q Moonhenge's Tear/Find the Sigil Stone
 step
 goto 59.57,28.95
-kill Harvester |q Moonhenge's Tear/Defeat the Harvester |future
+kill Harvester |q Moonhenge's Tear/Defeat the Harvester
 step
 goto 60.04,28.51
 'Take _Sigil Stone_ |q Moonhenge's Tear/Take the Sigil Stone
@@ -8735,9 +8468,12 @@ goto greenshade_base 36.92,22.14
 talk Sergeant Galandir
 turnin Moonhenge's Tear
 step
+goto 29.70,25.46
+'Track the _Pale Senche_ |q The Senche/Track the Pale Senche
+step
 goto 28.29,26.00
 kill The Pale Senche
-'Collect the _Pale Senche's Hide_ |q The Senche/Collect the Pale Senche's Hide |future
+'Collect the _Pale Senche's Hide_ |q The Senche/Collect the Pale Senche's Hide
 step
 goto 39.99,23.69
 talk Haras
@@ -8754,11 +8490,9 @@ step
 goto 30.15,15.69
 |tip Drop down carefully.
 'Use _Skyshard_ |q The Unfilled Order |future
-|tip Manually skip to the next step.
 step
 goto 29.50,15.11
 'Open _Barrow Trench_ |q The Unfilled Order |future
-|tip Manually skip to the next step.
 step
 goto barrowtrench_base 89.59,74.79
 'Read _Delivery Contract_
@@ -8772,7 +8506,6 @@ goto 89.86,75.24
 step
 goto 54.62,55.89
 'Use _Skyshard_ |q The Unfilled Order/Collect Blanched Russula Cap
-|tip Manually skip to the next step.
 step
 goto 63.63,35.41 |q The Unfilled Order/Collect Blanched Russula Cap
 step
@@ -8780,7 +8513,6 @@ goto 33.90,24.83 |q The Unfilled Order/Collect Blanched Russula Cap
 step
 goto 30.86,59.93
 kill Overseer Basri |q The Unfilled Order/Collect Blanched Russula Cap
-|tip Manually skip to the next step.
 step
 goto 16.37,51.27 |q The Unfilled Order/Collect Blanched Russula Cap
 step
@@ -8789,9 +8521,11 @@ goto 9.90,63.25
 step
 'Open _Greenshade_ Map
 'Travel to _Woodhearth_ |q The Unfilled Order/Travel to Woodhearth
-|tip Manually skip to the next step.
 step
-goto woodhearth_base 42.94,70.97
+goto woodhearth_base 77.87,67.47
+'Travel to _Woodhearth_ |q The Unfilled Order/Travel to Woodhearth
+step
+goto 42.94,70.97
 |tip Go upstairs inside the house.
 talk Vadelen Indothan
 turnin The Unfilled Order
@@ -8799,11 +8533,9 @@ step
 goto 82.57,66.06
 'Use _Woodhearth_
 'Travel to _Marbruk_ |q Forthor's Cursed Axe/Talk to Forthor
-|tip Manually skip to the next step.
 step
 goto marbruk_base 34.50,31.63
 'Open _Mages Guild_ |q Forthor's Cursed Axe/Talk to Forthor
-|tip Manually skip to the next step.
 step
 goto 32.46,29.71
 talk Forthor |q Forthor's Cursed Axe/Talk to Forthor
@@ -8818,13 +8550,11 @@ step
 goto 33.89,60.51
 'Use _Marbruk_
 'Travel to _Moonhenge_ |q To Velyn Harbor/Go to Velyn Harbor
-|tip Manually skip to the next step.
 step
 goto greenshade_base 29.99,9.37 |q To Velyn Harbor/Go to Velyn Harbor
 step
 goto malabaltor_base 9.48,60.15
 'Open _Malabal Tor_ |q To Velyn Harbor/Go to Velyn Harbor
-|tip Manually skip to the next step.
 step
 goto velynharbor_base 38.84,79.97
 talk Lieutenant Ehran
@@ -8854,7 +8584,6 @@ talk Parmbarel |q House and Home/.*Rescue Civilians.* |count 3
 step
 goto 34.61,42.48
 'Open _Upstairs_ |q House and Home/.*Rescue Civilians.* |count 4
-|tip Manually skip to the next step.
 step
 goto 37.74,42.39
 |tip Go upstairs in the Mages Guild.
@@ -8893,7 +8622,6 @@ goto 78.58,51.13 |q One Fell Swoop/Enter the Town Hall
 step
 goto 78.96,45.04
 'Use _Skyshard_ |q One Fell Swoop/Enter the Town Hall
-|tip Manually skip to the next step.
 step
 goto 71.48,40.30
 'Open _Town Hall_ |q One Fell Swoop/Enter the Town Hall
@@ -8944,7 +8672,6 @@ talk Sergeant Linaarie |q One Fell Swoop/Talk to Sergeant Linaarie
 step
 goto 32.97,26.91
 'Open _The Scourge's Mark_ |q The Unkindest Cut/Kill Ilwan at-Nazim
-|tip Manually skip to the next step.
 step
 goto 37.93,25.88
 kill Ilwan at-Nazim |q The Unkindest Cut/Kill Ilwan at-Nazim
@@ -9004,11 +8731,9 @@ step
 goto 21.36,45.10
 |tip Go upstairs.
 'Use _Skyshard_ |q The Storm's Call/Enter the Stormwarden Undercroft in Ilayas Ruins
-|tip Manually skip to the next step.
 step
 goto 22.13,48.61
 'Open _Stormwarden Undercroft_ |q The Storm's Call/Enter the Stormwarden Undercroft in Ilayas Ruins |future
-|tip Manually skip to the next step.
 step
 goto stormwardenundercroft_base 33.49,27.70 |q The Storm's Call/Find the Stormwarden Sanctuary |future
 step
@@ -9020,8 +8745,11 @@ goto 20.86,46.10 |q The Storm's Call/Find the Stormwarden Sanctuary
 step
 goto 20.98,68.66 |q The Storm's Call/Find the Stormwarden Sanctuary
 step
+goto 41.16,68.97
+'Find the _Stormwarden Sanctuary_ |q The Storm's Call/Find the Stormwarden Sanctuary
+step
 goto 47.18,72.60
-'Activate _The Tower_ |q The Storm's Call/.*Solve the Puzzle by the Sanctuary Door.* |count 1 |future
+'Activate _The Tower_ |q The Storm's Call/.*Solve the Puzzle by the Sanctuary Door.* |count 1
 step
 goto 47.25,71.40
 'Activate _The Shadow_ |q The Storm's Call/.*Solve the Puzzle by the Sanctuary Door.* |count 2
@@ -9040,7 +8768,6 @@ talk Stormwarden Cirnean |q The Storm's Call/Talk to the Stormwardens
 step
 goto 64.45,75.69
 'Open _Stormwarden Undercroft_ |q The Storm's Call/.*Collect Thunderstones from the Storm Atronachs.*
-|tip Manually skip to the next step.
 step
 goto 63.25,51.61
 kill Storm Atronachs
@@ -9054,7 +8781,6 @@ goto 50.48,39.97
 step
 goto 47.93,45.22
 talk Master Stormwarden Faranwe |q The Storm's Call/Leave the Main Chamber
-|tip Manually skip to the next step.
 step
 goto 47.88,45.22
 'Open _Stormwarden Undercroft_ |q The Storm's Call/Leave the Main Chamber
@@ -9064,7 +8790,6 @@ kill Firras |q The Storm's Call/Kill Firras
 step
 goto 39.24,36.98
 talk Master Stormwarden Faranwe |q The Storm's Call/Leave Ilayas Ruins
-|tip Manually skip to the next step.
 step
 goto 37.61,27.75 |q The Storm's Call/Leave Ilayas Ruins
 step
@@ -9072,7 +8797,6 @@ goto 31.74,31.13 |q The Storm's Call/Leave Ilayas Ruins
 step
 goto 33.50,40.45
 'Open _Ilayas Ruins_ |q The Storm's Call/Leave Ilayas Ruins
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 24.19,53.80
 talk Mariel the Ironhand
@@ -9140,7 +8864,6 @@ talk Elandora |q Raise the Curtain/Bring the Hold Key to Elandora
 step
 goto 30.50,43.21
 talk Cumberland |q Raise the Curtain/Retrieve the Troupe's Props
-|tip Manually skip to the next step.
 step
 goto 30.91,42.93
 |tip It is inside the building.
@@ -9156,7 +8879,6 @@ goto 30.42,42.25
 step
 goto 30.74,39.88
 'Open _The Flensing Beak_ |q Raise the Curtain/Talk to Elandora
-|tip Manually skip to the next step.
 step
 goto 30.22,39.89
 |tip Inside the ship.
@@ -9172,7 +8894,6 @@ turnin Raise the Curtain
 step
 goto 35.06,41.56
 'Open _Dead Man's Drop_ |q A Nord in Need |future
-|tip Manually skip to the next step.
 step
 goto deadmansdrop_base 68.74,39.88 |q A Nord in Need |future
 step
@@ -9182,7 +8903,6 @@ accept A Nord in Need
 step
 goto 19.13,13.47
 'Use _Skyshard_ |q The Hound's Men |future
-|tip Manually skip to the next step.
 step
 goto 24.61,44.76 |q The Hound's Men |future
 step
@@ -9190,11 +8910,9 @@ goto 38.41,46.38 |q The Hound's Men |future
 step
 goto 37.96,71.53
 kill Captain Shammin |q The Hound's Men |future
-|tip Manually skip to the next step.
 step
 'Open _Malabal Tor_ Map
 'Travel to _Ilayas Ruins_ |q The Hound's Men |future
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 18.62,57.29
 'Examine _An Accounting of the Elder Scrolls_ |lorebook An Accounting of the Elder Scrolls/1/13/1
@@ -9251,8 +8969,11 @@ talk Haron |q The Hound's Men/Talk to Haron
 step
 goto 19.82,61.43 |q The Hound's Men/Lead Haron and Lanwaen Back to the Village
 step
+goto 24.90,58.05
+'Lead _Haron and Lanwaen Back to the Village_ |q The Hound's Men/Lead Haron and Lanwaen Back to the Village
+step
 goto 24.87,58.06
-talk Lanwaen |q The Hound's Men/Talk to Lanwaen |future
+talk Lanwaen |q The Hound's Men/Talk to Lanwaen
 step
 goto 25.50,59.19
 |tip Inside the tree house.
@@ -9278,6 +8999,9 @@ step
 goto 31.02,59.74
 talk Oraneth |q The Tale of the Green Lady/Talk to Oraneth
 step
+goto 25.77,58.45
+'Return to _Village_ |q The Tale of the Green Lady/Return to the Village
+step
 goto 24.61,58.53
 talk Oraneth
 turnin The Tale of the Green Lady
@@ -9288,15 +9012,17 @@ goto 33.42,59.87
 step
 goto 34.24,59.41
 'Use _Skyshard_ |q The Summer Site |future
-|tip Manually skip to the next step.
 step
 goto 34.24,57.82
 |tip He walks around the camp.
 talk Tharuin the Melancholy
 accept The Summer Site
 step
+goto 32.84,55.22
+'Explore _Valley_ |q The Summer Site/Explore the Valley
+step
 goto 32.32,55.19
-talk Projection |q The Summer Site/Talk to the Projection |future
+talk Projection |q The Summer Site/Talk to the Projection
 step
 goto 28.53,55.05
 talk Farandare |q The Summer Site/Find the Source of the Projection
@@ -9340,7 +9066,6 @@ goto 38.09,62.37
 step
 goto 37.93,62.43
 'Open _Tomb of the Apostates_ |q Lost Daughter |future
-|tip Manually skip to the next step.
 step
 goto tomboftheapostates_base 33.28,84.00
 'Examine _Bosmer Vase_
@@ -9350,21 +9075,17 @@ goto 68.83,83.07 |q Nature's Best Friend/Find the Lucky Pouch
 step
 goto 62.34,58.82
 kill Gwaeregil |q Nature's Best Friend/Find the Lucky Pouch
-|tip Manually skip to the next step.
 step
 goto 70.59,41.70 |q Nature's Best Friend/Find the Lucky Pouch
 step
 goto 54.02,16.83
 'Use _Skyshard_ |q Nature's Best Friend/Find the Lucky Pouch
-|tip Manually skip to the next step.
 step
 goto 25.38,44.29
 'Open _Malabal Tor_ |q Nature's Best Friend/Find the Lucky Pouch
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 40.63,61.70
 'Take _Feluz's Lucky Pouch_ |q Nature's Best Friend/Find the Lost Goods
-|tip Manually skip to the next step.
 step
 goto 41.22,63.73
 'Take _Feluz's Bag of Goods_ |q Nature's Best Friend/Find the Lost Goods
@@ -9395,7 +9116,6 @@ talk Chieftain Agrakh |q Reap What Is Sown/Talk to Chieftain Agrakh
 step
 goto 37.30,48.42
 talk The Green Lady |q Reap What Is Sown/Get the Drublog Glamor from the Green Lady
-|tip Manually skip to the next step.
 step
 goto 37.53,48.40
 'Open _Dra'bul_ |q Reap What Is Sown/Get the Drublog Glamor from the Green Lady
@@ -9426,7 +9146,6 @@ step
 goto 41.86,48.90
 |tip Inside the Arena.
 talk Roku |q Reap What Is Sown/Rescue the Green Lady
-|tip Manually skip to the next step.
 step
 '_Inside the Arena:_
 'Destroy _Totems_  |q Reap What Is Sown/Rescue the Green Lady
@@ -9436,13 +9155,12 @@ step
 step
 goto 39.61,48.90
 'Open _Dra'bul_ |q Reap What Is Sown/Leave the Arena
-|tip Manually skip to the next step.
 step
 goto 42.25,48.87
 talk The Green Lady
 turnin Reap What Is Sown
 step
-goto 42.20,48.92
+goto 42.78,48.89
 talk Shaman Glazulg
 accept The Hound's Plan
 step
@@ -9463,7 +9181,6 @@ kill Broken Coast Bandits |q Blind Man's Bluff/.*Scare off Deros' Broken Coast B
 step
 goto 53.54,34.12
 kill Broken Coast Forces |q Blind Man's Bluff/.*Scare off Deros' Broken Coast Bandits.* |count 5 |future
-|tip Manually skip to the next step.
 step
 goto 53.33,34.29
 talk Deros |q Blind Man's Bluff/Convince Deros to Transport Captain Khammo
@@ -9496,17 +9213,14 @@ turnin Blind Man's Bluff
 step
 'Open _Malabal Tor_ Map
 'Travel to _Dra'bul_ |q Something Rotten |future
-|tip Manually skip to the next step.
 step
 goto 47.35,56.26
 'Open _Hoarvor Pit_ |q Something Rotten |future
-|tip Manually skip to the next step.
 step
 goto hoarvorpit_base 70.04,14.07 |q Something Rotten |future
 step
 goto 44.12,12.81
 'Use _Skyshard_ |q Something Rotten |future
-|tip Manually skip to the next step.
 step
 goto 34.44,24.96 |q Something Rotten |future
 step
@@ -9518,7 +9232,6 @@ step
 goto 66.50,44.27
 'Use _Daedric Bindings_
 kill Oghezai |q Something Rotten |future
-|tip Manually skip to the next step.
 step
 goto 60.71,45.41 |q Something Rotten |future |tip Drop down.
 step
@@ -9526,19 +9239,16 @@ goto 57.23,42.19 |q Something Rotten |future |tip Drop down.
 step
 goto 46.64,53.25
 'Open _Malabal Tor_ |q Something Rotten |future |tip Drop down.
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 50.67,58.35
 'Use _Skyshard_ |q Something Rotten |future
-|tip Manually skip to the next step.
 step
 goto 55.96,56.99 |q Something Rotten |future
 step
 goto vulkwasten_base 46.05,79.04
 wayshrine Vulkwasten
 step
-goto 60.00,67.90
-|tip Fighters Guild has to be at Rank 4 if not Grind Dolmen's until Rank 4.
+goto 57.64,64.50
 talk Bera Moorsmith
 accept Proving the Deed
 |only Aldmeri Dominion
@@ -9598,7 +9308,6 @@ goto 46.12,33.44
 step
 goto 46.28,24.98
 'Use _Skyshard_ |q Something Rotten/Talk to Alphrost
-|tip Manually skip to the next step.
 step
 goto 45.72,33.41
 talk Alphrost |q Something Rotten/Talk to Alphrost
@@ -9617,7 +9326,6 @@ goto 46.49,66.37
 step
 goto 41.57,66.37
 'Open _Vulkwasten_ |q Something Rotten/Talk to Galithor
-|tip Manually skip to the next step.
 step
 goto 44.97,66.17
 talk Galithor |q Something Rotten/Talk to Galithor
@@ -9679,7 +9387,6 @@ talk First Mate Valion |q Shipwrecked Sailors/Talk to First Mate Valion
 step
 goto 57.32,29.48
 'Climb _The Lambent Peregrine_ |q Shipwrecked Sailors/Burn the Thalmor Fleet Manifest
-|tip Manually skip to the next step.
 step
 goto 57.27,29.22
 |tip Go downstairs in the ship.
@@ -9687,6 +9394,9 @@ goto 57.27,29.22
 step
 goto 57.13,29.18
 |tip Go outside.
+'Find _First Mate Valion_ |q Shipwrecked Sailors/Find First Mate Valion
+step
+goto 57.13,29.18
 talk First Mate Valion
 turnin Shipwrecked Sailors
 accept The Captain's Honor
@@ -9722,7 +9432,6 @@ goto 64.43,31.24
 step
 goto 64.96,31.02
 'Open _Ogrim's Yawn_ |q The Captain's Honor/Meet the Thalmor Striker in the Cave
-|tip Manually skip to the next step.
 step
 goto ogrimsyawn_base 54.56,11.21
 talk Fist of Thalmor |q The Captain's Honor/Meet the Thalmor Striker in the Cave
@@ -9738,7 +9447,6 @@ talk Captain Seritenya |q The Captain's Honor/Talk to Captain Seritenya
 step
 goto 49.40,91.47
 'Open _Malabal Tor_ |q The Captain's Honor/Meet the Crew at the Cave's Exit
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 65.42,37.28
 talk Captain Seritenya
@@ -9746,7 +9454,6 @@ turnin The Captain's Honor
 step
 'Open _Malabal Tor_ Map
 'Travel to _Vulkwasten_ |q Something Rotten/Talk to Galithor
-|tip Manually skip to the next step.
 step
 goto vulkwasten_base 55.11,63.95 |q Something Rotten/Talk to Galithor
 step
@@ -9766,7 +9473,10 @@ goto 45.03,59.63
 'Examine _Charred Bodies_ |q A Father's Promise/Search for Tanglehaven Militia
 step
 goto 43.67,60.20
-talk Firwin |q A Father's Promise/Talk to Firwin |future
+'Find the _Survivor_ |q A Father's Promise/Find the Survivor
+step
+goto 43.67,60.20
+talk Firwin |q A Father's Promise/Talk to Firwin
 step
 goto 42.85,61.37
 'Examine _Aspect of Hircine_ |q A Father's Promise/Examine the Spring
@@ -9789,7 +9499,6 @@ turnin A Father's Promise
 step
 goto 49.14,66.81
 'Use _Skyshard_ |q Arithiel |future
-|tip Manually skip to the next step.
 step
 goto 49.08,68.15 |q Arithiel |future
 step
@@ -9829,7 +9538,6 @@ talk Arithiel |q Arithiel/Talk to Arithiel
 step
 goto 56.16,77.42
 'Open _Abamath Ruins_ |q Arithiel/Enter Abamath |future
-|tip Manually skip to the next step.
 step
 goto abamath_base 75.65,34.35 |q Arithiel/.*Place Welkynd Stones.* |count 1 |future
 step
@@ -9855,30 +9563,24 @@ goto 85.61,47.98
 step
 goto 85.52,59.39
 'Activate _The Apprentice_ |q The Soul Trap/Unlock The Mage
-|tip Manually skip to the next step.
 step
 goto 87.05,47.76
 'Activate _The Ritual_ |q The Soul Trap/Unlock The Mage
-|tip Manually skip to the next step.
 step
 goto 92.85,54.80
 'Activate _The Lord_ |q The Soul Trap/Unlock The Mage
-|tip Manually skip to the next step.
 step
 goto 91.43,49.73
 'Activate _The Mage_ |q The Soul Trap/Unlock The Mage
 step
 goto 92.33,56.49
 'Activate _The Atronach_ |q The Soul Trap/Unlock The Thief
-|tip Manually skip to the next step.
 step
 goto 88.51,48.18
 'Activate _The Shadow_ |q The Soul Trap/Unlock The Thief
-|tip Manually skip to the next step.
 step
 goto 92.86,52.43
 'Activate _The Steed_ |q The Soul Trap/Unlock The Thief
-|tip Manually skip to the next step.
 step
 goto 88.56,59.43
 'Activate _The Thief_ |q The Soul Trap/Unlock The Thief
@@ -9926,7 +9628,6 @@ talk Arithiel |q Arithiel/Talk to Arithiel
 step
 goto 34.35,53.60
 'Open _Shrine of Mauloch_ |q Arithiel/Stop the Dark Ritual
-|tip Manually skip to the next step.
 step
 goto shrineofmauloch_base 22.38,46.19 |q Arithiel/Stop the Dark Ritual
 step
@@ -9938,7 +9639,6 @@ goto 07.63,57.55 |q Arithiel/Talk to Arithiel
 step
 goto 20.66,66.82
 'Open _Abamath_ |q Arithiel/Talk to Arithiel
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 63.09,79.11
 talk Arithiel
@@ -9955,7 +9655,6 @@ goto 62.52,82.70
 step
 goto 62.56,82.78
 'Open _Shael Ruins_ |q Payment In Kind |future
-|tip Manually skip to the next step.
 step
 goto shaelruins_base 34.19,40.85 |q Payment In Kind |future
 step
@@ -9963,15 +9662,12 @@ goto 46.79,86.25 |q Payment In Kind |future
 step
 goto 31.52,89.90
 'Use _Skyshard_ |q Payment In Kind |future
-|tip Manually skip to the next step.
 step
 goto 75.39,71.09
 kill Arrai |q Payment In Kind |future
-|tip Manually skip to the next step.
 step
 'Open _Malabal Tor_ Map
 'Travel to _Abamath_  |q Payment In Kind |future
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 66.38,78.91
 'Examine _The Battle of Glenumbria Moors_ |lorebook The Battle of Glenumbria Moors/1/18/1
@@ -9987,9 +9683,8 @@ step
 goto 56.73,67.24
 'Use _Bloodtoil_
 'Travel to _Vulkwasten_ |q Payment In Kind |future
-|tip Manually skip to the next step.
 step
-goto 60.23,55.37
+goto 59.82,55.31
 |tip He runs up to you.
 talk Mathragor
 accept Payment In Kind
@@ -10014,7 +9709,6 @@ goto 63.37,61.13 |q Z'en and Mauloch/.*Search for Ancient Journals.*
 step
 goto 64.25,61.98
 'Open _Shrine of Mauloch_ |q Payment In Kind/Help Ulagash
-|tip Manually skip to the next step.
 step
 goto 64.12,63.90
 |tip Examine Ulagash before killing due to the instant spawn rate on Shaman Yarnag.
@@ -10023,7 +9717,6 @@ kill Shaman Yarnag
 step
 goto 64.17,62.96
 'Open _Bloodtoil Valley_ |q Payment In Kind/Talk to Mathragor
-|tip Manually skip to the next step.
 step
 goto 65.15,61.40 |lorebook The Exclusionary Mandates/1/13/5
 step
@@ -10076,7 +9769,6 @@ goto 61.16,62.87 |q Payment In Kind/Talk to Mathragor
 step
 goto 61.12,58.74
 'Open _Shrine of Z'en_ |q Payment In Kind/Talk to Mathragor
-|tip Manually skip to the next step.
 step
 goto 57.99,56.56
 talk Mathragor |q Payment In Kind/Talk to Mathragor
@@ -10090,7 +9782,6 @@ turnin Payment In Kind
 step
 goto 60.02,58.17
 'Open _Bloodtoil Valley_ |q Z'en and Mauloch/Give the Journals to Spinner Sandaenion
-|tip Manually skip to the next step.
 step
 goto 64.11,58.61 |q Z'en and Mauloch/Give the Journals to Spinner Sandaenion
 step
@@ -10123,15 +9814,12 @@ talk Jurak-dar |q Buyer Beware/Talk to Jurak-dar
 step
 goto 52.13,50.06
 'Take _A Third Scrap of Parchment_ |q Buyer Beware/Release the Barrier
-|tip Manually skip to the next step.
 step
 goto 58.82,52.97
 'Take _Scrap of Parchment_ |q Buyer Beware/Release the Barrier
-|tip Manually skip to the next step.
 step
 goto 41.22,51.80
 'Take _A Second Scrap of Parchment_ |q Buyer Beware/Release the Barrier
-|tip Manually skip to the next step.
 step
 goto 50.42,56.80
 'Use _Barrier_ |q Buyer Beware/Release the Barrier
@@ -10141,7 +9829,6 @@ goto 50.42,56.80
 step
 goto 50.42,56.80
 talk Varondil |q Buyer Beware/Put Spirits to Rest
-|tip Manually skip to the next step.
 step
 goto 49.76,76.75
 |tip Watch the diaglogue.
@@ -10153,14 +9840,12 @@ turnin Buyer Beware
 step
 goto 50.26,13.17
 'Open _Malabal Tor_ |q The Hound's Plan/Find the Silvenar in Jathsogur
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 61.62,68.21 |q The Hound's Plan/Find the Silvenar in Jathsogur
 step
 goto 56.72,67.24
 'Use _Bloodtoil_
 'Travel to _Abamath_ |q The Hound's Plan/Find the Silvenar in Jathsogur
-|tip Manually skip to the next step.
 step
 goto 67.84,79.08
 talk The Silvenar
@@ -10256,7 +9941,6 @@ talk The Silvenar |q The Prisoner of Jathsogur/Talk to the Silvenar
 step
 goto 72.61,75.53
 'Use _Portal_ |q The Prisoner of Jathsogur/Talk to The Silvenar
-|tip Manually skip to the next step.
 step
 goto 70.85,67.47
 talk The Silvenar
@@ -10275,7 +9959,6 @@ accept A Tale Forever Told
 step
 goto 78.81,57.14
 'Use _Skyshard_ |q A Tale Forever Told/Talk to Elilor
-|tip Manually skip to the next step.
 step
 goto 77.50,57.67
 'Examine _Ode to the Tundrastriders_ |lorebook Ode to the Tundrastriders/1/18/6
@@ -10299,12 +9982,10 @@ goto 79.50,53.70
 step
 goto 81.67,53.80
 talk Ulthorn the Hound |q A Tale Forever Told/Retell the Story of the Silvenar
-|tip Manually skip to the next step.
 step
 goto 81.76,54.67
 talk The Silvenar
 'Activate _the plant that corresponds with the spirits_ |q A Tale Forever Told/Retell the Story of the Silvenar
-|tip Manually skip to the next step.
 step
 goto 80.45,55.33
 'Open _Heart of the Cavern_ |q A Tale Forever Told/Retell the Story of the Silvenar
@@ -10321,11 +10002,9 @@ talk Spinner Indraseth |q A Tale Forever Told/Talk to Spinner Indraseth
 step
 goto 80.31,56.88
 'Open _Wilds of the Heart_ |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
 step
 goto 80.56,57.52
 talk The Green Lady |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
 step
 goto 80.49,58.03
 kill Hoarvors 
@@ -10336,29 +10015,27 @@ goto 80.02,58.71
 step
 goto 79.31,60.21
 talk Vine |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
 step
 goto 79.20,61.07
 'Collect _Thunderbug Entrails_ |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
 step
 goto 79.31,60.21
 talk Vine |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
 step
 goto 78.26,60.94
 'Open _The Story's End_ |q A Tale Forever Told/Retell the Story of the Green Lady
-|tip Manually skip to the next step.
+step
+goto 77.58,60.83
+'Retell the _Story of the Green Lady_ |q A Tale Forever Told/Retell the Story of the Green Lady
 step
 goto 76.63,60.68
-kill The Hound |q A Tale Forever Told/Defeat the Hound |future
+kill The Hound |q A Tale Forever Told/Defeat the Hound
 step
 goto 76.92,59.71
 talk The Green Lady |q A Tale Forever Told/Talk to the Green Lady
 step
 goto 77.02,59.48
 'Open _Valeguard_ |q A Tale Forever Told/Talk to Spinner Indraseth at Valeguard
-|tip Manually skip to the next step.
 step
 goto 77.40,59.03
 talk Spinner Indraseth |q A Tale Forever Told/Talk to Spinner Indraseth at Valeguard
@@ -10404,7 +10081,6 @@ goto 72.86,49.33
 step
 goto 70.79,49.24
 'Open _Roots of Silvenar_ |q Shock to the System/Find the Argonian's Camp
-|tip Manually skip to the next step.
 step
 goto rootsofsilvenar_base 25.13,64.34 |q Shock to the System/Find the Argonian's Camp
 step
@@ -10415,26 +10091,28 @@ goto 53.67,62.13 |q Shock to the System/Find the Argonian's Camp
 step
 goto 57.15,40.29
 'Use _Skyshard_ |q Shock to the System/Find the Argonian's Camp
-|tip Manually skip to the next step.
 step
 goto 86.49,47.66 |q Shock to the System/Find the Argonian's Camp
 step
 goto 88.01,57.13
 kill Adavos Dren |q Shock to the System/Find the Argonian's Camp
-|tip Manually skip to the next step.
 step
 'Open _Malabal Tor_ Map
 'Travel to _Valeguard_ |q Shock to the System/Find the Argonian's Camp
-|tip Manually skip to the next step.
 step
-goto malabaltor_base 72.20,52.21
-'Examine _Locked Book_ |q Shock to the System/Look for Instructions on the Alchemist Table |future
+goto malabaltor_base 72.35,51.89
+'Find the _Argonian's Camp_ |q Shock to the System/Find the Argonian's Camp
+step
+goto 72.20,52.21
+'Examine _Locked Book_ |q Shock to the System/Look for Instructions on the Alchemist Table
 step
 goto 72.14,55.63
 'Use the _Thunderous Potion on Thunderbug_ |q Shock to the System/Take Control of a Thunderbug
 step
+goto 66.42,65.63
+'Bring the _Thunderbug to the Argonian_ |q Shock to the System/Bring the Thunderbug to the Argonian
+step
 goto 66.52,65.59
-|tip Watch the dialogue.
 talk Yinz-Hei
 turnin Shock to the System
 step
@@ -10518,12 +10196,14 @@ goto 82.66,42.48
 step
 goto 84.27,45.64 |q Fulfilling One's Fate/Locate the Cave's Entrance
 step
+goto 84.17,47.43
+'Locate the _Cave's Entrance_ |q Fulfilling One's Fate/Locate the Cave's Entrance
+step
 goto 84.16,47.58
-talk Spinner Endrith |q Fulfilling One's Fate/Talk to Spinner Endrith |future
+talk Spinner Endrith |q Fulfilling One's Fate/Talk to Spinner Endrith
 step
 goto 84.38,47.70
 'Open _Cave_ |q Fulfilling One's Fate/Destroy the Worm Cult's Creation
-|tip Manually skip to the next step.
 step
 goto ouze_base 32.50,48.27 |q Fulfilling One's Fate/Destroy the Worm Cult's Creation
 step
@@ -10533,7 +10213,6 @@ kill Spinner Indinael |q Fulfilling One's Fate/Destroy the Worm Cult's Creation
 step
 goto 5.59,75.79
 'Open _Ouze_ |q Fulfilling One's Fate/Talk to Spinner Indinael outside the Cave
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 82.15,39.89
 talk Spinner Indinael |q Fulfilling One's Fate/Talk to Spinner Indinael outside the Cave
@@ -10556,12 +10235,10 @@ step
 goto 63.47,49.21
 'Use _Baandari Market_
 'Travel to _The Harborage_ in Auridon |q Halls of Torment/Enter the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.64,92.85
 'Open _The Harborage_ |q Halls of Torment/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.37,36.01
@@ -10575,16 +10252,19 @@ talk Abnur Tharn |q Halls of Torment/Choose Your Companion
 |only Aldmeri Dominion
 step
 goto 56.56,32.85
-'Use _Portal to Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
-|tip Manually skip to the next step.
+'Wait for _Varen to Open the Portal_ |q Halls of Torment/Wait for Varen to Open Portal
 |only Aldmeri Dominion
 step
-goto hallsoftorment1_base 28.81,14.23 |q Halls of Torment/Defeat Tharn Doppelganger |future
-|only Ebonheart Pact
+goto 56.56,32.85
+'Use _Portal to Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
+|only Aldmeri Dominion
+step
+goto hallsoftorment1_base 32.07,37.40
+'Explore _Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
+|only Aldmeri Dominion
 step
 goto 32.07,37.40
-|tip Watch the dialogue.
-kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger |future
+kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger
 |only Aldmeri Dominion
 step
 'Next to you:
@@ -10593,30 +10273,26 @@ talk Your Companion |q Halls of Torment/Talk to Your Companion
 step
 goto 32.93,55.27
 'Open _Brimstone Steppes_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 47.57,84.43
 'Open _Chamber of Dark Seduction_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto 63.55,85.78 |q Halls of Torment/Continue through Halls of Torment
+goto 63.55,85.78
+'Continue through the _Halls of Torment_ |q Halls of Torment/Continue through Halls of Torment
 |only Aldmeri Dominion
 step
 goto 66.97,90.70
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Aldmeri Dominion
 step
 goto 77.95,89.90
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Aldmeri Dominion
 step
 goto 78.12,78.99
 'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 66.69,79.29
@@ -10624,7 +10300,6 @@ goto 66.69,79.29
 |only Aldmeri Dominion
 step
 goto 72.30,83.31
-|tip Watch the dialogue.
 kill Lyris Doppelganger |q Halls of Torment/Defeat the Lyris Doppelganger
 |only Aldmeri Dominion
 step
@@ -10657,7 +10332,6 @@ talk Sai Sahan |q Halls of Torment/Talk to Sai Sahan
 step
 goto 62.41,35.78
 'Use _Portal to the Harborage_ |q Halls of Torment/Talk to Varen Aquilarios |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 61.39,35.96
@@ -10671,7 +10345,6 @@ turnin Halls of Torment
 step
 'Open _Malabal Tor_ Map
 'Travel to _Baandari Market_ |q Chateau of the Ravenous Rodent/Talk to Valaste
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto baandaritradingpost_base 68.71,58.45
@@ -10679,9 +10352,12 @@ goto baandaritradingpost_base 68.71,58.45
 talk Valaste |q Chateau of the Ravenous Rodent/Talk to Valaste
 |only Aldmeri Dominion
 step
+goto 69.05,57.58
+'Wait for _Valaste to Open the Portal_ |q Chateau of the Ravenous Rodent/Wait for Valaste to Open the Portal
+|only Aldmeri Dominion
+step
 goto 69.55,59.22
 'Use _Portal to the Shivering Isles_ |q Chateau of the Ravenous Rodent/Enter the Shivering Isles |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto chateauravenousrodent_base 23.65,23.61
@@ -10689,7 +10365,6 @@ talk Arch-Mage Shalidor |q Chateau of the Ravenous Rodent/Talk to Shalidor |futu
 |only Aldmeri Dominion
 step
 goto 24.05,24.14
-|tip Watch the dialogue.
 talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath |future
 |only Aldmeri Dominion
 step
@@ -10697,6 +10372,7 @@ goto 31.73,38.62
 'Open _Chateau Guesthouse_ |q Chateau of the Ravenous Rodent/Enter the Chateau Guesthouse
 |only Aldmeri Dominion
 step
+goto 31.33,44.26
 |tip Random Door.
 'Listen _Door_ |q Chateau of the Ravenous Rodent/Evict the Guest That Doesn't Belong
 |only Aldmeri Dominion
@@ -10734,17 +10410,20 @@ goto 47.33,74.87
 'Light _Cold Brazier_ |q Chateau of the Ravenous Rodent/.*Light the Braziers.* |count 4
 |only Aldmeri Dominion
 step
-goto 65.90,75.97
-talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath |future
+goto 63.31,71.86
+'Find the _Maze Exit_ |q Chateau of the Ravenous Rodent/Find the Maze Exit
 |only Aldmeri Dominion
 step
-goto 69.99,76.54
-'Open _Chateau Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
-|tip Manually skip to the next step.
+goto 65.90,75.97
+talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
+|only Aldmeri Dominion
+step
+goto 86.83,70.74
+'Explore _Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
 |only Aldmeri Dominion
 step
 goto 86.87,66.05
-'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms |future
+'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms
 |only Aldmeri Dominion
 step
 goto 86.03,64.01
@@ -10753,7 +10432,6 @@ talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
 step
 goto 86.82,63.39
 'Open _The Master Bedroom_ |q Chateau of the Ravenous Rodent/Kill Uncle Leo
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto chateaumasterbedroom_base 68.05,47.83
@@ -10784,26 +10462,30 @@ talk Provost Riud |q Proving the Deed/.*Talk to Fighters Guild Members.* |count 
 step
 goto 71.01,53.58
 talk Armory Sergeant Cayliss |q Proving the Deed/Meet Aelif to Travel to Ragnthar
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 56.42,33.29
 talk Aelif |q Proving the Deed/Meet Aelif to Travel to Ragnthar
 |only Aldmeri Dominion
 step
-goto malabaltor_base 86.15,23.29
-|tip Follow Aelif to Ragnthar.
-talk Aelif |q Proving the Deed |future
-|tip Manually skip to the next step.
+goto malabaltor_base 85.99,25.04
+'Follow _Aelif to Ragnthar_ |q Proving the Deed/Follow Aelif to Ragnthar
+|only Aldmeri Dominion
+step
+goto 86.15,23.29
+talk Aelif |q Proving the Deed/Talk to Aelif
 |only Aldmeri Dominion
 step
 goto 86.50,23.30
-|tip Watch the dialogue.
-'Open _Ragnthar_ |q Proving the Deed/Enter Ragnthar |future
-|tip Manually skip to the next step.
+'Wait for _Aelif to Bring down the Barrier_ |q Proving the Deed/Wait for Aelif to Bring down the Barrier
 |only Aldmeri Dominion
 step
-goto ragnthar_base 71.63,50.44 |q Proving the Deed/Search Ragnthar for Clues |future
+goto 86.50,23.30
+'Open _Ragnthar_ |q Proving the Deed/Enter Ragnthar |future
+|only Aldmeri Dominion
+step
+goto ragnthar_base 67.12,50.44
+'Search _Ragnthar for Clues_ |q Proving the Deed/Search Ragnthar for Clues |future
 |only Aldmeri Dominion
 step
 goto 61.65,50.19
@@ -10831,26 +10513,28 @@ goto 66.48,50.10
 |only Aldmeri Dominion
 step
 goto 66.48,50.10
+'Discover _Source of the Noise_ |q Proving the Deed/Discover the Source of the Noise
+|only Aldmeri Dominion
+step
+goto 66.48,50.10
 kill Dwarven Forces
-kill Auroran Battlemage |q Proving the Deed/Survive the Trap |future
+kill Auroran Battlemage |q Proving the Deed/Survive the Trap
 |only Aldmeri Dominion
 step
 'Next to you:
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Aldmeri Dominion
 step
-goto 69.72,50.15
-|tip Watch the dialogue.
-talk Aelif |q Proving the Deed/Witness Jofnir Iceblade's Testimony |future
+goto 71.33,50.12
+'Witness _Jofnir Iceblade's Testimony_ |q Proving the Deed/Witness Jofnir Iceblade's Testimony
 |only Aldmeri Dominion
 step
-'Next to you:
+goto 69.72,50.15
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Aldmeri Dominion
 step
 goto 12.48,50.15
 'Open _Tamriel_ |q Proving the Deed/Talk to Merric at-Aswala
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto malabaltor_base 86.00,25.19 |q Proving the Deed/Talk to Merric at-Aswala
@@ -10862,7 +10546,6 @@ step
 goto baandaritradingpost_base 63.11,49.68
 'Use _Baandari Market_
 'Travel to _Vulkwasten_ |q Proving the Deed/Talk to Merric at-Aswala
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkwasten_base 57.16,63.87 |q Proving the Deed/Talk to Merric at-Aswala
@@ -10875,7 +10558,6 @@ turnin Proving the Deed
 |only Aldmeri Dominion
 step
 goto 59.31,65.09
-|tip Fighters Guild has to be at Rank 5 if not Grind Dolmen's until Rank 5.
 |tip She runs up to you.
 talk Bera Moorsmith
 accept Will of the Council
@@ -10889,12 +10571,10 @@ step
 goto 46.04,79.02
 'Use _Vulkwasten_
 'Travel to _The Harborage_ in Auridon |q Valley of Blades/Enter The Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.86
 'Open _The Harborage_ |q Valley of Blades/Enter The Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 58.32,34.20
@@ -10903,12 +10583,10 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan |future
 step
 goto 60.30,32.63
 'Use _Portal to Valley of Blades_ |q Valley of Blades/Travel to the Valley of Blades |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 'Next to you:
 talk Sai Sahan |q Valley of Blades/Enter the Abbey of Blades |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto valleyofblades1_base 26.20,18.90 |q Valley of Blades/Enter the Abbey of Blades
@@ -10918,7 +10596,11 @@ goto 34.82,24.26 |q Valley of Blades/Enter the Abbey of Blades
 |only Aldmeri Dominion
 step
 goto 50.91,45.68
-'Listen _Kasura_ |q Valley of Blades/Listen to Kasura |future
+'Find _Kasura_ |q Valley of Blades/Find Kasura |future
+|only Aldmeri Dominion
+step
+goto 50.91,45.68
+'Listen _Kasura_ |q Valley of Blades/Listen to Kasura
 |only Aldmeri Dominion
 step
 goto 44.57,41.83
@@ -10950,7 +10632,6 @@ goto 74.43,44.86
 step
 'Next to you:
 talk Sai Sahan |q Valley of Blades/Find the Ring of Stendarr's Mercy
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto valleyofblades2_base 30.10,49.60 |q Valley of Blades/Find the Ring of Stendarr's Mercy
@@ -10975,7 +10656,6 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan
 step
 goto 72.65,49.20
 'Use _Portal to The Harborage_ |q Valley of Blades/Return to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.24,36.40
@@ -10985,7 +10665,6 @@ turnin Valley of Blades
 step
 'Open _Malabal Tor_ Map
 'Travel to _Baandari Market_ |q A Wedding to Attend/Go to Silvenar
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto baandaritradingpost_base 65.02,40.87
@@ -11004,12 +10683,10 @@ step
 goto 56.54,54.44
 |tip Inside the building.
 talk Eraral-dro |q Enemy of My Enemy/Make a Plan of Action with Eraral-dro in His Office
-|tip Manually skip to the next step.
 step
 goto 56.51,53.10
 |tip Go upstairs.
 'Search _Courier Rufinus_ |q Enemy of My Enemy/Make a Plan of Action with Eraral-dro in His Office
-|tip Manually skip to the next step.
 step
 goto 56.51,54.63
 |tip Go downstairs.
@@ -11017,7 +10694,6 @@ talk Eraral-dro |q Enemy of My Enemy/Make a Plan of Action with Eraral-dro in Hi
 step
 'In your inventory:
 'Equip the _Courier Uniform_ |q Enemy of My Enemy/Deliver the Altered Missive to the Captain
-|tip Manually skip to the next step.
 step
 goto 40.65,64.86
 |tip Go outside.
@@ -11093,13 +10769,11 @@ goto 61.95,59.51
 talk Vitellia Strabo |q A Tangled Net/Buy off the Colovian Mercenaries
 |tip Persuade her.
 'Tell her _Sadelia would be a good fit._
-|tip Manually skip to the next step.
 step
 goto 61.00,60.17
 talk Yggnast |q A Tangled Net/Buy off the Colovian Mercenaries
 |tip Persuade him.
 'Tell him _Kagun would be a good fit._
-|tip Manually skip to the next step.
 step
 goto 59.07,61.11
 talk Longstig |q A Tangled Net/Buy off the Colovian Mercenaries
@@ -11127,7 +10801,6 @@ accept Awakening
 step
 goto 83.72,20.99
 'Open _Roots of Treehenge_ |q Awakening/Find the Hengekeeper
-|tip Manually skip to the next step.
 step
 goto rootsoftreehenge_base 66.73,78.35
 talk Hengekeeper Lara |q Awakening/Find the Hengekeeper
@@ -11147,7 +10820,6 @@ goto 41.83,16.87 |q Awakening/Exit the Opposite End of the Cave
 step
 goto 22.97,16.84
 'Open _Treehenge_ |q Awakening/Enter Treehenge
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 80.43,17.01
 'Examine _The Wedding Feast: A Memoir_ |lorebook The Wedding Feast: A Memoir/1/21/7
@@ -11226,7 +10898,6 @@ goto 82.74,44.28 |q The Dark Night of the Soul/Retrieve the Seed of the Henge
 step
 goto 61.53,64.02
 talk Spriggan Matron |q The Dark Night of the Soul/Retrieve the Seed of the Henge
-|tip Manually skip to the next step.
 step
 goto 62.27,63.88
 'Take _Seed of Treehenge_ |q The Dark Night of the Soul/Retrieve the Seed of the Henge
@@ -11236,11 +10907,9 @@ talk Hengekeeper Lara |q The Dark Night of the Soul/Talk to Hengekeeper Lara
 step
 goto 82.62,19.42
 'Climb _Vine_ |q The Dark Night of the Soul/Collect Finoriell's Soul in the Seed
-|tip Manually skip to the next step.
 step
 goto 84.88,18.86
 kill Worm Cult Warlock |q The Dark Night of the Soul/Collect Finoriell's Soul in the Seed
-|tip Manually skip to the next step.
 step
 goto 84.60,18.85
 'Take _Finoriell's Soul_ |q The Dark Night of the Soul/Collect Finoriell's Soul in the Seed
@@ -11257,13 +10926,11 @@ turnin The Dark Night of the Soul
 step
 'Open _Malabal Tor_ Map
 'Travel to _Baandari Market_ |q Brothers and Bandits |future
-|tip Manually skip to the next step.
 step
 goto baandaritradingpost_base 59.34,37.67 |q Brothers and Bandits |future
 step
 goto 18.46,25.70
 'Open _Black Vine Ruins_ |q Brothers and Bandits |future
-|tip Manually skip to the next step.
 step
 goto blackvineruins_base 27.49,7.73
 talk Daine
@@ -11276,7 +10943,6 @@ goto 15.69,48.36
 step
 goto 37.89,87.12
 'Use _Skyshard_ |q Brothers and Bandits/Find Dariel
-|tip Manually skip to the next step.
 step
 goto 75.29,66.80 |q Brothers and Bandits/Find Dariel
 step
@@ -11289,7 +10955,6 @@ talk Dariel |q Brothers and Bandits/Talk to Dariel
 step
 goto 54.97,25.97
 kill Blackvine Strangler |q Brothers and Bandits/Collect the Plant Sap
-|tip Manually skip to the next step.
 step
 goto 53.98,25.67
 'Take _Luminous Plant_ |q Brothers and Bandits/Collect the Plant Sap
@@ -11303,7 +10968,6 @@ goto 35.65,13.71 |q Brothers and Bandits/Escort Dariel to Safety
 step
 goto 32.54,28.84
 'Open _Black Vine Ruins_ |q Brothers and Bandits/Escort Dariel to Safety
-|tip Manually skip to the next step.
 step
 goto 27.59,8.92
 |tip Watch dialogue
@@ -11315,11 +10979,9 @@ turnin Brothers and Bandits
 step
 goto 9.22,7.33
 'Open _Malabal Tor_ |q The Ties that Bind |future
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 77.44,34.07
 'Use _Skyshard_ |q The Ties that Bind |future
-|tip Manually skip to the next step.
 step
 goto 76.12,29.40
 wayshrine Wilding Run
@@ -11337,7 +10999,6 @@ goto 66.23,24.43
 step
 goto 64.67,24.24
 'Use _Skyshard_ |q The Ties that Bind/Talk to the Shade of Ulthorn
-|tip Manually skip to the next step.
 step
 goto 64.16,23.41
 'Examine _The Totems of Hircine_ |lorebook The Totems of Hircine/1/8/8
@@ -11348,25 +11009,20 @@ step
 goto thehuntinggrounds_base 27.48,21.29
 |tip He walks up to you.
 talk Shade of Ulthorn |q The Ties that Bind/Rescue Captain Trelano |future
-|tip Manually skip to the next step.
 step
 goto 29.59,27.26
 'Activate _Bone Amulet_ |q The Ties that Bind/Rescue Captain Trelano |future
-|tip Manually skip to the next step.
 step
 goto 69.38,36.20
 'Activate _Hunting Bow_ |q The Ties that Bind/Rescue Captain Trelano
-|tip Manually skip to the next step.
 step
 goto 74.26,64.22 |q The Ties that Bind/Rescue Captain Trelano
 step
 goto 55.53,75.08
 'Activate _Totem of Hircine_ |q The Ties that Bind/Rescue Captain Trelano
-|tip Manually skip to the next step.
 step
 goto 27.32,73.26
 kill Gamekeeper Ozzai |q The Ties that Bind/Rescue Captain Trelano
-|tip Manually skip to the next step.
 step
 'Next to you:
 talk Shade of Ulthorn |q The Ties that Bind/Rescue Captain Trelano
@@ -11384,7 +11040,6 @@ accept Restore the Silvenar
 step
 goto 71.79,37.17
 talk Scout Anglith |q Restore the Silvenar/.*Collect Silver Shards.* |count 1
-|tip Manually skip to the next step.
 step
 goto 72.22,37.81
 talk Laen the Doorwalker
@@ -11449,7 +11104,6 @@ step
 goto 71.96,46.00
 |tip Top of treehouse.
 'Climb _Spinner Einrel's Home_ |q Restore the Silvenar/Free Spinner Einrel
-|tip Manually skip to the next step.
 step
 goto 71.98,45.58
 'Activate _The Lover_
@@ -11458,13 +11112,11 @@ goto 71.98,45.58
 step
 goto 71.73,46.27
 'Open _Silvenar_ |q Restore the Silvenar/Free Spinner Dothriel
-|tip Manually skip to the next step.
 step
 goto 71.31,43.83 |q Restore the Silvenar/Free Spinner Dothriel
 step
 goto 72.79,43.64
 'Climb _Spinner Dothriel's Home_ |q Restore the Silvenar/Free Spinner Dothriel
-|tip Manually skip to the next step.
 step
 goto 73.09,43.20
 'Activate _The Ritual_
@@ -11473,13 +11125,11 @@ goto 73.09,43.20
 step
 goto 72.94,43.69
 'Open _Silvenar_ |q Restore the Silvenar/Free Spinner Caerllin
-|tip Manually skip to the next step.
 step
 goto 70.33,43.58 |q Restore the Silvenar/Free Spinner Caerllin
 step
 goto 69.49,42.23
 'Climb _Spinner Caerllin's Home_ |q Restore the Silvenar/Free Spinner Caerllin
-|tip Manually skip to the next step.
 step
 goto 69.02,42.82
 'Activate _The Lady_
@@ -11488,7 +11138,6 @@ goto 69.02,42.82
 step
 goto 69.58,42.33
 'Open _Silvenar_ |q Restore the Silvenar/Talk to the Silvenar
-|tip Manually skip to the next step.
 step
 goto 70.47,43.95
 'Open _Silvernar_
@@ -11496,11 +11145,9 @@ talk The Silvenar |q Restore the Silvenar/Talk to the Silvenar
 step
 goto 70.63,44.52
 'Use _Great Tree_ |q Restore the Silvenar/Enter the Audience Hall
-|tip Manually skip to the next step.
 step
 goto 70.34,44.25
 'Climb _Silvenar's Audience Hall_ |q Restore the Silvenar/Enter the Audience Hall |future
-|tip Manually skip to the next step.
 step
 goto silvenarthroneroom_base 50.48,50.28
 'Defeat _The Green Lady_
@@ -11521,7 +11168,6 @@ turnin Restore the Silvenar
 step
 goto 27.15,17.94
 'Open _Silvenar_ |q The Dark Mane |future
-|tip Manually skip to the next step.
 step
 goto malabaltor_base 70.92,43.78
 talk Lord Gharesh-ri
@@ -11535,7 +11181,6 @@ talk Lord Gharesh-ri |q The Dark Mane/Talk to Lord Gharesh-ri
 step
 goto 70.45,43.95
 'Open _Silvenar_ |q The Misfortunate Minstrels/Go to Musicians' Camp
-|tip Manually skip to the next step.
 step
 goto 68.07,43.77 |q The Misfortunate Minstrels/Go to Musicians' Camp |tip Carefully Drop down on the rocks here.
 step
@@ -11554,11 +11199,9 @@ turnin The Misfortunate Minstrels
 step
 'Open _Malabal Tor_ Map
 'Travel to _Baandari Market_ |q Oath of Excision |future
-|tip Manually skip to the next step.
 step
 goto baandaritradingpost_base 78.59,50.27
 'Open _Reaper's March_ |q Oath of Excision |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 15.17,42.68
 'Examine _Ancient Scrolls of the Dwemer IV_ |lorebook Ancient Scrolls of the Dwemer IV/1/12/16 |next Aldmeri Dominion Leveling Guides\\Reaper's March
@@ -11574,14 +11217,12 @@ accept Oath of Excision
 step
 goto 24.24,39.77
 'Climb _Captain Odreth's Quarters_ |q Oath of Excision/Talk to Captain Odreth
-|tip Manually skip to the next step.
 step
 goto 24.26,40.68
 talk Captain Odreth |q Oath of Excision/Talk to Captain Odreth
 step
 goto 24.19,39.89
 'Open _Vinedusk Village_ |q Oath of Excision/Talk to Glooredel
-|tip Manually skip to the next step.
 step
 goto 22.18,41.04 |q Oath of Excision/Talk to Glooredel
 step
@@ -11594,17 +11235,14 @@ step
 goto 26.10,41.06
 |tip Inside the tree house.
 'Burn _Sap Vent_ |q Oath of Excision/Burn the Sap
-|tip Manually skip to the next step.
 step
 goto 26.67,38.94
 |tip Inside the tree house.
 'Burn _Sap Vent_ |q Oath of Excision/Burn the Sap
-|tip Manually skip to the next step.
 step
 goto 27.03,36.91
 |tip Inside the tree house.
 'Burn _Sap Vent_ |q Oath of Excision/Burn the Sap
-|tip Manually skip to the next step.
 step
 goto 28.28,36.52
 |tip Inside the tree house.
@@ -11619,11 +11257,9 @@ step
 goto 23.41,37.01
 |tip Watch dialogue
 'Use _Alchemical Igniter_ |q Oath of Excision/Ignite the Roots |future
-|tip Manually skip to the next step.
 step
 goto 24.24,39.77
 'Climb _Captain Odreth's Quarters_ |q Oath of Excision/Report to Captain Odreth |future
-|tip Manually skip to the next step.
 step
 goto 24.57,40.03
 |tip Watch dialogue
@@ -11633,38 +11269,31 @@ accept Down the Skeever Hole
 step
 goto 24.18,39.89
 'Open _Vinedusk Village_ |q Down the Skeever Hole/Talk to Sergeant Herdor
-|tip Manually skip to the next step.
 step
 goto 23.99,40.50
 talk Sergeant Herdor |q Down the Skeever Hole/Talk to Sergeant Herdor
 step
 goto 24.02,40.74
 'Open _Tunnel_ |q Down the Skeever Hole/Traverse the Ayleid Tunnel
-|tip Manually skip to the next step.
 step
 goto vineduckvillagecorridor_base 46.73,35.60
 |tip Watch dialogue
 'Open _Admixture Storage_ |q Down the Skeever Hole/Traverse the Ayleid Tunnel
-|tip Manually skip to the next step.
 step
 goto 45.20,51.01
 'Open _Tunnel_ |q Down the Skeever Hole/Traverse the Ayleid Tunnel
-|tip Manually skip to the next step.
 step
 goto 63.95,93.68
 talk Sergeant Herdor |q Down the Skeever Hole/Traverse the Ayleid Tunnel
-|tip Manually skip to the next step.
 step
 goto 65.64,86.92
 'Burn _Crate_ |q Down the Skeever Hole/Traverse the Ayleid Tunnel
-|tip Manually skip to the next step.
 step
 goto 64.33,93.13
 talk Sergeant Herdor |q Down the Skeever Hole/Traverse the Ayleid Tunnel
 step
 goto 64.12,68.50
 'Open _Colovian Camp_ |q Down the Skeever Hole/.*Cause Chaos in the Colovian Encampment.* |count 1
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 26.03,43.37
 'Burn _Colovian Tent_ |q Down the Skeever Hole/.*Cause Chaos in the Colovian Encampment.* |count 1
@@ -11700,7 +11329,6 @@ goto 28.46,44.93
 step
 goto 27.73,45.15
 'Open _Nendaer's Tomb_ |q Down the Skeever Hole/Defeat Colovian Command
-|tip Manually skip to the next step.
 step
 goto vineduckvillage_base 40.70,54.81
 kill Crispus
@@ -11709,7 +11337,6 @@ kill Colonel Festius |q Down the Skeever Hole/Defeat Colovian Command
 step
 goto 57.93,47.23
 'Open _Door_ |q Down the Skeever Hole/Check on the Burial Chamber
-|tip Manually skip to the next step.
 step
 goto 57.86,75.98
 'Check on the _Burial Chamber_ |q Down the Skeever Hole/Check on the Burial Chamber
@@ -11720,7 +11347,6 @@ turnin Down the Skeever Hole
 step
 'Open _Reaper's March_ Map
 'Travel to _Vinedusk_ |q The Dark Mane/Go to Fort Grimwatch
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 23.54,34.09
 'Examine _Words of the Wind_ |lorebook Words of the Wind/1/18/10
@@ -11741,7 +11367,6 @@ talk Shazah |q Grim Situation/Talk to Shazah
 step
 goto 27.61,24.66
 'Open _Reaper's March_ |lorebook Proper-Life: Three Chants/1/18/7
-|tip Manually skip to the next step.
 step
 goto 28.11,25.14 |lorebook Proper-Life: Three Chants/1/18/7 |tip Jump up the rocks
 step
@@ -11786,7 +11411,6 @@ goto 31.08,25.49
 step
 goto 31.08,25.48
 'Open _Khaj Rawlith_ |q Grimmer Still/Explore the Temple
-|tip Manually skip to the next step.
 step
 goto khajrawlith_base 32.98,38.99
 'Explore the _Temple_ |q Grimmer Still/Explore the Temple
@@ -11796,7 +11420,6 @@ talk Khali |q Grimmer Still/Talk to Khali
 step
 goto 27.55,50.26
 'Open _Side Courtyard_ |q Grimmer Still/Reach the Door's Far Side
-|tip Manually skip to the next step.
 step
 goto 28.62,86.60 |q Grimmer Still/Reach the Door's Far Side
 step
@@ -11838,13 +11461,11 @@ accept A Door Into Moonlight
 step
 goto 7.91,38.91
 'Open _Fort Grimwatch_ |q Gates of Fire |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 28.67,25.92 |q Gates of Fire |future
 step
 goto 27.61,24.66
 'Open _Reaper's March_ |q Gates of Fire |future
-|tip Manually skip to the next step.
 step
 goto 35.32,19.08
 wayshrine Fort Grimwatch
@@ -11853,11 +11474,9 @@ goto 33.67,16.94 |q Gates of Fire |future
 step
 goto 34.30,15.00
 'Use _Skyshard_ |q Gates of Fire |future
-|tip Manually skip to the next step.
 step
 goto 37.86,19.93
 'Use _Skyshard_ |q Gates of Fire |future
-|tip Manually skip to the next step.
 step
 goto 40.69,19.16
 'Examine _Dwemer Inquiries Volume I_ |lorebook Dwemer Inquiries Volume I/1/12/13
@@ -11889,27 +11508,21 @@ goto 45.64,17.29
 step
 goto 45.50,17.05
 'Open _Senalana_ |q Gates of Fire/Enter the Vault |future
-|tip Manually skip to the next step.
 step
 goto senelana_base 18.19,43.12
 talk Gratidia Arius |q Gates of Fire/Find Razum-dar |future
-|tip Manually skip to the next step.
 step
 goto 41.94,45.04
 'Activate _Ayleid Switch_ |q Gates of Fire/Find Razum-dar
-|tip Manually skip to the next step.
 step
 goto 42.93,47.54
 'Open _Senalana_ |q Gates of Fire/Find Razum-dar
-|tip Manually skip to the next step.
 step
 goto 74.14,44.55
 'Activate _Ayleid Switch_ |q Gates of Fire/Find Razum-dar
-|tip Manually skip to the next step.
 step
 goto 74.46,47.89
 'Open _Senalana_ |q Gates of Fire/Find Razum-dar
-|tip Manually skip to the next step.
 step
 goto 92.56,58.62 |q Gates of Fire/Find Razum-dar
 step
@@ -11921,15 +11534,12 @@ talk Razum-dar |q Gates of Fire/Talk to Razum-dar
 step
 goto 90.07,49.19
 'Activate _Ayleid Trigger_ |q Gates of Fire/Unlock the Circlet
-|tip Manually skip to the next step.
 step
 goto 89.65,46.27
 'Activate _Ayleid Trigger_ |q Gates of Fire/Unlock the Circlet
-|tip Manually skip to the next step.
 step
 goto 89.33,48.05
 'Activate _Ayleid Trigger_ |q Gates of Fire/Unlock the Circlet
-|tip Manually skip to the next step.
 step
 goto 89.33,46.80
 'Activate _Ayleid Trigger_ |q Gates of Fire/Unlock the Circlet
@@ -11944,15 +11554,12 @@ goto 94.10,47.57
 step
 goto 77.62,47.74
 'Open _Senalana_ |q Gates of Fire/Escape the Vault
-|tip Manually skip to the next step.
 step
 goto 46.09,47.57
 'Open _Senalana_ |q Gates of Fire/Escape the Vault
-|tip Manually skip to the next step.
 step
 goto 7.81,66.12
 'Open _Reaper's March_ |q Gates of Fire/Escape the Vault
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 40.88,16.89
 talk Razum-dar or Centurion Burri
@@ -11987,7 +11594,6 @@ step
 goto 49.77,16.49
 |tip Equip the Colovian Uniform.
 'Search _Highland Archer_ |q The Colovian Occupation/Listen to a Magical Projection
-|tip Manually skip to the next step.
 step
 goto arenthia_base 34.64,51.91
 wayshrine Arenthia
@@ -12002,7 +11608,6 @@ talk Kazirra |q The Colovian Occupation/Talk to Kazirra
 step
 goto 43.10,55.23
 'Open _Tower District_ |q The Colovian Occupation/.*Search the Tower District.* |count 1
-|tip Manually skip to the next step.
 step
 goto 39.79,60.86
 |tip Inside the house.
@@ -12046,7 +11651,6 @@ step
 goto 43.02,56.73
 |tip Sentry Can see through disguise.
 'Open _Arenthia_ |q The Colovian Occupation/Return to Kazirra With Gavo
-|tip Manually skip to the next step.
 step
 goto 31.24,42.12
 'Open _Inconspicious House_ |q The Colovian Occupation/Return to Kazirra With Gavo
@@ -12068,7 +11672,6 @@ goto 36.79,36.21
 step
 goto 55.93,45.97
 'Open _Residential District_ |q The Colovian Occupation/Kill Lavinia
-|tip Manually skip to the next step.
 step
 goto 80.29,40.03
 |tip Inside the building.
@@ -12076,11 +11679,9 @@ kill General Lavinia |q The Colovian Occupation/Kill Lavinia
 step
 goto 74.34,41.47
 talk Captured Soldier |q The Colovian Occupation/Return to the Town Center
-|tip Manually skip to the next step.
 step
 goto 57.44,46.03
 'Open _Arenthia_ |q The Colovian Occupation/Return to the Town Center
-|tip Manually skip to the next step.
 step
 goto 48.70,48.59
 talk Cariel
@@ -12089,22 +11690,18 @@ accept Stonefire Machinations
 step
 goto 53.28,51.64
 'Open _Temple District_ |q Stonefire Machinations/Stop the Stonefire Ritual
-|tip Manually skip to the next step.
 step
 goto 60.12,58.57
 'Destroy _Anchor Pinion_ |q Stonefire Machinations/Stop the Stonefire Ritual
 step
 goto 65.30,63.75
 'Open _Temple to the Divines_ |q Stonefire Machinations/Enter the Temple to the Divines |future
-|tip Manually skip to the next step.
 step
 goto 66.43,64.21
 'Open _Temple Undercroft_ |q Stonefire Machinations/Find and Defeat Mane Akkhuz-ri |future
-|tip Manually skip to the next step.
 step
 goto 66.43,60.84
 'Open _Sanctum of the Mane_ |q Stonefire Machinations/Find and Defeat Mane Akkhuz-ri
-|tip Manually skip to the next step.
 step
 goto 66.43,59.37
 kill Dar-m'Athra Shade
@@ -12119,23 +11716,19 @@ talk Mane Akkhuz-ri |q Stonefire Machinations/Talk to Mane Akkhuz-ri
 step
 goto 66.43,60.74
 'Open _Temple Undercroft_ |q Stonefire Machinations/Talk to Cariel
-|tip Manually skip to the next step.
 step
 goto 66.43,63.45
 'Open _Temple to the Divines_ |q Stonefire Machinations/Talk to Cariel
-|tip Manually skip to the next step.
 step
 goto 66.49,63.95
 |tip Go upstairs.
 'Open _Arenthia_ |q Stonefire Machinations/Talk to Cariel
-|tip Manually skip to the next step.
 step
 goto 63.34,60.87
 talk Cariel |q Stonefire Machinations/Talk to Cariel
 step
 goto 54.34,52.73
 'Open _Arenthia_ |q Stonefire Machinations/Talk to Kazirra
-|tip Manually skip to the next step.
 step
 goto 49.01,48.40
 talk Kazirra
@@ -12145,7 +11738,6 @@ step
 goto 34.84,52.00
 'Use _Arenthia_
 'Travel to _Fort Grimwatch_ |q On the Doorstep |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 46.31,27.43
 'Examine _Dwemer Inquiries Volume II_ |lorebook Dwemer Inquiries Volume II/1/12/14
@@ -12157,7 +11749,6 @@ accept On the Doorstep
 step
 goto 41.57,28.85
 talk Ezreba |q On the Doorstep/Find Gonlas in His Home
-|tip Manually skip to the next step.
 step
 goto 41.40,28.21
 |tip Go upstairs in the building.
@@ -12172,7 +11763,6 @@ step
 goto 42.47,28.38
 |tip Go upstairs in the building.
 'Destroy _Crystal_ |q On the Doorstep/Check on Halindor's Friends
-|tip Manually skip to the next step.
 step
 goto 43.81,28.86
 |tip Go upstairs in the building.
@@ -12195,18 +11785,15 @@ step
 goto 42.91,33.34
 |tip Outside, behind the building.
 'Use _Skyshard_ |q On the Doorstep/Enter the Catacombs
-|tip Manually skip to the next step.
 step
 goto 42.89,33.02
 'Open _Catacombs_ |q On the Doorstep/Enter the Catacombs |future
-|tip Manually skip to the next step.
 step
 goto greenhillcatacombs_base 18.92,41.83
 talk Halindor |q On the Doorstep/Talk to Halindor |future
 step
 goto 33.46,35.84
 'Open _Catacombs_ |q On the Doorstep/Find Ezreba
-|tip Manually skip to the next step.
 step
 goto 71.88,23.19 |q On the Doorstep/Find Ezreba
 step
@@ -12229,11 +11816,9 @@ talk Ezreba |q On the Doorstep/Talk to Ezreba
 step
 goto 34.60,46.75
 'Open _Greenhill Catacombs_ |q On the Doorstep/Return to Greenhill
-|tip Manually skip to the next step.
 step
 goto 14.67,40.29
 'Open _Greenhill_ |q On the Doorstep/Return to Greenhill
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 42.38,30.05
 talk Treethane Bowenas
@@ -12256,7 +11841,6 @@ goto 35.58,43.56 |q History's Song |future
 step
 goto 36.08,40.88
 'Open _Thibaut's Cairn_ |q History's Song |future
-|tip Manually skip to the next step.
 step
 goto thibautscairn_base 24.49,73.12 |q History's Song |future
 step
@@ -12268,13 +11852,11 @@ goto 86.53,66.26 |q History's Song |future
 step
 goto 77.92,66.41
 'Use _Skyshard_ |q History's Song |future
-|tip Manually skip to the next step.
 step
 goto 78.49,43.65 |q History's Song |future
 step
 goto 66.33,43.62
 'Open _Upper Vault_ |q History's Song |future
-|tip Manually skip to the next step.
 step
 goto 24.60,35.26
 'Examine _Dusty Instrument_
@@ -12282,11 +11864,9 @@ accept History's Song
 step
 goto 21.65,20.55
 kill Worm Eremite |q History's Song/Find a Nasica in Dune
-|tip Manually skip to the next step.
 step
 goto 6.68,36.79
 'Open _Reaper's March_ |q History's Song/Find a Nasica in Dune
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 35.59,43.47 |q The Arbordawn Cult |future
 step
@@ -12329,11 +11909,9 @@ goto 28.72,51.99
 step
 goto 33.44,53.78
 'Use _Skyshard_ |q The Arbordawn Cult/Enter the Halls of Ichor
-|tip Manually skip to the next step.
 step
 goto 31.94,54.73
 'Enter _Halls of Ichor_ |q The Arbordawn Cult/Enter the Halls of Ichor |future
-|tip Manually skip to the next step.
 step
 goto hallsofichor_base 40.20,66.18
 'Examine _Fascinating Relics_ |q The Arbordawn Cult/Find Telenger |future
@@ -12347,7 +11925,6 @@ goto 8.87,57.29 |q The Arbordawn Cult/Find Telenger Again
 step
 goto 32.15,49.73
 'Open _Halls of Ichor_ |q The Arbordawn Cult/Find Telenger Again
-|tip Manually skip to the next step.
 step
 goto 43.97,38.21
 talk Telenger the Artificer |q The Arbordawn Cult/Find Telenger Again
@@ -12365,7 +11942,6 @@ kill Spider Queen |q The Arbordawn Cult/Clear the Temple of Daedra |future
 step
 goto 82.03,38.13
 'Open _Halls_ |q The Arbordawn Cult/Follow Telenger
-|tip Manually skip to the next step.
 step
 goto 87.84,38.12
 'Follow _Telenger_ |q The Arbordawn Cult/Follow Telenger
@@ -12408,7 +11984,6 @@ accept The First Step
 step
 goto 73.76,51.47
 'Open _Rawl'kha Temple_ |q The First Step/Enter Rawl'kha Temple |future
-|tip Manually skip to the next step.
 step
 goto rawlkhatemple_base 52.47,26.23
 talk Queen Ayrenn |q The First Step/Talk to Queen Ayrenn |future
@@ -12421,7 +11996,6 @@ talk Lord Gharesh-ri |q The First Step/Talk to Speaker Gharesh-ri
 step
 goto 53.71,32.04
 talk Mane Akkhuz-ri |q The First Step/Talk to Kauzanabi-jo
-|tip Manually skip to the next step.
 step
 goto 51.69,32.21
 talk Kauzanabi-jo |q The First Step/Talk to Kauzanabi-jo
@@ -12440,7 +12014,6 @@ goto 46.43,29.17
 step
 goto 34.12,41.98
 'Open _West Lunar Shrine_ |q The First Step/Fight Through the Visions
-|tip Manually skip to the next step.
 step
 goto 34.11,47.88
 'Fight _Through the Visions_ |q The First Step/Fight Through the Visions
@@ -12465,7 +12038,6 @@ talk Shazah |q The First Step/Talk to Shazah
 step
 goto 34.14,58.69
 'Open _West Oracle Chamber_ |q The First Step/Survive the Dead
-|tip Manually skip to the next step.
 step
 goto 38.07,71.02
 kill the zombies that come in waves |q The First Step/Survive the Dead
@@ -12481,14 +12053,12 @@ talk Khali |q The First Step/Talk to Khali
 step
 goto 56.44,29.22
 'Open _East Temple Hall_ |q The First Step/Walk the Path with Khali
-|tip Manually skip to the next step.
 step
 goto 62.47,29.17
 'Walk the _Path with Khali_ |q The First Step/Walk the Path with Khali
 step
 goto 68.73,41.98
 'Open _East Lunar Shrine_ |q The First Step/Fight Through the Visions
-|tip Manually skip to the next step.
 step
 goto 68.59,47.22
 'Fight _Through the Visions_ |q The First Step/Fight Through the Visions
@@ -12513,7 +12083,6 @@ talk Khali |q The First Step/Talk to Khali
 step
 goto 68.63,58.69
 'Open _East Oracle Chamber_ |q The First Step/Defeat General Quintilius
-|tip Manually skip to the next step.
 step
 goto 68.67,72.02
 kill General Quintilius |q The First Step/Defeat General Quintilius
@@ -12537,7 +12106,6 @@ accept The Path to Moonmont
 step
 goto 51.45,15.24
 'Open _Rawl'kha_ |q The Path to Moonmont/Meet the Champions at Moonmont
-|tip Manually skip to the next step.
 step
 goto rawlkha_base 59.28,28.15
 'Open _The Waxing Crescent_ |q A Night to Forget/Enter the Waxing Crescent Inn
@@ -12572,12 +12140,10 @@ step
 goto rawlkha_base 37.79,54.46
 'Use _Rawl'kha_
 'Travel to _The Harborage_ in Auridon |q Shadow of Sancre Tor/Enter the Harborage 
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.88
 'Open _The Harborage_ |q Shadow of Sancre Tor/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 60.11,36.34
@@ -12589,13 +12155,19 @@ talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Aldmeri Dominion
 step
 goto 60.28,29.93
-'Use _Portal to Sancre Tor_ |q Shadow of Sancre Tor/Enter Portal to Sancre Tor |future
-|tip Manually skip to the next step.
+'Wait for _Varen to Open the Portal_ |q Shadow of Sancre Tor/Wait for Varen to Open the Portal
 |only Aldmeri Dominion
 step
-goto sancretor1_base 44.88,67.60
-|tip Watch the dialogue.
-talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan |future
+goto 60.28,29.93
+'Use _Portal to Sancre Tor_ |q Shadow of Sancre Tor/Enter Portal to Sancre Tor |future
+|only Aldmeri Dominion
+step
+goto sancretor1_base 45.16,65.23
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco |future
+|only Aldmeri Dominion
+step
+goto 44.88,67.60
+talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Aldmeri Dominion
 step
 goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
@@ -12603,17 +12175,22 @@ goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
 step
 goto 47.97,91.18
 'Open _Sancre Tor Interior_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto sancretor2_base 59.22,89.65
 'Open _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto sancretor3_base 45.64,54.13
-|tip Watch the dialogue.
-kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions |future
+goto sancretor3_base 40.56,54.36
+'Go to the _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
+|only Aldmeri Dominion
+step
+goto 40.56,54.36
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Aldmeri Dominion
+step
+goto 45.64,54.13
+kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions
 |only Aldmeri Dominion
 step
 goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
@@ -12621,13 +12198,18 @@ goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
 step
 goto 86.10,44.71
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
-goto sancretor4_base 52.55,60.97
-|tip Watch the dialogue.
-talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan |future
-|tip Manually skip to the next step.
+goto sancretor4_base 46.41,67.70
+'Continue to the _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
+|only Aldmeri Dominion
+step
+goto 46.48,63.06
+'Wait for _Sai to Catch His Breath_ |q Shadow of Sancre Tor/Wait for Sai to Catch His Breath
+|only Aldmeri Dominion
+step
+goto 52.55,60.97
+talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Aldmeri Dominion
 step
 goto 45.85,61.24
@@ -12656,7 +12238,6 @@ goto 54.61,35.96 |q Shadow of Sancre Tor/Go to the Reman Vault
 step
 goto 89.94,51.33
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Go to the Reman Vault
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto sancretor4_base 68.49,49.26 |q Shadow of Sancre Tor/Go to the Reman Vault
@@ -12668,7 +12249,6 @@ goto 80.68,65.81
 step
 goto sancretor5_base 61.32,40.31
 'Use _3, 1, 2_ |q Shadow of Sancre Tor/Consecrate the Shrine in the Reman Vault
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 37.81,68.52
@@ -12680,21 +12260,26 @@ goto 58.23,65.50 |q Shadow of Sancre Tor/Continue to the Vault Antechamber
 step
 goto 49.95,13.37
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto sancretor4_base 52.54,11.46
 'Open _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto sancretor7_base 50.37,62.10
-kill the waves of enemies that attack you |q Shadow of Sancre Tor/Defeat the Undead |future
+'Continue to the _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
+|only Aldmeri Dominion
+step
+goto 50.37,62.10
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Aldmeri Dominion
+step
+goto 50.37,62.10
+kill the waves of enemies that attack you |q Shadow of Sancre Tor/Defeat the Undead
 |only Aldmeri Dominion
 step
 goto 57.35,43.53
 'Open _Gate_ |q Shadow of Sancre Tor/Enter the Vault of Kings
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 33.07,18.65
@@ -12714,12 +12299,11 @@ kill Mannimarco |q Shadow of Sancre Tor/Defeat Mannimarco
 |only Aldmeri Dominion
 step
 goto 23.53,50.60
-'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Take the Amulet of Kings
+'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Collect the Amulet of Kings
 |only Aldmeri Dominion
 step
 goto 18.72,50.49
 'Use _Portal to Harborage_ |q Shadow of Sancre Tor/Return to the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 61.06,35.83
@@ -12729,7 +12313,6 @@ turnin Shadow of Sancre Tor
 step
 'Open _Reaper's March_ Map
 'Travel to _Rawl'kha_ |q Will of the Council/Talk to Aelif
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto rawlkha_base 49.08,31.11
@@ -12741,11 +12324,18 @@ goto 49.08,31.11
 'Wait for _Aelif to Open a Portal_ |q Will of the Council/Wait for Aelif to Open Portal
 |only Aldmeri Dominion
 step
+goto 49.26,31.96
+'Use _Portal to Earth Forge_ |q Will of the Council/Enter Portal to the Earth Forge |future
+|only Aldmeri Dominion
+step
 goto theearthforge_base 73.60,40.98 |q Will of the Council/Follow Aelif into the Forge |future
 |only Aldmeri Dominion
 step
+goto 41.72,24.17
+'Follow _Aelif into the Forge_ |q Will of the Council/Follow Aelif into the Forge
+|only Aldmeri Dominion
+step
 goto 38.28,24.15
-|tip Follow Aelif.
 talk Merric at-Aswala |q Will of the Council/Talk to Merric
 |only Aldmeri Dominion
 step
@@ -12759,7 +12349,6 @@ goto 39.03,24.29
 step
 goto 39.70,24.47
 'Use _Portal to Halls of Submission_ |q Will of the Council/Enter Portal to Halls of Submission |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto hallsofsubmission_base 10.69,30.51 |q Will of the Council/Explore the Halls |future
@@ -12774,17 +12363,14 @@ goto 19.79,38.78
 step
 goto 19.80,43.17
 'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 18.94,49.00
 'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 37.24,48.56
 'Open _Outer Courtyard_ |q Will of the Council/Confront Sees-All-Colors |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 65.33,50.42
@@ -12794,17 +12380,14 @@ step
 goto 65.33,50.42
 |tip Watch the dialogue.
 talk Sees-All-Colors |q Will of the Council/Decide the Fate of Sees-All-Colors
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 66.57,67.06
 'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 88.49,52.31
 'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 69.28,28.33
@@ -12829,7 +12412,6 @@ talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir |future
 step
 goto 38.85,22.15
 talk Merric at-Aswala |q Will of the Council/Talk to Countess Hakruba
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 39.42,24.98
@@ -12844,12 +12426,15 @@ goto 72.77,26.21 |q Will of the Council/Follow Merric out of the Earth Forge
 |only Aldmeri Dominion
 step
 goto 73.56,44.07
-talk Merric at-Aswala |q Will of the Council/Talk to Merric |future
+'Follow _Merric out of the Earth Forge_ |q Will of the Council/Follow Merric out of the Earth Forge
+|only Aldmeri Dominion
+step
+goto 73.56,44.07
+talk Merric at-Aswala |q Will of the Council/Talk to Merric
 |only Aldmeri Dominion
 step
 goto 73.44,45.35
 'Use _Portal to the Guildhall_ |q Will of the Council/Return to the Guild Hall |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto rawlkha_base 48.89,31.92
@@ -12865,7 +12450,6 @@ goto 71.51,51.54 |q The Mad God's Bargain/Talk to Valaste
 step
 goto 74.35,46.61
 'Open _Mages Guild_ |q The Mad God's Bargain/Talk to Valaste
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto reapersmarch_base 50.85,54.41
@@ -12899,15 +12483,18 @@ goto 50.69,54.45
 step
 goto 50.61,54.54
 'Use _Portal to Eyevea_ |q The Mad God's Bargain/Enter Portal to Eyevea |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto eyevea_base 83.99,37.81
 talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor |future
 |only Aldmeri Dominion
 step
+goto 53.04,48.46
+'Find _Shalidor_ |q The Mad God's Bargain/Find Shalidor at the Guild Hall
+|only Aldmeri Dominion
+step
 goto 52.45,48.39
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Aldmeri Dominion
 step
 goto 52.98,47.93
@@ -12962,17 +12549,22 @@ talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor
 step
 goto 51.62,48.25
 'Open _Mages Guild Hall_ |q The Mad God's Bargain/Enter the Guildhall |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 47.60,47.39
-|tip Watch the dialogue.
-kill Haskill |q The Mad God's Bargain/Defeat Haskill |future
+'Confront _Sheogorath_ |q The Mad God's Bargain/Confront Sheogorath |future
+|only Aldmeri Dominion
+step
+goto 47.60,47.39
+kill Haskill |q The Mad God's Bargain/Defeat Haskill
+|only Aldmeri Dominion
+step
+goto 46.78,47.24
+'Watch the _Confrontation_ |q The Mad God's Bargain/Watch the Confrontation
 |only Aldmeri Dominion
 step
 goto 46.29,47.35
-|tip Watch the dialogue.
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Aldmeri Dominion
 step
 goto 46.84,47.20
@@ -12981,6 +12573,7 @@ turnin The Mad God's Bargain
 |only Aldmeri Dominion
 step
 goto 52.70,48.52
+|tip Go Outside.
 talk Arch-Mage Shalidor
 accept The Arch-Mage's Boon
 |only Aldmeri Dominion
@@ -12998,12 +12591,10 @@ step
 goto 86.59,35.76
 'Use _Eyevea_
 'Travel to _The Harborage_ in Auridon |q Council of the Five Companions/Go to the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.64,92.85
 'Open _The Harborage_ |q Council of the Five Companions/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 59.99,36.62
@@ -13042,7 +12633,6 @@ turnin Council of the Five Companions
 step
 'Open _Reaper's March_ Map
 'Travel to _Rawl'kha_ |q The Path to Moonmont/Meet the Champions at Moonmont
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto rawlkha_base 38.67,52.41
@@ -13078,7 +12668,6 @@ wayshrine Willowgrove
 step
 goto 50.44,75.43
 'Open _Weeping Wind Cave_ |q A Night to Forget/Find Weeping Wind Cave |future
-|tip Manually skip to the next step.
 step
 goto weepingwindcave_base 63.16,50.20 |q A Night to Forget/Find Claw Necklace |future
 step
@@ -13086,7 +12675,6 @@ goto 61.67,59.08 |q A Night to Forget/Find Claw Necklace
 step
 goto 37.63,83.08
 'Use _Skyshard_ |q A Night to Forget/Find Claw Necklace
-|tip Manually skip to the next step.
 step
 goto 62.77,51.50 |q A Night to Forget/Find Claw Necklace
 step
@@ -13098,14 +12686,12 @@ goto 53.42,11.67 |q A Night to Forget/Find Claw Necklace
 step
 goto 64.49,31.55
 kill Nimriian |q A Night to Forget/Find Claw Necklace
-|tip Manually skip to the next step.
 step
 goto 65.96,32.81
 'Open _Backpack_ |q A Night to Forget/Find Claw Necklace
 step
 'Open _Reaper's March_ Map
 'Travel to _Willowgrove_ |q Questionable Contract/Talk to Ranneth |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 35.69,76.32
 'Examine _Myths of Sheogorath, Vol. 2_ |lorebook Myths of Sheogorath, Vol. 2/1/14/6
@@ -13120,7 +12706,6 @@ talk Treethane Ranneth |q Questionable Contract/Talk to Ranneth
 step
 goto 42.96,80.20
 talk Alanya Softpetals |q Questionable Contract/Find Pircalmo's Tent
-|tip Manually skip to the next step.
 step
 goto 41.40,81.33
 'Find _Pircalmo's Tent_ |q Questionable Contract/Find Pircalmo's Tent
@@ -13136,7 +12721,6 @@ goto 41.32,80.44
 step
 goto 43.12,79.92
 talk Treethane Ranneth |q Questionable Contract/Collect Hoarvor Chitin
-|tip Manually skip to the next step.
 step
 goto 40.67,79.97
 talk Sarolion Sells-All |q Questionable Contract/Collect Hoarvor Chitin
@@ -13240,14 +12824,12 @@ accept Desecrated Ground
 step
 goto 26.44,87.70
 'Open _Moonmont_ |q Desecrated Ground/Retrieve the Ring of Rid-Thar-ri'Datta
-|tip Manually skip to the next step.
 step
 goto 29.02,87.68
 'Search _Rid-Thar-ri'Datta's Chest_ |q Desecrated Ground/Retrieve the Ring of Rid-Thar-ri'Datta
 step
 goto 27.50,87.04
 'Open _Moonmont_ |q Desecrated Ground/Return to Jurak-dar
-|tip Manually skip to the next step.
 step
 goto 26.11,85.10
 'Return to _Jurak-dar_ |q Desecrated Ground/Return to Jurak-dar
@@ -13258,7 +12840,6 @@ turnin Desecrated Ground
 step
 goto 27.99,84.35
 talk Khali |q Motes in the Moonlight/Dispel the Temple Ward
-|tip Manually skip to the next step.
 step
 goto 27.99,84.35
 |tip Watch dialogue
@@ -13266,13 +12847,11 @@ goto 27.99,84.35
 step
 goto 27.73,84.72
 'Open _Moonmont_ |q Motes in the Moonlight/Enter Moonmont |future
-|tip Manually skip to the next step.
 step
 goto moonmonttemple_base 72.82,42.59 |q Motes in the Moonlight/Explore the Temple |future
 step
 goto 56.27,49.16
 'Open _Door_ |q Motes in the Moonlight/Explore the Temple
-|tip Manually skip to the next step.
 step
 goto 38.96,48.98
 |tip Watch dialogue
@@ -13280,7 +12859,6 @@ goto 38.96,48.98
 step
 goto 33.51,48.87
 talk Rid-Thar-ri'Datta |q Motes in the Moonlight/Enter Moonmont's Inner Chamber
-|tip Manually skip to the next step.
 step
 goto 35.70,51.80
 |tip Watch the dialogue.
@@ -13288,7 +12866,6 @@ goto 35.70,51.80
 step
 goto 32.55,48.92
 'Open _Door_ |q Motes in the Moonlight/Find the Dark Mane
-|tip Manually skip to the next step.
 step
 goto 14.27,49.04
 |tip Watch dialogue
@@ -13309,7 +12886,6 @@ turnin Motes in the Moonlight
 step
 goto 13.10,46.52
 'Use _Portal_ |q To Dune |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 33.41,80.85
 talk Champion
@@ -13339,14 +12915,12 @@ step
 goto 23.46,71.33
 |tip Inside the small side building.
 'Climb _Do'Krin Monastery Tower_ |q The Golden Claw/Receive the Blessing of Jode
-|tip Manually skip to the next step.
 step
 goto 23.39,71.20
 talk Kansur-jo |q The Golden Claw/Receive the Blessing of Jode
 step
 goto 23.24,69.65
 'Open _Do'Krin Temple_ |q The Golden Claw/Explore Do'Krin
-|tip Manually skip to the next step.
 step
 goto dokrintemple_base 10.11,52.26
 talk Rid-Thar-ri'Datta |q The Golden Claw/Explore Do'Krin
@@ -13378,7 +12952,6 @@ talk Rid-Thar-ri'Datta |q The Golden Claw/Talk to Rid-Thar-ri'Datta
 step
 goto 59.02,43.38
 'Open _Do'Krin Temple Sanctum_ |q The Golden Claw/Quiet the Guardian Senche
-|tip Manually skip to the next step.
 step
 goto 61.36,52.34
 kill Martialis Tharn
@@ -13386,7 +12959,6 @@ kill Martialis Tharn
 step
 goto 50.25,52.35
 'Open _Do'Krin Temple Reliquary_ |q The Golden Claw/Retrieve the Golden Claw
-|tip Manually skip to the next step.
 step
 goto 41.86,50.57
 'Take _Golden Claw_ |q The Golden Claw/Retrieve the Golden Claw
@@ -13396,7 +12968,6 @@ talk Rid-Thar-ri'Datta |q The Golden Claw/Talk to Rid-Thar-ri'Datta
 step
 goto 40.99,53.36
 'Use _Portal to Reaper's March_ |q The Golden Claw/Leave Do'Krin Monastery
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 30.15,69.24
 talk Azahrr
@@ -13414,7 +12985,6 @@ turnin An Offering
 step
 'Open _Reaper's March_ Map
 'Travel to _Rawl'kha_ |q Fang Collector/Talk to Panreth
-|tip Manually skip to the next step.
 step
 goto rawlkha_base 51.44,28.88
 talk Panreth
@@ -13427,7 +12997,6 @@ step
 goto 37.91,53.64
 'Use _Rawl'kha_
 'Travel to _Willowgrove_ |q Into the Vice Den |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 49.87,67.44
 talk Sind
@@ -13444,13 +13013,11 @@ goto 51.26,68.57
 |tip Go to Starting Line and stay here and let the other opponents win. It takes a couple of minutes.
 talk Bunul |q Into the Vice Den/Talk to Azum |future
 'Tell him _Fine. I'll play._
-|tip Manually skip to the next step.
 step
 goto 51.53,67.16
 |tip Go up the ramp on the spectator platform.
 talk Khaba |q Into the Vice Den/Talk to Azum |future
 |tip Intimidate her.
-|tip Manually skip to the next step.
 step
 goto 51.65,66.83
 talk Azum |q Into the Vice Den/Talk to Azum
@@ -13514,7 +13081,6 @@ goto 39.89,66.85 |q Box of Riddles |future
 step
 goto 39.69,64.46
 'Use _Skyshard_ |q Box of Riddles |future
-|tip Manually skip to the next step.
 step
 goto 36.95,69.33
 talk Daifa
@@ -13588,7 +13154,6 @@ talk Aniel |q Baan Dar's Boast/Talk to Aniel |future
 step
 goto 41.14,66.00
 'Use _Portal to the Five Finger Dance_ |q Baan Dar's Boast/Enter the Five Finger Dance
-|tip Manually skip to the next step.
 step
 goto thefivefingerdance 51.42,64.08
 talk Aniel
@@ -13614,7 +13179,6 @@ step
 goto 55.02,74.85
 |tip Inside the building.
 'Use _Portal to Thormar_ |q Baan Dar's Bash/Leave the Party
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 40.66,66.40
 talk Aniel
@@ -13623,28 +13187,24 @@ step
 goto 28.11,62.39
 |tip Under the bridge.
 'Use _Skyshard_ |q Small Town Problems |future
-|tip Manually skip to the next step.
 step
 goto 28.19,62.38
 'Examine _The Lusty Argonian Maid, Vol. 1_ |lorebook The Lusty Argonian Maid, Vol. 1/1/14/3
 step
 goto 23.81,60.63
 'Open _Claw's Strike_ |q Small Town Problems |future
-|tip Manually skip to the next step.
 step
 goto clawsstrike_base 11.61,39.22
 'Use _Skyshard_ |q Small Town Problems |future
-|tip Manually skip to the next step.\
+\
 step
 goto 77.19,37.78 |q Small Town Problems |future
 step
 goto 88.24,69.19
 kill Fishbreath |q Small Town Problems |future
-|tip Manually skip to the next step.
 step
 'Open _Reaper's March_ Map
 'Travel to _Willowgrove_ |q Small Town Problems |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 54.30,59.21 |q Small Town Problems |future
 step
@@ -13679,7 +13239,6 @@ talk Zurana |q Ezzag's Bandits/Talk to Zurana
 step
 goto 35.23,89.93
 'Open _S'ren-ja_ |q Ezzag's Bandits/Talk to Ezzag |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 62.50,57.64
 talk Ezzag
@@ -13749,11 +13308,9 @@ goto 57.93,56.05
 step
 goto 57.96,56.07
 'Activate _Crystal twice (Purple)_ |q Haunting of Kalari/Stop the Ritual
-|tip Manually skip to the next step.
 step
 goto 58.06,56.11
 'Activate _Crystal twice (Yellow)_ |q Haunting of Kalari/Stop the Ritual
-|tip Manually skip to the next step.
 step
 goto 57.97,56.20
 'Activate _Crystal_ |q Haunting of Kalari/Stop the Ritual
@@ -13779,7 +13336,6 @@ goto sren-ja_base 52.71,11.77 |q Loose Ends/Find Rakhad
 step
 goto 28.98,32.81
 'Open _Rakhad's Hideout_ |q Loose Ends/Find Rakhad
-|tip Manually skip to the next step.
 step
 goto 29.89,47.37
 'Find _Rakhad_ |q Loose Ends/Find Rakhad
@@ -13789,11 +13345,9 @@ kill Rakhad |q Loose Ends/Kill Rakhad
 step
 goto 43.51,58.79
 'Open _Cleft Rock Cave_ |q Loose Ends/Talk to Clan Mother Shuzura
-|tip Manually skip to the next step.
 step
 goto 55.54,90.10
 'Open _S'ren-ja_ |q Loose Ends/Talk to Clan Mother Shuzura
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 61.84,54.21
 |tip Go upstairs inside the building.
@@ -13818,12 +13372,10 @@ goto 51.98,44.44
 step
 goto 49.06,41.35
 talk Malarel |q A Foot in the Door/Gain Sorcerer Division Credentials
-|tip Manually skip to the next step.
 step
 goto 50.65,41.17
 talk Sorcerer Combatant
 kill Sorcerer Combatant |q A Foot in the Door/Gain Sorcerer Division Credentials
-|tip Manually skip to the next step.
 step
 goto 49.08,41.35
 talk Malarel |q A Foot in the Door/Gain Sorcerer Division Credentials
@@ -13832,31 +13384,26 @@ goto 51.43,43.59 |q A Foot in the Door/Gain Summoner Division Credentials
 step
 goto 52.36,41.99
 talk Tholbor |q A Foot in the Door/Gain Summoner Division Credentials
-|tip Manually skip to the next step.
 step
 goto 53.18,42.02
 talk Summoner Combatant
 kill Summoner Combatant |q A Foot in the Door/Gain Summoner Division Credentials
-|tip Manually skip to the next step.
 step
 goto 52.36,41.99
 talk Tholbor |q A Foot in the Door/Gain Summoner Division Credentials
 step
 goto 52.31,38.66
 talk Zara |q A Foot in the Door/Gain Swordmaster Division Credentials
-|tip Manually skip to the next step.
 step
 goto 52.67,39.21
 talk Swordmaster Combatant
 kill Swordmaster Combatant |q A Foot in the Door/Gain Swordmaster Division Credentials
-|tip Manually skip to the next step.
 step
 goto 52.31,38.66
 talk Zara |q A Foot in the Door/Gain Swordmaster Division Credentials
 step
 goto 50.80,36.42
 'Use _Skyshard_ |q A Foot in the Door/Bring Credentials to Feluni
-|tip Manually skip to the next step.
 step
 goto 49.03,38.49
 talk Feluni
@@ -13868,7 +13415,6 @@ talk Malarel |q The Sorcerer Division/Talk to Malarel
 step
 goto 49.13,41.74
 'Open _Sorcerer Arena_ |q The Sorcerer Division/Enter Sorcerer Division Arena |future
-|tip Manually skip to the next step.
 step
 goto 49.64,41.74
 kill Ravius
@@ -13877,7 +13423,6 @@ kill Einnel |q The Sorcerer Division/Defeat the Sorcerer Division Contenders |fu
 step
 goto 49.53,41.36
 'Open _Reaper's March_ |q The Sorcerer Division/Talk to Malarel
-|tip Manually skip to the next step.
 step
 goto 49.05,41.36
 talk Malarel |q The Sorcerer Division/Talk to Malarel
@@ -13886,7 +13431,6 @@ goto 48.45,40.96 |q The Sorcerer Division/Enter the Arena of Thizzrini
 step
 goto 49.04,38.06
 'Open _Arena of Thizzrini_ |q The Sorcerer Division/Enter the Arena of Thizzrini |future
-|tip Manually skip to the next step.
 step
 goto 48.94,37.19
 kill Irgun
@@ -13895,7 +13439,6 @@ kill Linihar |q The Sorcerer Division/Defeat the Champion of the Sorcerer Divisi
 step
 goto 49.40,37.64
 'Open _Reaper's March_ |q The Sorcerer Division/Talk to Feluni Outside the Arena
-|tip Manually skip to the next step.
 step
 goto 49.03,38.50
 talk Feluni
@@ -13907,7 +13450,6 @@ talk Zara |q The Swordmaster Division/Talk to Zara
 step
 goto 52.09,38.49
 'Open _Swordmaster Arena_ |q The Swordmaster Division/Enter Swordmaster Arena |future
-|tip Manually skip to the next step.
 step
 goto 52.33,37.49
 kill Mirten
@@ -13916,14 +13458,12 @@ kill Rayfa the Reaper |q The Swordmaster Division/Defeat the Contenders in the S
 step
 goto 52.46,37.99
 'Open _Reaper's March_ |q The Swordmaster Division/Talk to Zara
-|tip Manually skip to the next step.
 step
 goto 52.31,38.66
 talk Zara |q The Swordmaster Division/Talk to Zara
 step
 goto 49.04,38.06
 'Open _Arena of Thizzrini_ |q The Swordmaster Division/Enter the Arena of Thizzrini |future
-|tip Manually skip to the next step.
 step
 goto 48.94,37.18
 kill Harin
@@ -13931,7 +13471,6 @@ kill Zara |q The Swordmaster Division/Become the Swordmaster Division Champion |
 step
 goto 49.41,37.63
 'Open _Reaper's March_ |q The Swordmaster Division/Talk to Feluni outside of Arena |future
-|tip Manually skip to the next step.
 step
 goto 49.03,38.49
 talk Feluni
@@ -13943,7 +13482,6 @@ talk Tholbor |q The Summoner Division/Talk to Tholbor
 step
 goto 52.33,41.88
 'Open _Summoner Arena_ |q The Summoner Division/Enter the Summoner Arena |future
-|tip Manually skip to the next step.
 step
 goto 52.18,41.57
 kill Jawsnap
@@ -13952,7 +13490,6 @@ kill Doradrin the Dark |q The Summoner Division/Defeat the Summoner Contenders |
 step
 goto 52.58,41.47
 'Open _Reaper's March_ |q The Summoner Division/Talk to Tholbor
-|tip Manually skip to the next step.
 step
 goto 52.36,41.98
 talk Tholbor |q The Summoner Division/Talk to Tholbor
@@ -13961,7 +13498,6 @@ goto 51.70,40.61 |q The Summoner Division/Enter the Arena of Thizzrini
 step
 goto 49.04,38.06
 'Open _Arena of Thizzrini_ |q The Summoner Division/Enter the Arena of Thizzrini |future
-|tip Manually skip to the next step.
 step
 goto 48.92,37.17
 kill Wallbreaker
@@ -13969,7 +13505,6 @@ kill Tholbor |q The Summoner Division/Defeat the Champions of the Summoner Divis
 step
 goto 49.40,37.64
 'Open _Reaper's March_ |q The Summoner Division/Talk to Feluni
-|tip Manually skip to the next step.
 step
 goto 49.03,38.50
 talk Feluni
@@ -13981,7 +13516,6 @@ talk Ishalga |q The Champion Division/Talk to Ishalga
 step
 goto 49.71,37.50
 'Open _Feluni's Office_ |q The Champion Division/Go to Feluni's Office
-|tip Manually skip to the next step.
 step
 goto 48.57,37.51
 'Go to _Feluni's Office_ |q The Champion Division/Go to Feluni's Office
@@ -13991,21 +13525,18 @@ goto 48.69,38.28
 step
 goto 49.05,37.50
 'Open _Reaper's March_ |q The Champion Division/Talk to Ishalga
-|tip Manually skip to the next step.
 step
 goto 48.99,38.57
 talk Ishalga |q The Champion Division/Talk to Ishalga
 step
 goto 49.03,38.06
 'Open _Arena of Thizzrini_ |q The Champion Division/Enter Thizzrini Arena |future
-|tip Manually skip to the next step.
 step
 goto 48.92,37.17
 kill Ishalga |q The Champion Division/Defeat the Grand Champion |future
 step
 goto 49.40,37.64
 'Open _Reaper's March_ |q The Champion Division/Talk to Feluni outside of Arena
-|tip Manually skip to the next step.
 step
 goto 49.03,38.50
 talk Feluni
@@ -14033,13 +13564,11 @@ goto 62.36,39.67
 step
 goto 63.34,39.53
 'Open _Jode's Light_ |q Test of Faith |future
-|tip Manually skip to the next step.
 step
 goto jodeslight_base 49.00,32.81 |q Test of Faith |future
 step
 goto 15.11,26.38
 'Use _Skyshard_ |q Test of Faith |future
-|tip Manually skip to the next step.
 step
 goto 16.40,62.71 |q Test of Faith |future
 step
@@ -14051,7 +13580,6 @@ accept Test of Faith
 step
 'Open _Reaper's March_ Map
 'Travel to _S'ren-ja_ |q Test of Faith/Talk to Kala
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 60.19,53.38
 |tip Inside the house.
@@ -14062,7 +13590,6 @@ goto 56.02,47.11 |q How Few Remain |future
 step
 goto 54.17,30.06
 'Open _Kuna's Delve_ |q How Few Remain |future
-|tip Manually skip to the next step.
 step
 goto kunasdelve_base 57.22,49.23
 talk Galbenel
@@ -14074,7 +13601,6 @@ goto 65.48,65.24 |q How Few Remain/.*Search for Survivors.* |count 1
 step
 goto 74.40,43.49
 'Use _Skyshard_ |q How Few Remain/.*Search for Survivors.* |count 1
-|tip Manually skip to the next step.
 step
 goto 80.54,32.08 |q How Few Remain/.*Search for Survivors.* |count 1
 step
@@ -14085,7 +13611,6 @@ goto 55.86,34.30 |q How Few Remain/.*Search for Survivors.* |count 2
 step
 goto 18.85,30.44
 kill Limbrender |q How Few Remain/.*Search for Survivors.* |count 2
-|tip Manually skip to the next step.
 step
 goto 13.29,31.18
 talk Eilun |q How Few Remain/.*Search for Survivors.* |count 2
@@ -14096,14 +13621,12 @@ goto 52.93,64.40 |q How Few Remain/Leave the Mine |q How Few Remain/Leave the Mi
 step
 goto 30.20,85.63
 'Open _Reaper's March_ |q How Few Remain/Leave the Mine
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 53.93,29.91
 talk Galbenel |q How Few Remain/Talk to Galbenel |future
 step
 'Open _Reaper's March_ Map
 'Travel to _Rawl'kha_ |q How Few Remain/Talk to Kuna
-|tip Manually skip to the next step.
 step
 goto rawlkha_base 54.67,62.58
 talk Kuna
@@ -14112,7 +13635,6 @@ step
 goto 37.91,53.64
 'Use _Rawl'kha_
 'Travel to _S'ren-ja_ |q A Traitor's Luck/Talk to the Spy
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 56.43,41.18 |q A Traitor's Luck/Talk to the Spy
 step
@@ -14125,7 +13647,6 @@ step
 goto 62.76,33.88
 talk Legionnaire Andwulf |q A Traitor's Luck/Search an Ebonheart Pact Lodge
 |tip Intimidate him.
-|tip Manually skip to the next step.
 step
 goto 63.03,34.50
 |tip Inside the house.
@@ -14137,7 +13658,6 @@ step
 goto 61.20,33.41
 talk Scout Seyran |q A Traitor's Luck/Search a Daggerfall Covenant Lodge
 |tip Persuade her.
-|tip Manually skip to the next step.
 step
 goto 60.52,33.33
 |tip Inside the building.
@@ -14160,7 +13680,6 @@ goto 64.97,31.14
 step
 goto 64.06,29.93
 'Open _Ren-dro's Mansion_ |q A Traitor's Luck/Enter Krin Ren-dro's Mansion
-|tip Manually skip to the next step.
 step
 goto 64.18,29.14
 'Open _Ren-dro Mansion_ |q A Traitor's Luck/Enter Krin Ren-dro's Mansion
@@ -14175,7 +13694,6 @@ talk Cariel |q A Traitor's Luck/Talk to Cariel Behind the Mansion
 step
 goto 64.73,29.08
 'Open _Ren-dro Caverns_ |q A Traitor's Luck/Enter Krin Ren-dro's Secret Lair |future
-|tip Manually skip to the next step.
 step
 goto rendrocaverns_base 79.81,24.62 |q A Traitor's Luck/Find Krin Ren-dro |future
 step
@@ -14191,7 +13709,6 @@ kill Krin Ren-dro |q A Traitor's Luck/Kill Krin Ren-dro
 step
 goto 51.76,83.60
 'Open _Pa'alat_ |q A Traitor's Luck/Exit the Secret Cave
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 59.66,34.57
 talk Cariel
@@ -14217,11 +13734,9 @@ talk Marcella Ammianus |q An Affront to Mara/Talk to Priestess Marcella
 step
 goto 76.81,16.68
 'Use _Skyshard_ |q An Affront to Mara/Enter Fort Sphinxmoth
-|tip Manually skip to the next step.
 step
 goto 78.15,17.73
 'Open _Fort Sphinxmoth_ |q An Affront to Mara/Enter Fort Sphinxmoth |future
-|tip Manually skip to the next step.
 step
 goto fortsphinxmoth_base 39.04,15.13 |q Prisoners of the Sphinx |future
 step
@@ -14244,7 +13759,6 @@ kill Darius
 step
 goto 57.22,38.96
 talk Veranus Macatus |q Prisoners of the Sphinx/Rescue Veranus Macatus
-|tip Manually skip to the next step.
 step
 goto 54.87,37.96
 |tip Use the 3 Braziers in the room quickly and Spam "E" to disarm the bear traps as you walk.
@@ -14254,26 +13768,21 @@ goto 68.28,32.42 |q Prisoners of the Sphinx/Rescue Decanus Vulso
 step
 goto 73.11,50.53
 'Open _Storage Vaults_ |q Prisoners of the Sphinx/Rescue Decanus Vulso
-|tip Manually skip to the next step.
 step
 goto 81.80,58.19 |q Prisoners of the Sphinx/Rescue Decanus Vulso |tip Drop down here.
 step
 goto 84.58,62.54
 |tip Drop down.
 talk Decanus Vulso |q Prisoners of the Sphinx/Rescue Decanus Vulso
-|tip Manually skip to the next step.
 step
 goto 81.90,65.83
 'Activate _The Tower_ |q Prisoners of the Sphinx/Rescue Decanus Vulso
-|tip Manually skip to the next step.
 step
 goto 83.16,67.49
 'Activate _The Mage_ |q Prisoners of the Sphinx/Rescue Decanus Vulso
-|tip Manually skip to the next step.
 step
 goto 81.89,69.02
 'Activate _The Thief_ |q Prisoners of the Sphinx/Rescue Decanus Vulso
-|tip Manually skip to the next step.
 step
 goto 83.04,69.82
 'Open _Fort Sphinxmoth_ |q Prisoners of the Sphinx/Rescue Decanus Vulso
@@ -14283,14 +13792,12 @@ goto 73.03,70.78 |q An Affront to Mara/Find Circlet of Mara
 step
 goto 71.61,66.79
 'Use _Fort Sphinxmoth_ |q An Affront to Mara/Find Circlet of Mara
-|tip Manually skip to the next step.
 step
 goto 71.28,61.53
 'Open _Trunk_ |q An Affront to Mara/Find Circlet of Mara
 step
 goto 55.92,67.69
 'Open _Outer Court_ |q An Affront to Mara/Find Dagger of Mara
-|tip Manually skip to the next step.
 step
 goto 29.05,87.89
 |tip Inside the tower.
@@ -14300,26 +13807,21 @@ goto 34.88,63.17 |q An Affront to Mara/Find Chalice of Mara
 step
 goto 35.54,48.71
 'Open _Inner Court_ |q An Affront to Mara/Find Chalice of Mara
-|tip Manually skip to the next step.
 step
 goto 27.75,46.22
 'Open _Gate_ |q An Affront to Mara/Find Chalice of Mara
-|tip Manually skip to the next step.
 step
 goto 21.87,45.38
 'Open _Trunk_ |q An Affront to Mara/Find Chalice of Mara
 step
 goto 26.31,46.18
 'Open _Gate_ |q An Affront to Mara/Exit Fort Sphinxmoth
-|tip Manually skip to the next step.
 step
 goto 36.29,37.54
 'Use _Gate_ |q An Affront to Mara/Exit Fort Sphinxmoth
-|tip Manually skip to the next step.
 step
 goto 31.53,33.85
 'Open _Reaper's March_ |q An Affront to Mara/Exit Fort Sphinxmoth |future
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 76.11,17.09
 talk Eliana Salvius
@@ -14331,7 +13833,6 @@ turnin An Affront to Mara
 step
 goto 75.33,12.79
 'Open _Fardir's Folly_ |q To Dune/Reach the City of Dune
-|tip Manually skip to the next step.
 step
 goto fardirsfolly_base 40.96,10.40 |q To Dune/Reach the City of Dune
 step
@@ -14349,7 +13850,6 @@ goto 31.70,89.21 |q To Dune/Reach the City of Dune
 step
 goto 32.76,40.17
 'Use _Skyshard_ |q To Dune/Reach the City of Dune
-|tip Manually skip to the next step.
 step
 goto 41.58,72.73 |q To Dune/Reach the City of Dune
 step
@@ -14357,11 +13857,9 @@ goto 81.72,70.11 |q To Dune/Reach the City of Dune |tip Go upstairs.
 step
 goto 76.07,15.93
 kill Ravo Peltrasius |q To Dune/Reach the City of Dune
-|tip Manually skip to the next step.
 step
 'Open _Reaper's March_ Map
 'Travel to _Fort Sphinxmoth_ |q To Dune/Reach the City of Dune
-|tip Manually skip to the next step.
 step
 goto reapersmarch_base 72.43,28.33
 'Examine _Elven Eyes, Elven Spies_ |lorebook Elven Eyes, Elven Spies/1/28/6
@@ -14406,7 +13904,6 @@ step
 goto 60.02,33.10
 |tip Climb up on the huge rock.
 'Use _Skyshard_ |q The Fires of Dune/Defeat Bayya
-|tip Manually skip to the next step.
 step
 goto 63.55,21.22
 |tip Go upstairs inside the building.
@@ -14424,7 +13921,6 @@ goto 55.63,31.97
 step
 goto 60.18,35.21
 'Open _Mages Guild_ |q The Fires of Dune/Check on the Mages
-|tip Manually skip to the next step.
 step
 goto 61.28,35.13
 talk Dagila |q The Fires of Dune/Check on the Mages
@@ -14453,7 +13949,6 @@ talk Champion |q The Fires of Dune/Talk to the Champion
 step
 goto 85.85,49.94
 'Open _Dune_ |q The Fires of Dune/Follow the Champion
-|tip Manually skip to the next step.
 step
 goto dune_base 64.18,50.33
 |tip Follow the Champion, she will lead the way.
@@ -14466,7 +13961,6 @@ accept The Moonlit Path
 step
 goto 67.28,50.33
 'Open _Temple of the Dance_ |q The Moonlit Path/Enter the Temple |future
-|tip Manually skip to the next step.
 step
 goto planeofjodetemple_base 35.69,48.52
 talk Rid-Thar-ri'Datta |q The Moonlit Path/Talk to Rid-Thar-ri'Datta |future
@@ -14474,12 +13968,10 @@ step
 goto 58.83,57.92
 |tip Watch dialogue
 'Use _Crystal_ |q The Moonlit Path/Align the Reflectors
-|tip Manually skip to the next step.
 step
 goto 59.25,41.83
 |tip Watch dialogue
 'Use _Crystal_ |q The Moonlit Path/Align the Reflectors
-|tip Manually skip to the next step.
 step
 goto 49.17,51.42
 |tip Watch dialogue
@@ -14542,7 +14034,6 @@ talk Razum-dar |q The Moonlit Path/Talk to Razum-dar
 step
 goto 44.05,47.74
 'Open _Ayrenn's Last Stand_ |q The Moonlit Path/Find the Queen |future
-|tip Manually skip to the next step.
 step
 goto planeofjodecave_base 75.28,49.32
 |tip Go through the door.
@@ -14550,7 +14041,6 @@ kill Battlereeve Urcelmo |q The Moonlit Path/Save the Queen |future
 step
 goto 68.93,42.47
 'Open _Summerset Isles_ |q The Moonlit Path/Talk to Queen Ayrenn
-|tip Manually skip to the next step.
 step
 goto urcelmosbetrayal_base 40.91,32.50
 talk Queen Ayrenn |q The Moonlit Path/Talk to Queen Ayrenn
@@ -14571,7 +14061,6 @@ talk Champion |q The Den of Lorkhaj/Talk to the Lunar Champion
 step
 goto 57.98,43.64
 'Use _Portal to Den of Lorkhaj_ |q The Den of Lorkhaj/Enter the Portal to Den of Lorkhaj |future
-|tip Manually skip to the next step.
 step
 goto planeofjodedenoflorkhaj_base 49.69,45.45
 'Follow _Lunar Champion_ |q The Den of Lorkhaj/Follow the Lunar Champion |future
@@ -14586,7 +14075,6 @@ goto 49.69,45.45
 step
 goto 48.69,43.11
 'Enter _Portal to Dune_ |q The Den of Lorkhaj/Return to Dune |future
-|tip Manually skip to the next step.
 step
 goto dune_base 64.49,50.33
 talk Champion |q The Den of Lorkhaj/Talk to the Lunar Champion |future
@@ -14601,7 +14089,6 @@ step
 goto 33.13,25.82
 'Use _Dune_
 'Travel to _Skywatch_ in Auridon |q Messages Across Tamriel/Talk to Razum-dar in Skywatch
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto skywatch_base 24.30,47.22 |q Messages Across Tamriel/Talk to Razum-dar in Skywatch
@@ -14622,7 +14109,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 goto 53.05,36.90
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 '_Go towards the throne in front of you:_
@@ -14639,7 +14125,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Run back towards the place you came in, opposite of the throne:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 '_After taking the portal:_
@@ -14657,7 +14142,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Run back towards the place you came in:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto vulkhelguard_base 12.30,59.35
@@ -14672,18 +14156,16 @@ goto 12.51,59.43
 step
 goto 12.51,59.43
 'Use _Portal to Stirk_ |q The Weight of Three Crowns/Enter Portal to Stirk |future
-|tip Manually skip to the next step. |next LEVELING\\Coldharbour
+|next LEVELING\\Coldharbour
 |only Aldmeri Dominion
 step
 goto dune_base 33.13,25.82
 'Use _Dune_
 'Travel to _The Harborage_ in Glenumbra |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.49,79.27
 'Open _The Harborage_ |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 54.79,69.80
@@ -14699,12 +14181,10 @@ step
 goto dune_base 33.13,25.82
 'Use _Dune_
 'Travel to _The Harborage_ in Stonefalls |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.45,36.57
 'Open _The Harborage_ |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 70.90,32.79
@@ -14719,7 +14199,6 @@ description One of the first landfalls settled by the Redguards when they sailed
 step
 |tip Recommended to complete The Wailing Prison guide prior to this guide as its required for The Five Companions questline which is required to complete Coldharbour.
 '_Save 2 Extra Skill Points as you Level_ |q The Broken Spearhead |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto porthunding_base 40.04,87.93
@@ -14728,7 +14207,6 @@ accept The Broken Spearhead
 step
 goto 41.92,88.55
 'Open _Stros M'Kai_ |q The Broken Spearhead/Talk to Captain Kaleen
-|tip Manually skip to the next step.
 step
 goto 30.14,68.34
 talk Captain Kaleen |q The Broken Spearhead/Talk to Captain Kaleen
@@ -14743,29 +14221,35 @@ accept Innocent Scoundrel
 step
 goto 46.59,44.86
 'Use _Skyshard_ |q Innocent Scoundrel/Enter the Grave
-|tip Manually skip to the next step.
 step
 goto 46.20,40.56
 'Open _The Grave_ |q Innocent Scoundrel/Enter the Grave
 step
-goto thegrave_base 23.40,51.89 |q Innocent Scoundrel/Find Jakarn |tip Drop down the hole in the floor.
+goto thegrave_base 23.40,51.89 |q Innocent Scoundrel/Find Jakarn
+step
+goto 47.45,44.68
+'Find _Jakarn_ |q Innocent Scoundrel/Find Jakarn |tip Drop down the hole in the floor.
 step
 goto 47.54,44.50
-talk Jakarn |q Innocent Scoundrel/Talk to Jakarn |future
+talk Jakarn |q Innocent Scoundrel/Talk to Jakarn
 step
 goto 47.54,44.50
 'Unlock _Cell Door_ |q Innocent Scoundrel/Free Jakarn
 step
-goto 32.36,44.23 |q Innocent Scoundrel/Exit the Grave |future
+goto 32.36,44.23
+'Follow _Jakarn_ |q Innocent Scoundrel/Follow Jakarn
 step
-goto 32.45,21.26 |q Innocent Scoundrel/Exit the Grave |future
+goto 32.45,21.26 |q Innocent Scoundrel/Exit the Grave
 step
-goto 64.91,25.34 |q Innocent Scoundrel/Exit the Grave |future
+goto 64.91,25.34 |q Innocent Scoundrel/Exit the Grave
 step
-goto 36.11,55.99 |q Innocent Scoundrel/Exit the Grave |future
+goto 36.11,55.99 |q Innocent Scoundrel/Exit the Grave
+step
+goto 35.22,81.06
+'Exit _The Grave_ |q Innocent Scoundrel/Exit the Grave
 step
 goto 34.03,85.02
-talk Jakarn |q Innocent Scoundrel/Talk to Jakarn |future
+talk Jakarn |q Innocent Scoundrel/Talk to Jakarn
 step
 goto 67.13,71.04
 'Climb _Stros M'Kai_ |q Innocent Scoundrel/Use the Side Exit
@@ -14827,7 +14311,6 @@ goto 74.18,16.58 |q Innocent Scoundrel/Reach Goblin Mine
 step
 goto 73.47,14.78
 'Open _Goblin Mine_ |q Innocent Scoundrel/Reach Goblin Mine |future
-|tip Manually skip to the next step.
 step
 goto goblinminesstart_base 36.34,34.82 |q Innocent Scoundrel/Reach Upper Level of Mine |future
 step
@@ -14849,10 +14332,13 @@ goto 16.04,50.19
 step
 goto 49.00,73.52
 'Open _Stros M'Kai_ |q Innocent Scoundrel/Find Jakarn
-|tip Manually skip to the next step.
 step
-goto porthunding_base 38.03,8.24
-talk Moglurkgul |q Innocent Scoundrel/Talk to Moglurkgul |future
+goto porthunding_base 37.99,7.61
+|tip Drop down.
+'Find _Jakarn_ |q Innocent Scoundrel/Find Jakarn
+step
+goto 38.03,8.24
+talk Moglurkgul |q Innocent Scoundrel/Talk to Moglurkgul
 step
 goto 35.35,13.79
 'Take _Dwarven Part_ |q Sphere Assembly/.*Collect Dwarven Parts.* |count 2
@@ -14875,8 +14361,12 @@ goto strosmkai_base 41.56,40.91
 talk Dugroth
 accept Moment of Truth
 step
+goto 34.80,38.03
+|tip Follow Dugroth
+'Help _Dugroth Find His Sword_ |q Moment of Truth/Help Dugroth Find His Sword
+step
 goto 30.41,37.43
-'Take _Sword_ |q Moment of Truth/Recover Dugroth's Sword |future
+'Take _Sword_ |q Moment of Truth/Recover Dugroth's Sword
 step
 goto 34.36,38.57
 talk Dugroth |q Moment of Truth/Talk to Dugroth
@@ -14886,7 +14376,6 @@ kill Deathfang with Dugroth |q Moment of Truth/Kill Deathfang without Dugroth |f
 step
 goto 33.47,33.25
 'Take _Sword_ |q Moment of Truth/Talk to Dugroth
-|tip Manually skip to the next step.
 step
 goto 36.40,38.33
 talk Dugroth
@@ -14904,7 +14393,6 @@ goto 40.34,50.91
 step
 goto 42.46,51.65
 'Use _Skyshard_ |q Buried Secrets/Collect Secondary Focusing Crystal
-|tip Manually skip to the next step.
 step
 goto 39.16,45.81 |q Buried Secrets/Collect Secondary Focusing Crystal
 step
@@ -14922,9 +14410,11 @@ step
 goto 29.73,46.18
 talk Neramo |q Buried Secrets/Talk to Neramo at Entrance
 step
+goto 29.73,46.18
+'Observe _Neramo's Experiment_ |q Buried Secrets/Observe Neramo's Experiment
+step
 goto 29.01,45.80
-|tip Watch the dialogue.
-'Open _Bthzark_ |q Buried Secrets/Enter Bthzark |future
+'Open _Bthzark_ |q Buried Secrets/Enter Bthzark
 step
 goto bthzark_base 55.80,11.71
 talk Neramo |q Buried Secrets/Talk to Neramo
@@ -14949,18 +14439,15 @@ goto 49.34,85.80
 step
 goto 61.02,92.44
 'Open _Stros M'Kai_ |q Buried Secrets/Search for Dwemer Schematics
-|tip Manually skip to the next step.
 step
 goto strosmkai_base 29.66,65.66
 'Open _Bthzark Mine_ |q Buried Secrets/Search for Dwemer Schematics
-|tip Manually skip to the next step.
 step
 goto 27.10,66.47
 'Take _Dwemer Schematics_ |q Buried Secrets/Search for Dwemer Schematics
 step
 goto 29.82,66.37
 'Open _Stros M'Kai_ |q Buried Secrets/Talk to Neramo
-|tip Manually skip to the next step.
 step
 goto 31.54,64.37
 talk Neramo
@@ -14989,7 +14476,6 @@ goto 54.01,60.88
 step
 goto 54.14,80.76
 'Use _Skyshard_ |q The Broken Spearhead/Find Howler
-|tip Manually skip to the next step.
 step
 goto 54.17,80.20
 'Find _Howler_ |q The Broken Spearhead/Find Howler
@@ -15028,7 +14514,6 @@ goto 66.17,80.61
 'Search _Lockbox_ |q Like Moths to a Candle/Get Key to Storeroom
 step
 goto 65.39,84.07
-|tip Stay downstairs inside of the ship.
 talk Deregor |q Like Moths to a Candle/Save Deregor
 step
 goto 66.38,80.73
@@ -15052,7 +14537,6 @@ accept The Spearhead's Crew
 step
 'Open _Stros M'Kai_ Map
 'Travel to _Saintsport_ |q Sphere Assembly/.*Collect Dwarven Parts.* |count 4
-|tip Manually skip to the next step.
 step
 goto 43.58,90.18
 'Take _Dwarven Part_ |q Sphere Assembly/.*Collect Dwarven Parts.* |count 4
@@ -15070,7 +14554,6 @@ goto 58.52,68.77
 step
 'Open _Stros M'Kai_ Map
 'Travel to _Port Hunding_ |q Izad's Treasure/Find the Warrior
-|tip Manually skip to the next step.
 step
 goto 41.75,40.86
 'Find the _Warrior_ |q Izad's Treasure/Find the Warrior
@@ -15094,7 +14577,6 @@ step
 goto 43.80,81.27
 'Use _Saintsport_
 'Travel to _Port Hunding_ |q Sphere Assembly/Talk to Rulorn
-|tip Manually skip to the next step.
 step
 goto 49.84,48.69 |q Sphere Assembly/Talk to Rulorn
 step
@@ -15119,7 +14601,6 @@ turnin Tarnish the Crown
 step
 goto 66.93,68.17
 talk Irien |q Innocent Scoundrel/Meet Jakarn at the Inn
-|tip Manually skip to the next step.
 step
 goto 67.63,69.15
 'Open _Screaming Mermaid_ |q Innocent Scoundrel/Meet Jakarn at the Inn
@@ -15130,7 +14611,6 @@ turnin Innocent Scoundrel
 step
 goto 73.17,49.98
 'Open _Port Hunding_ |q The Spearhead's Crew/Enter Kaleen's Hideout After You Finish Recruiting
-|tip Manually skip to the next step.
 step
 goto porthunding_base 33.29,65.12
 talk Lambur
@@ -15153,22 +14633,21 @@ step
 goto 32.77,63.15
 talk Neramo |q Tip of the Spearhead/Obtain a Servant's Disguise
 'Tell him _I'll take it. Thanks Neramo._
-|tip Manually skip to the next step.
 step
 goto 33.59,63.28
 talk Jakarn |q Tip of the Spearhead/Obtain a Servant's Disguise
 'Tell him _Sounds great, Jakarn._
-|tip Manually skip to the next step.
 step
 goto 33.61,63.04
 talk Crafty Lerisa |q Tip of the Spearhead/Obtain a Servant's Disguise
 'Tell her _Thanks, Lerisa. I'd love your help._
-|tip Manually skip to the next step.
 step
-goto strosmkai_base 67.34,41.13 |q Tip of the Spearhead/Obtain a Servant's Disguise |tip Go outside.
+goto strosmkai_base 67.10,35.26
+|tip Go outside.
+'Obtain a _Servant's Disguise_ |q Tip of the Spearhead/Obtain a Servant's Disguise
 step
 goto 67.10,35.26
-talk Crafty Lerisa |q Tip of the Spearhead/Meet Lerisa and Get Disguise |future
+talk Crafty Lerisa |q Tip of the Spearhead/Meet Lerisa and Get Disguise
 step
 '_In your Inventory:_
 'Equip _Servant's Robes_ |q Tip of the Spearhead/Don Servant Disguise
@@ -15188,21 +14667,28 @@ step
 goto 67.35,30.62
 'Open _Headman Bhosek's Palace_ |q Tip of the Spearhead/Enter the Palace
 step
-goto 67.48,30.96
+goto 67.57,31.08
 |tip Go upstairs.
-'Use _Dwemer Device on Helthar_ |q Tip of the Spearhead/Disable Bhosek's Guard |future
+'Find _Bhosek's Lockbox_ |q Tip of the Spearhead/Find Bhosek's Lockbox
+step
+goto 67.48,30.96
+'Use _Dwemer Device on Helthar_ |q Tip of the Spearhead/Disable Bhosek's Guard
 step
 goto 67.38,30.89
 'Open _Bhosek's Lockbox_ |q Tip of the Spearhead/Collect Shipping Logs
 step
-goto porthunding_base 40.46,82.65 |q Tip of the Spearhead/Head to the Docks |tip Go outside.
+goto porthunding_base 40.46,82.65
+|tip Go outside.
+'Head to the _Docks_ |q Tip of the Spearhead/Head to the Docks
 step
 goto 40.17,84.14
-talk Captain Kaleen |q Tip of the Spearhead/Give Records to Kaleen |future
+talk Captain Kaleen |q Tip of the Spearhead/Give Records to Kaleen
 step
 goto 43.88,89.73
-|tip It will take a while for her to finally walk to this spot.
-talk Captain Kaleen |q Tip of the Spearhead/Talk to Captain Kaleen |future
+'Follow _Captain Kaleen_ |q Tip of the Spearhead/Follow Captain Kaleen
+step
+goto 43.88,89.73
+talk Captain Kaleen |q Tip of the Spearhead/Talk to Captain Kaleen
 step
 goto stonetoothfortress_base 80.03,61.34
 talk Captain Kaleen
@@ -15214,7 +14700,6 @@ loadingimage loadscreen_betnikh_01.dds
 description Nine generations ago, the island of Betony was conquered by the Stonetooth Orcs, who renamed it Betnikh. A proud, self-reliant people, the Orcs fiercely protect their new home from incursion by outsiders.
 step
 '_Save 2 Extra Skill Points as you Level_ |q The Bloodthorn Plot |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto stonetoothfortress_base 64.91,59.00
@@ -15250,7 +14735,7 @@ goto 44.98,45.12
 |tip She's downstairs.
 talk Hearth-Wife Sholg |q Daughter of Seamount/Talk to Sholg
 step
-goto 34.23,48.11 |q Daughter of Seamount/Advise Lokra |tip Go outside.
+goto 34.23,48.11 |q Daughter of Seamount/Advise Lokra
 step
 goto 71.75,63.72
 talk Lokra
@@ -15264,7 +14749,6 @@ goto 61.20,61.67
 step
 goto 61.84,60.50
 'Use _Skyshard_ |q Into the Hills/Reach Ayleid Site
-|tip Manually skip to the next step.
 step
 goto 52.82,69.85
 'Listen to the _Bloodthorn Leader_ |q Into the Hills/Listen to Bloodthorn Leader |future
@@ -15329,11 +14813,13 @@ goto 33.64,58.11 |q Unearthing the Past/Investigate Central Crypt
 step
 goto 36.93,59.47
 'Use _Skyshard_ |q Unearthing the Past/Investigate Central Crypt
-|tip Manually skip to the next step.
+step
+goto 37.06,61.05
+|tip Underground.
+'Investigate the _Central Crypt_ |q Unearthing the Past/Investigate Central Crypt
 step
 goto 37.26,61.29
-|tip Underground.
-talk Frederique Lynielle |q Unearthing the Past/Talk to Frederique Lynielle |future
+talk Frederique Lynielle |q Unearthing the Past/Talk to Frederique Lynielle
 step
 goto 37.21,61.34
 |tip It is on the ground.
@@ -15341,7 +14827,6 @@ goto 37.21,61.34
 step
 goto 36.87,61.18
 talk Crafty Lerisa |q Unearthing the Past/.*Gather Motes to Charge Staff.* |count 1
-|tip Manually skip to the next step.
 step
 goto 31.42,57.80
 kill Bloodthorn Necromancers.
@@ -15370,7 +14855,6 @@ talk King Renwic |q Unearthing the Past/Talk to King Renwic
 step
 goto 20.17,57.26
 'Activate _Vision of the Past_ |q Unearthing the Past/Enter Renwic's Vision |future
-|tip Manually skip to the next step.
 step
 goto ancientcarzogsdemise_base 17.48,51.38
 talk Hunt-Wife Othikha |q Unearthing the Past/Talk to Hunt-Wife Othikha |future
@@ -15395,10 +14879,11 @@ step
 goto 47.18,69.26
 'Open _Ancient Inner Sanctuary_ |q Unearthing the Past/Enter Ruin Interior
 step
+goto 47.14,53.10
+'Confront _King Renwic_ |q Unearthing the Past/Confront King Renwic
+step
 goto 47.03,52.29
-|tip Watch the dialogue.
-'Use _Portal to the Present_ |q Unearthing the Past/Return to the Present |future
-|tip Manually skip to the next step.
+'Use _Portal to the Present_ |q Unearthing the Past/Return to the Present
 step
 goto betnihk_base 20.19,57.07
 talk King Renwic
@@ -15417,7 +14902,6 @@ accept Tormented Souls
 step
 goto 40.79,27.26
 'Use _Skyshard_ |q Tormented Souls/Talk to Neramo
-|tip Manually skip to the next step.
 step
 goto 40.24,28.67
 talk Neramo |q Tormented Souls/Talk to Neramo
@@ -15434,14 +14918,14 @@ talk Warcaller Targoth |q Tormented Souls/Talk to Targoth's Ghost
 step
 goto 31.86,34.67
 'Open _Lower Chamber_ |q Tormented Souls/Reach the Lower Chamber
-|tip Manually skip to the next step.
 step
 goto 56.37,23.42 |q Tormented Souls/Reach the Lower Chamber
 step
-goto 71.27,23.32 |q Tormented Souls/Reach the Lower Chamber
+goto 78.53,48.86
+'Reach the _Lower Chamber_ |q Tormented Souls/Reach the Lower Chamber
 step
-goto 78.56,70.82
-kill Drusilla Nerva |q Tormented Souls/Defeat Drusilla Nerva |future
+goto 78.43,57.84
+kill Drusilla Nerva |q Tormented Souls/Defeat Drusilla Nerva
 step
 goto 77.96,73.63
 'Examine _Targoth's War Horn_ |q Tormented Souls/Take Targoth's War Horn
@@ -15454,7 +14938,6 @@ goto 21.27,77.66
 step
 goto 28.01,73.90
 'Open _Entry Hall_ |q Tormented Souls/Leave Moriseli
-|tip Manually skip to the next step.
 step
 goto 8.81,34.64
 'Open _Betnikh_ |q Tormented Souls/Leave Moriseli
@@ -15469,7 +14952,6 @@ talk Nicolene |q The Bloodthorn Plot/Talk to Nicolene
 step
 'Open _Betnikh_ Map
 'Travel to _Stonetooth_ |q The Bloodthorn Plot/Talk to Lambur
-|tip Manually skip to the next step.
 step
 goto stonetoothfortress_base 23.61,62.62
 talk Magula
@@ -15482,41 +14964,39 @@ accept Carzog's Demise
 step
 goto 43.89,15.67 |q Carzog's Demise/Investigate Ruins with Lambur
 step
+goto 56.66,15.78
+|tip Watch the dialogue
+'Follow _Lambur_ |q Carzog's Demise/Investigate Ruins with Lambur
+step
 goto betnihk_base 56.41,37.99
 |tip Watch the dialogue.
-talk Neramo |q Carzog's Demise/Talk to Neramo |future
+talk Neramo |q Carzog's Demise/Talk to Neramo
 step
 goto 58.53,36.22 |q Carzog's Demise/.*Activate Doorway Crystal.* |count 1
 step
 goto 58.67,32.21
 'Activate _Welkynd Stone_ |q Carzog's Demise/.*Activate Doorway Crystal.* |count 1
-|tip Manually skip to the next step.
 step
 goto 59.01,32.75
 talk Ayleid Spirit |q Carzog's Demise/.*Activate Doorway Crystal.* |count 1
-|tip Manually skip to the next step.
 step
 goto 66.06,28.03
 'Watch the _Spirit Activate the Doorway Crystal_  |q Carzog's Demise/.*Activate Doorway Crystal.* |count 1
 step
 goto 60.80,27.48
 'Activate _Welkynd Stone_ |q Carzog's Demise/.*Activate Doorway Crystal.* |count 2
-|tip Manually skip to the next step.
 step
 goto 61.42,27.70
 talk Ayleid Spirit |q Carzog's Demise/.*Activate Doorway Crystal.* |count 2
-|tip Manually skip to the next step.
 step
 goto 65.42,27.77
 'Watch the _Spirit Activate the Doorway Crystal_  |q Carzog's Demise/.*Activate Doorway Crystal.* |count 2
 step
 goto 64.01,32.58
 'Activate _Welkynd Stone_ |q Carzog's Demise/.*Activate Doorway Crystal.* |count 3
-|tip Manually skip to the next step.
 step
 goto 63.90,32.25
 talk Ayleid Spirit |q Carzog's Demise/.*Activate Doorway Crystal.* |count 3
-|tip Manually skip to the next step.
 step
 goto 65.42,27.77
 'Watch the _Spirit Activate the Doorway Crystal_ |q Carzog's Demise/.*Activate Doorway Crystal.* |count 3
@@ -15524,11 +15004,9 @@ step
 goto 66.71,27.63
 |tip Watch the dialogue
 'Open _Ayleid Sanctuary_ |q Carzog's Demise/Enter Ayleid Sanctuary |future
-|tip Manually skip to the next step.
 step
 goto carzogsdemise_base 62.27,56.40
 talk Lerisa |q Carzog's Demise/Reach the Inner Sanctuary |future
-|tip Manually skip to the next step.
 step
 goto 88.58,56.56 |q Carzog's Demise/Reach the Inner Sanctuary
 step
@@ -15538,14 +15016,14 @@ goto 74.19,41.55 |q Carzog's Demise/Reach the Inner Sanctuary
 step
 goto 61.78,47.43
 talk Master Kasan |q Carzog's Demise/Reach the Inner Sanctuary
-|tip Manually skip to the next step.
 step
 goto 60.15,46.49
 'Open _Western Sanctuary_ |q Carzog's Demise/Reach the Inner Sanctuary
-|tip Manually skip to the next step.
+step
+goto 34.48,46.97
+'Listen _Jakarn_ |q Carzog's Demise/Reach the Inner Sanctuary
 step
 goto 25.52,41.45
-|tip Wait for Jakarn.
 'Open _Carzog's Demise_ |q Carzog's Demise/Reach the Inner Sanctuary
 |tip Manually sksip to the next step.
 step
@@ -15564,10 +15042,9 @@ talk Neramo |q Carzog's Demise/Talk to Neramo
 step
 goto 46.94,45.40
 kill Vardan |q Carzog's Demise/Kill Vardan |future
-|tip Manually skip to the next step.
 step
 goto 47.07,51.18
-'Take _Ayleid Relic_ |q Carzog's Demise/Touch the Relic
+'Take _Ayleid Relic_ |q Carzog's Demise/Touch the Relic |future
 step
 goto 47.22,55.93
 |tip Watch the dialogue.
@@ -15581,7 +15058,6 @@ goto 47.12,52.15
 step
 'Open _Betnikh_ Map
 'Travel to _Stonetooth_ |q Carzog's Demise/Talk to Chief Tazgol
-|tip Manually skip to the next step.
 step
 goto stonetoothfortress_base 33.09,49.68 |q Carzog's Demise/Talk to Chief Tazgol
 step
@@ -15596,7 +15072,6 @@ goto 28.08,57.36 |q On to Glenumbra/Talk to Captain Kaleen
 step
 goto 79.75,60.49
 talk Captain Kaleen |q On to Glenumbra/Talk to Captain Kaleen |future
-|tip Manually skip to the next step.
 step
 goto daggerfall_base 64.56,80.30 |q On to Glenumbra/Talk to Sir Lanis Shaldon |future
 step
@@ -15610,13 +15085,10 @@ loadingimage loadscreen_glenumbra_01.dds
 description Glenumbra, the westernmost region of High Rock, contains the city-states of Daggerfall and Camlorn, the great cemetery of Cath Bedraud, and the wild areas of Hag Fen, Glenumbra Moors, and the forests of Daenia.
 step
 '_Save 2 extra skill points, don't spend them yet_ |q The Harborage/Find the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-'If your are level 10 or higher use _Cyrodiil Introduction Guide_ Healing spell and 30% gallop mount speed _Assault War/Alliance Skill Line._ |q Welcome to Cyrodiil |future
-'Click _Here_ for Cyrodiil Tutorial Guide |confirm |nextreload LEVELING\\Cyrodiil Tutorial
+'_If your are level 10 or higher use Cyrodiil Introduction guide_ and and complete it to gain a healing spell and 30% gallop mount speed through the Assault War/Alliance Skill Line. |q Welcome to Cyrodiil |future
 |tip If your not Level 10 once your are level it is recommended.
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 71.48,65.71
@@ -15628,7 +15100,6 @@ goto daggerfall_base 75.20,70.06
 step
 goto glenumbra_base 35.51,79.29
 'Open _The Harborage_ |q The Harborage/Find the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 61.98,27.31 |q The Harborage/Talk to the Prophet |future
@@ -15643,7 +15114,7 @@ goto 66.79,65.21
 |only Daggerfall Covenant
 step
 goto visionofthecompanions_base 39.21,55.56
-'Follow _The Prophet_ |q The Harborage/Follow the Prophet |future
+'Follow _The Prophet_ |q The Harborage/Follow the Prophet
 |only Daggerfall Covenant
 step
 goto 39.21,55.56
@@ -15684,7 +15155,6 @@ goto 66.94,29.96 |q Blood and the Crescent Moon |future
 step
 goto the_daggerfall_harborage 25.58,27.22
 'Open _Glenumbra_ |q Blood and the Crescent Moon |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 69.09,64.60 |q Blood and the Crescent Moon |future
@@ -15732,7 +15202,6 @@ turnin Nemarc's Invitation
 |only Daggerfall Covenant
 step
 'Learn _Persuasive Will_ Skill |q Blood and the Crescent Moon/Talk to Grenna gra-Kush
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 44.76,38.84
@@ -15752,7 +15221,6 @@ turnin Basile's Invitation
 |only Daggerfall Covenant
 step
 'Learn _Intimidating Presence_ Skill |q Blood and the Crescent Moon/Talk to Grenna gra-Kush
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 55.85,33.61
@@ -15776,9 +15244,13 @@ step
 goto 50.15,27.47
 talk Gregoire Lafont |q Swine Thief/Talk to Gregoire Lafont
 step
-goto 51.06,29.09
+goto 49.42,26.91
 |tip Go upstairs.
-talk Stephen Leveque |q Blood and the Crescent Moon/Confront Leveque |future
+'Find _Leveque_ |q Blood and the Crescent Moon/Find Leveque
+|tip You will be attacked.
+step
+goto 51.06,29.09
+talk Stephen Leveque |q Blood and the Crescent Moon/Confront Leveque
 step
 goto 51.25,28.83
 |tip In a room directly below Leveque.
@@ -15793,9 +15265,11 @@ goto 55.28,21.38
 |tip Go upstairs inside the building.
 'Examine _Verrik's Note_ |q Blood and the Crescent Moon/Find Clues About the Plot
 step
+goto 65.72,24.95
+'Find the _Northeast Alley_ |q Swine Thief/Find Northeast Alley
+step
 goto 68.31,24.52
-|tip Go outside.
-talk Glutton |q Swine Thief/Grab Glutton |future
+talk Glutton |q Swine Thief/Grab Glutton
 step
 goto 45.87,32.97
 |tip He walks around.
@@ -15830,7 +15304,6 @@ goto 42.21,42.89 |q Bloodthorn Assassins/Enter Daggerfall Castle
 step
 goto 33.54,48.63
 'Open _Daggerfall Castle_ |q Bloodthorn Assassins/Enter Daggerfall Castle |future
-|tip Manually skip to the next step.
 step
 goto 29.36,48.77
 |tip Watch the dialogue
@@ -15849,7 +15322,6 @@ goto 64.12,39.77 |q Red Rook Resources |future
 step
 goto 69.44,44.71
 'Use _Skyshard_ |q Red Rook Resources |future
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 34.34,75.40
 talk Merric at-Aswala |q Anchors from the Harbour/Find Merric and Aelif
@@ -15882,7 +15354,6 @@ goto 35.99,71.53
 step
 goto 34.78,72.60
 'Open _Ilessan Tower_ |q Red Rook Resources |future
-|tip Manually skip to the next step.
 step
 goto ilessantower_base 11.62,80.90 |q Red Rook Resources |future
 step
@@ -15894,12 +15365,10 @@ goto 69.48,79.95 |q Turning of the Trees |future
 step
 goto 84.12,31.21
 'Use _Skyshard_ |q Turning of the Trees |future
-|tip Manually skip to the next step.
 step
 goto 42.92,47.92
 |tip Drop down.
 kill Gaetane |q Turning of the Trees |future
-|tip Manually skip to the next step.
 step
 goto 22.91,46.80 |q Turning of the Trees |future
 step
@@ -15907,7 +15376,6 @@ goto 23.54,61.62 |q Turning of the Trees |future
 step
 goto 11.82,65.07
 'Climb _Glenumbra_ |q Turning of the Trees |future
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 37.86,75.97
 talk Bernard Redain
@@ -15922,17 +15390,14 @@ accept Ash and Reprieve
 step
 goto 42.69,76.07
 'Use _Deleyn's Mill Well_ |q Ash and Reprieve/.*Rescue the Villagers.* |count 1
-|tip Manually skip to the next step.
 step
 goto 43.29,72.09
 'Use _Wyress Torchbug_
 'Take _Essences of Aetherius_ |q Turning of the Trees/Collect the Essence of Aetherius for the Wyrd Ward
-|tip Manually skip to the next step.
 step
 goto 48.42,73.30
 'Use _Wyress Torchbug_
 'Take _Essences of Aetherius_ |q Turning of the Trees/Collect the Essence of Aetherius for the Wyrd Ward
-|tip Manually skip to the next step.
 step
 goto 48.36,74.34
 |tip Standing on a pile of logs.
@@ -16026,7 +15491,7 @@ step
 goto 48.75,67.75
 |tip All around this area.
 kill Red Rook enemies
-'Collect _Red Rook Keyring_ |q Farlivere's Gambit/Find a Red Rook Keyring
+'Find _Red Rook Keyring_ |q Farlivere's Gambit/Find a Red Rook Keyring
 'Take _Wolf's Woe_ |q Farlivere's Gambit/.*Collect Wolf's Woe.*
 step
 goto 50.87,66.87
@@ -16060,13 +15525,58 @@ goto 48.00,66.09 |q Disorganized Crime/Burn the Archery Platform
 step
 'Use _Hunting Horn_ |q Disorganized Crime/Sound the Hunting Horn
 step
-goto 51.68,62.29
-kill Daedra |q Anchors from the Harbour/Help Aelif Defeat Daedra |future
+goto 50.81,62.81
+'Find _Merric and Aelif_ |q Anchors from the Harbour/Find Merric and Aelif
 |only Daggerfall Covenant
 step
-goto 53.87,62.16
-talk Alexia Dencent
-accept Vital Inheritance
+goto 51.68,62.29
+'Help _Aelif Defeat Daedra_ |q Anchors from the Harbour/Help Aelif Defeat Daedra
+|only Daggerfall Covenant
+step
+goto 54.41,66.79
+'Find _Merric_ |q Anchors from the Harbour/Find Merric
+|only Daggerfall Covenant
+step
+goto 54.49,66.54
+talk Aelif |q Anchors from the Harbour/Speak with Aelif
+|only Daggerfall Covenant
+step
+goto 55.46,71.28
+'Find the _Island Tower_ |q Anchors from the Harbour/Find the Island Tower
+|only Daggerfall Covenant
+step
+goto 55.78,71.80
+talk Jofnir Iceblade |q Anchors from the Harbour/Speak with the Ghost
+|only Daggerfall Covenant
+step
+goto 56.53,72.34
+'Open _Dourstone Vault_ |q Anchors from the Harbour/Enter Doshia's Lair |future
+|only Daggerfall Covenant
+step
+goto dourstonevault_base 48.94,86.70
+kill Doshia |q Anchors from the Harbour/Defeat Doshia |future
+|only Daggerfall Covenant
+step
+goto 49.45,86.48
+talk Merric at-Aswala |q Anchors from the Harbour/Talk to Merric
+|only Daggerfall Covenant
+step
+goto 51.49,89.49
+'Take _Doshia's Journal_ |q Anchors from the Harbour/Retrieve Doshia's Journal
+|only Daggerfall Covenant
+step
+goto 48.51,9.30
+'Climb _Glenumbra_ |q Anchors from the Harbour/Report to Sees-All-Colors
+|only Daggerfall Covenant
+step
+goto glenumbra_base 56.11,72.99
+talk Guildmaster Sees-All-Colors
+turnin Anchors from the Harbour
+|only Daggerfall Covenant
+step
+'Open _Glenumbra_ Map
+'Travel to _Deleyn's Mill_ |q Seeking the Guardians |future
+|only Daggerfall Covenant
 step
 goto 58.78,61.59
 |tip Inside the building.
@@ -16087,45 +15597,8 @@ goto 53.91,62.14
 talk Alexia Dencent
 turnin Vital Inheritance
 step
-goto 56.20,65.22
-talk Aelif |q Anchors from the Harbour/Speak with Aelif |future
-|only Daggerfall Covenant
-step
-goto 55.78,71.80
-talk Jofnir Iceblade |q Anchors from the Harbour/Speak with the Ghost |future
-|only Daggerfall Covenant
-step
-goto 56.53,72.34
-'Open _Dourstone Vault_ |q Anchors from the Harbour/Enter Doshia's Lair |future
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
-step
-goto dourstonevault_base 48.94,86.70
-kill Doshia |q Anchors from the Harbour/Defeat Doshia |future
-|only Daggerfall Covenant
-step
-goto 49.45,86.48
-talk Merric at-Aswala |q Anchors from the Harbour/Talk to Merric
-|only Daggerfall Covenant
-step
-goto 51.49,89.49
-'Take _Doshia's Journal_ |q Anchors from the Harbour/Retrieve Doshia's Journal
-|only Daggerfall Covenant
-step
-goto 48.51,9.30
-'Climb _Glenumbra_ |q Anchors from the Harbour/Report to Sees-All-Colors
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
-step
-goto glenumbra_base 56.11,72.99
-talk Guildmaster Sees-All-Colors
-turnin Anchors from the Harbour
-|only Daggerfall Covenant
-step
 'Open _Glenumbra_ Map
-'Travel to _Deleyn's Mill_ |q Seeking the Guardians |future
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
+'Travel to _Deleyn's Mill_ |q Disorganized Crime/Talk to Captain Farlivere
 step
 goto 46.24,67.73
 talk Captain Farlivere
@@ -16227,7 +15700,6 @@ accept Reclaiming the Elements
 step
 goto 35.66,52.01
 'Open _East Hut Portal Cave_ |q Reclaiming the Elements/.*Open Portals.* |count 1
-|tip Manually skip to the next step.
 step
 goto east_hut_portal_cave_base 36.12,69.77 |q Reclaiming the Elements/.*Open Portals.* |count 1
 step
@@ -16238,11 +15710,9 @@ goto 36.12,69.77 |q Reclaiming the Elements/.*Open Portals.* |count 2
 step
 goto 34.91,11.02
 'Climb _East Hut_ |q Reclaiming the Elements/.*Open Portals.* |count 2
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 33.54,54.36
 'Open _South Hut Portal Cave_ |q Reclaiming the Elements/.*Open Portals.* |count 2
-|tip Manually skip to the next step.
 step
 goto south_hut_portal_cave_base 73.75,68.26 |q Reclaiming the Elements/.*Open Portals.* |count 2
 step
@@ -16251,29 +15721,24 @@ goto 68.26,27.85
 step
 goto 31.00,43.57
 'Climb _South Hut_ |q Reclaiming the Elements/.*Open Portals.* |count 3
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 31.50,52.49
 'Open _West Hut Portal Cave_ |q Reclaiming the Elements/.*Open Portals.* |count 3
-|tip Manually skip to the next step.
 step
 goto west_hut_portal_cave_base 26.32,68.50
 'Use _West Portal Stone_ |q Reclaiming the Elements/.*Open Portals.* |count 3
 step
 goto 82.26,41.13
 'Climb _West Hut_ |q Reclaiming the Elements/.*Open Portals.* |count 4
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 32.09,50.22
 'Open _North Hut Portal Cave_ |q Reclaiming the Elements/.*Open Portals.* |count 4
-|tip Manually skip to the next step.
 step
 goto north_hut_portal_cave_base 83.64,28.63
 'Use _North Portal Stone_ |q Reclaiming the Elements/.*Open Portals.* |count 4
 step
 goto 18.50,68.50
 'Climb _North Hut_ |q Reclaiming the Elements/Open a Portal for Wyress Gwen
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 33.83,52.58
 'Use _Wyress Gwen's Portal Stone_ |q Reclaiming the Elements/Open a Portal for Wyress Gwen
@@ -16305,7 +15770,6 @@ accept Purifying the Wyrd Tree
 step
 goto 33.63,52.36
 'Open _Heart of the Wyrd Tree_ |q Purifying the Wyrd Tree/Enter the Wyrd Tree |future
-|tip Manually skip to the next step.
 step
 goto 33.42,51.73
 kill Corruption of the Tree |q Purifying the Wyrd Tree/Save the Wyrd Tree |future
@@ -16320,7 +15784,6 @@ accept Werewolves to the North
 step
 'Open _Glenumbra_ Map
 'Travel to _Baelborne Rock_ |q Werewolves to the North/Talk to Chamberlain Weller
-|tip Manually skip to the next step.
 step
 goto 37.54,70.93
 talk Athel Baelborne
@@ -16350,7 +15813,6 @@ goto 28.24,65.11 |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
 step
 goto 27.23,67.81
 'Open _Silumm_ |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
-|tip Manually skip to the next step.
 step
 goto silumm_base 29.15,50.19 |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
 step
@@ -16360,7 +15822,6 @@ goto 14.99,22.02
 step
 goto 25.69,21.43
 'Use _Skyshard_ |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
-|tip Manually skip to the next step.
 step
 goto 58.72,25.91 |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
 step
@@ -16372,7 +15833,6 @@ goto 72.63,22.23 |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
 step
 goto 81.48,48.64
 kill Sincano |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
-|tip Manually skip to the next step.
 step
 goto 79.36,69.37
 'Take _Untold Legends_ |q Long Lost Lore/.*Retrieve the Tomes.* |count 3
@@ -16390,7 +15850,6 @@ goto 57.56,72.99
 step
 'Open _Glenumbra_ Map
 'Travel to _Daggerfall_ |q Legacy of Baelborne Rock/Find a Book About Spirit Summoning
-|tip Manually skip to the next step.
 step
 goto daggerfall_base 51.02,39.03
 'Open _Mages Guild_ |q Long Lost Lore/Return to the Mages Guild
@@ -16419,7 +15878,6 @@ talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 step
 goto 46.83,39.95
 'Use _Portal to Cheesemonger's Hollow_ |q Long Lost Lore/Enter the Portal to Sheogorath's Shrine |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto cheesemongershollow_base 13.29,62.58
@@ -16435,14 +15893,22 @@ goto cheesemongershollow_base 13.29,62.58
 talk Haskill |q Long Lost Lore/Talk to Haskill
 |only Daggerfall Covenant
 step
-goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow |future
+goto 13.80,67.68
+'Wait for _Haskill to Open the Door_ |q Long Lost Lore/Wait for Haskill to Open the Door
+|only Daggerfall Covenant
+step
+goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow
 |only Daggerfall Covenant
 step
 goto 28.24,75.45 |q Long Lost Lore/Explore the Hollow
 |only Daggerfall Covenant
 step
+goto 69.89,35.54
+'Explore _The Hollow_ |q Long Lost Lore/Explore the Hollow
+|only Daggerfall Covenant
+step
 goto 78.72,25.73
-kill Gutsripper |q Long Lost Lore/Kill Gutsripper |future
+kill Gutsripper |q Long Lost Lore/Kill Gutsripper
 |only Daggerfall Covenant
 step
 goto 79.59,25.44
@@ -16453,9 +15919,12 @@ goto 76.87,27.16
 talk Sheogorath |q Long Lost Lore/Talk to Sheogorath
 |only Daggerfall Covenant
 step
+goto 77.35,27.49
+'Observe _The Conversation_ |q Long Lost Lore/Observe the Conversation
+|only Daggerfall Covenant
+step
 goto 77.53,27.97
-|tip Watch the dialogue.
-talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor |future
+talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 |only Daggerfall Covenant
 step
 goto daggerfall_base 44.85,38.81
@@ -16490,7 +15959,6 @@ step
 goto 49.30,20.73
 'Use _Daggerfall_
 'Travel to _Baelborne Rock_ |q Legacy of Baelborne Rock/Tell Athel Baelborne to Leave
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 35.64,66.97
 'Tell _Athel Baelborne to Leave_ |q Legacy of Baelborne Rock/Tell Athel Baelborne to Leave
@@ -16502,12 +15970,10 @@ step
 goto 37.42,72.96
 'Use _Baelborne Rock_
 'Travel to _The Harborage_ |q Daughter of Giants/Go to the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.49,79.28
 'Open _The Harborage_ |q Daughter of Giants/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.89,65.07
@@ -16516,33 +15982,35 @@ talk The Prophet |q Daughter of Giants/Talk to the Prophet |future
 step
 goto 69.74,61.27
 'Use _Portal to Coldharbour_ |q Daughter of Giants/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto foundryofwoe_base 7.68,32.73
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn |future
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris |future
 |only Daggerfall Covenant
 step
 goto 9.68,43.50
 'Open _Cliffside Graveyard_ |q Daughter of Giants/Enter the Foundry
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto 14.03,48.54 |q Daughter of Giants/Enter the Foundry
+goto 14.03,48.54
+'Enter _The Foundry_ |q Daughter of Giants/Enter the Foundry
 |only Daggerfall Covenant
 step
 goto 20.40,55.40
 |tip Watch the dialogue.
-talk Gjalder |q Daughter of Giants/Settle Lyris's Regret |future
+talk Gjalder |q Daughter of Giants/Settle Lyris's Regret
 |only Daggerfall Covenant
 step
 goto 24.63,51.71
-'Open _Imperial Encampment_ |q Daughter of Giants/Advance into the Foundry |future
-|tip Manually skip to the next step.
+'Open _Imperial Encampment_ |q Daughter of Giants/Advance into the Foundry
+|only Daggerfall Covenant
+step
+goto 26.71,50.58
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
 |only Daggerfall Covenant
 step
 goto 29.79,48.33
-'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Greaves |future
+'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Greaves
 |only Daggerfall Covenant
 step
 goto 31.67,48.17
@@ -16551,61 +16019,59 @@ goto 31.67,48.17
 step
 goto 29.89,53.28
 'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Armor |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-'Next to you:
+goto 26.87,49.95
 talk Lyris Titanborn |q Daughter of Giants/Assuage Lyris's Solitude
 |only Daggerfall Covenant
 step
 goto 33.37,50.17
 'Open _Paths of Toil_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 36.03,61.61
 'Open _Clannfear Roost_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
+|only Daggerfall Covenant
+step
+goto 35.19,65.10
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
+|only Daggerfall Covenant
+step
+goto 36.61,67.19 |q Daughter of Giants/Resolve Lyris's Uncertainty
 |only Daggerfall Covenant
 step
 goto 39.68,69.44
 |tip Watch dialogue between Lyris Titanborn and Abnur Tharn.
-'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty |future
+'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty
 |only Daggerfall Covenant
 step
 goto 39.68,69.44
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris
 |only Daggerfall Covenant
 step
 goto 42.35,65.35
 'Go To the _Rock Wall_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 40.88,47.99
 'Open _Prison of Echoes_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto 41.34,44.51 |q Daughter of Giants/Advance into the Foundry
+goto 41.34,44.51
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
 |only Daggerfall Covenant
 step
 goto 46.72,42.03
 |tip Watch the dialogue.
-talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber |future
+talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber
 |only Daggerfall Covenant
 step
 goto 47.61,39.33
 'Use _Door Lever_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
-step
-goto 47.67,36.50 |q Daughter of Giants/Advance into the Foundry
 |only Daggerfall Covenant
 step
 goto 65.36,36.07
 'Open _Crucible of Terror_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 76.70,40.91
@@ -16614,31 +16080,30 @@ kill Manifestation of Terror |q Daughter of Giants/Vanquish Lyris's Terror |futu
 step
 goto 78.87,42.42
 'Use _Portal to the Harborage_ |q Daughter of Giants/Escape the Foundry of Woe |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto the_daggerfall_harborage 66.49,63.64
-|tip Watch the dialogue.
+goto the_daggerfall_harborage 67.49,63.17
+'Watch the _Exchange_ |q Daughter of Giants/Watch the Exchange |future
+|only Daggerfall Covenant
+step
+goto 66.49,63.64
 talk The Prophet
 turnin Daughter of Giants
 |only Daggerfall Covenant
 step
 'Open _Glenumbra_ Map
 'Travel to _Wyrd Tree_ |q The Dagger's Edge/Assist the Remly Brothers
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 37.42,72.96
 'Use _Baelborne Rock_
 'Travel to _Wyrd Tree_ |q The Dagger's Edge/Assist the Remly Brothers
-|tip Manually skip to the next step.
 |only not Daggerfall Covenant
 step
 goto 30.89,58.71 |q The Dagger's Edge/Assist Gelvin
 step
 goto 30.77,58.95
 talk Gelvin Feldrin |q The Dagger's Edge/Assist Gelvin
-|tip Manually skip to the next step.
 step
 goto 31.73,57.79
 'Take _Harpy Eggs_ |q The Dagger's Edge/Assist Gelvin
@@ -16649,7 +16114,6 @@ goto 28.02,59.86 |q The Dagger's Edge/Defeat the Harpy Matriarch, Foulwing
 step
 goto 26.69,60.98
 'Examine _Freshly Picked Bones_ |q The Dagger's Edge/Defeat the Harpy Matriarch, Foulwing
-|tip Manually skip to the next step.
 step
 goto 27.03,59.85
 |tip Up on the hill.
@@ -16657,11 +16121,9 @@ kill Foulwing |q The Dagger's Edge/Defeat the Harpy Matriarch, Foulwing
 step
 goto 27.39,62.76
 'Use _Skyshard_ |q The Dagger's Edge/Assist the Remly Brothers
-|tip Manually skip to the next step.
 step
 goto 27.91,62.93
 talk Balin Remly |q The Dagger's Edge/Assist the Remly Brothers
-|tip Manually skip to the next step.
 step
 goto 27.53,62.06
 |tip Don't kill them, just weaken them.
@@ -16687,7 +16149,6 @@ goto 24.16,60.06
 step
 goto 20.69,59.21
 talk Gelvin Feldrin |q The Dagger's Edge/Investigate the Fishing House
-|tip Manually skip to the next step.
 step
 goto 20.59,59.24
 'Examine _Suspicious Rug_
@@ -16763,13 +16224,11 @@ goto 32.21,34.21
 step
 goto 34.30,33.29
 'Open _Enduum_ |q The Hidden Treasure |future
-|tip Manually skip to the next step.
 step
 goto enduum_base 47.53,77.03 |q The Hidden Treasure |future
 step
 goto 40.65,86.14
 'Use _Skyshard_ |q The Hidden Treasure |future
-|tip Manually skip to the next step.
 step
 goto 69.06,78.43 |q The Hidden Treasure |future
 step
@@ -16783,11 +16242,9 @@ goto 70.15,32.90 |q The Hidden Treasure |future
 step
 goto 70.06,8.42
 kill Odilon |q The Hidden Treasure |future
-|tip Manually skip to the next step.
 step
 'Open _Glenumbra_ Map
 'Travel to _Wyrd Tree_ |q The Hidden Treasure |future
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 42.61,57.66
 'Examine _Varieties of Faith: The Bretons_ |lorebook Varieties of Faith: The Bretons/1/1/7
@@ -16809,7 +16266,6 @@ goto 42.28,54.30
 step
 goto 45.42,54.01
 'Use _Skyshard_ |q The Hidden Treasure/Make Offering to the Herald of Illumination
-|tip Manually skip to the next step.
 step
 goto 45.44,54.01
 'Examine _The Herald of Illumination_ |q The Hidden Treasure/Make Offering to the Herald of Illumination
@@ -16858,7 +16314,6 @@ turnin A Mysterious Curio
 step
 goto 89.32,50.99
 'Open _Dresan Keep_ |q The Hidden Treasure/Return to Richard Dusant
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 43.69,56.45
 'Return to _Richard Dusant_ |q The Hidden Treasure/Return to Richard Dusant
@@ -16875,6 +16330,9 @@ step
 goto 49.60,56.40
 'Take _General Gautier's Dispatch_ |q Pride of the Lion Guard/Find the General's Dispatch
 step
+goto 53.32,58.15
+'Return to _Aldcroft_ |q Pride of the Lion Guard/Return to Aldcroft
+step
 goto aldcroft_base 33.00,53.27
 talk Chamberlain Weller
 turnin Werewolves to the North
@@ -16884,7 +16342,6 @@ goto 26.84,32.73
 wayshrine Aldcroft
 step
 goto 40.88,35.81
-|tip Fighters Guild has to be at Rank 2 if not Grind Dolmen's until Rank 2
 talk Bera Moorsmith
 accept The Dangerous Past
 |only Daggerfall Covenant
@@ -16932,7 +16389,6 @@ accept Wolves in the Fold
 step
 goto 28.69,52.87
 talk Gloria Fausta |q Wolves in the Fold/Talk to Gloria Fausta |future
-|tip Manually skip to the next step.
 step
 goto 45.80,50.39
 'Use _Hircine's Amulet_ |q Wolves in the Fold/.*Reveal and Defeat Hidden Werewolves.*
@@ -16945,7 +16401,6 @@ accept Lineage of Tooth and Claw
 step
 goto 28.78,52.90
 talk Gloria Fausta |q Lineage of Tooth and Claw/Talk to Sergeant Armoil Viranes
-|tip Manually skip to the next step.
 step
 goto 47.90,28.94
 talk Sergeant Armoil Viranes |q Lineage of Tooth and Claw/Talk to Sergeant Armoil Viranes
@@ -16963,9 +16418,12 @@ step
 goto 61.62,51.14
 'Take the _Captured Werewolf to the Cave_ |q Lineage of Tooth and Claw/Take the Werewolf to the Cave
 step
+goto 66.70,51.08
+'Find _Gloria Fausta_ |q Lineage of Tooth and Claw/Find Gloria Fausta in the Cave
+step
 goto 66.76,51.08
 |tip Watch the dialogue
-talk Gloria Fausta |q Lineage of Tooth and Claw/Perform the Ritual with Gloria Fausta |future
+talk Gloria Fausta |q Lineage of Tooth and Claw/Perform the Ritual with Gloria Fausta
 step
 goto 66.81,51.07
 talk Gloria Fausta |q Lineage of Tooth and Claw/Talk to Gloria Fausta
@@ -16975,6 +16433,7 @@ goto 66.81,51.07
 step
 goto 66.89,51.05
 talk Gloria Fausta |q Lineage of Tooth and Claw/Talk to Gloria Fausta
+'Tell her _No, not this way. We need you alive. I'll handle the Duke._
 step
 goto 61.62,51.14 |lorebook The Illusion of Death/1/9/3
 step
@@ -16983,13 +16442,13 @@ goto 64.17,51.18
 step
 'Open _Glenumbra_ Map
 'Travel to _Aldcroft_ |q Lineage of Tooth and Claw/Talk to Duke Sebastien |future
-|tip Manually skip to the next step.
 step
 goto aldcroft_base 31.90,58.50
-|tip If you chose to kill Gloria Fausta he will be upstairs in the house behind you Duke's Temporary Command.
+|tip If you chose to kill Gloria Fausta he will be upstairs in the house.
 talk Duke Sebastien |q Lineage of Tooth and Claw/Talk to Duke Sebastien |future
 step
 goto 32.34,58.65
+|tip If you let Duke say goodbye follow him in and kill him.
 talk Gloria Fausta or Duke Sebastien
 turnin Lineage of Tooth and Claw
 accept The Glenumbra Moors
@@ -17006,27 +16465,24 @@ accept Ripple Effect
 step
 goto 48.22,49.49
 'Take _Ancient Blade_ |q Ripple Effect/Collect the Blades of the Alessian Generals
-|tip Manually skip to the next step.
 step
 goto 46.87,48.94
 'Take _Ancient Blade_ |q Ripple Effect/Collect the Blades of the Alessian Generals
-|tip Manually skip to the next step.
 step
 goto 45.64,48.07  |q Ripple Effect/Collect the Blades of the Alessian Generals
 step
 goto 45.88,48.50
 'Use _Skyshard_ |q Ripple Effect/Collect the Blades of the Alessian Generals
-|tip Manually skip to the next step.
 step
 goto 45.21,49.17
 'Take _Ancient Blade_ |q Ripple Effect/Collect the Blades of the Alessian Generals
 step
 goto 47.95,49.54 |q Ripple Effect/Bring Blades to Sarvith Yunlin
 step
+goto 52.22,48.53 |q Ripple Effect/Bring Blades to Sarvith Yunlin |tip Watch the dialogue
+step
 goto 52.20,48.52
-|tip Watch the dialogue
 talk Sarvith Yunlin |q Ripple Effect/Bring Blades to Sarvith Yunlin
-|tip Manually skip to the next step.
 step
 goto 52.21,48.94
 |tip Follow Sarvith Yunlin.
@@ -17041,15 +16497,12 @@ talk Conjurer Grahla |q Ripple Effect/Talk to Grahla
 step
 goto 50.70,49.46
 'Examine _Time Ripple_ |q Ripple Effect/.*Examine the Time Ripples.* |count 1
-|tip Manually skip to the next step.
 step
 goto 50.41,47.61
 'Examine _Time Ripple_ |q Ripple Effect/.*Examine the Time Ripples.* |count 2
-|tip Manually skip to the next step.
 step
 goto 48.48,48.89
 'Examine _Time Ripple_ |q Ripple Effect/.*Examine the Time Ripples.* |count 3
-|tip Manually skip to the next step.
 step
 goto 49.19,49.64
 'Examine _Time Ripple_ |q Ripple Effect/.*Examine the Time Ripples.* |count 4
@@ -17070,8 +16523,11 @@ step
 goto 46.89,48.95
 'Take _Glenumbria: Alessian Orders_ |q A Step Back in Time/Find Alessian Orders
 step
+goto 51.00,49.10
+'Go to the _Direnni Camp_ |q A Step Back in Time/Go to the Direnni Camp
+step
 goto 51.83,48.51
-talk Commander Parmion |q A Step Back in Time/Talk to Commander Parmion |future
+talk Commander Parmion |q A Step Back in Time/Talk to Commander Parmion
 step
 goto 52.22,48.60
 talk Alana Relin |q A Step Back in Time/Talk to Alana
@@ -17087,12 +16543,10 @@ step
 goto 52.19,50.36
 kill Alessian Shadow Scout
 kill Alessian enemies |q A Step Back in Time/Defeat the Alessian Shadow Scouts
-|tip Manually skip to the next step.
 step
 goto 49.43,51.18
 kill Alessian Shadow Scout
 kill Alessian enemies |q A Step Back in Time/Defeat the Alessian Shadow Scouts
-|tip Manually skip to the next step.
 step
 goto 50.47,47.66
 kill Alessian Shadow Scout
@@ -17116,23 +16570,21 @@ talk Alana Relin |q The Nameless Soldier/Find Alana In the Enemy Camp
 step
 goto 45.90,49.01
 'Open _Faolchu's Lair_ |q The Nameless Soldier/Use Fire to Defeat Faolchu
-|tip Manually skip to the next step.
 step
 goto 49.61,48.80 |q The Nameless Soldier/Use Fire to Defeat Faolchu
 step
 goto 50.31,49.09 |q The Nameless Soldier/Use Fire to Defeat Faolchu
 step
 goto 50.93,49.27
-|tip While fighting him, position yourself so that he runs through the fires on the ground.
+|tip While fighting him, position yourself so that he runs through the fires on the ground. This will change him from a werewolf to a human, making him much easier to kill.
 kill Alessian enemies
 kill Faolchu the Changeling |q The Nameless Soldier/Use Fire to Defeat Faolchu
 step
 goto 50.80,49.60
-'Use _Portal to the Present_ |q The Nameless Soldier/Return to the Present |future
-|tip Manually skip to the next step.
+'Use _Portal to the Present_ |q The Nameless Soldier/Return to the Present
 step
 goto 49.19,50.39
-talk Saravith Yunlin |q The Nameless Soldier/Talk to the Mages Guild |future
+talk Saravith Yunlin |q The Nameless Soldier/Talk to the Mages Guild
 step
 goto 51.52,48.96
 talk Alana Relin |q The Nameless Soldier/Talk to Grahla
@@ -17162,7 +16614,6 @@ goto 64.33,46.15
 step
 goto 67.61,44.24
 'Use _Skyshard_ |q Wicked Trade/Rescue Captives from the Tower
-|tip Manually skip to the next step.
 step
 goto 69.39,44.43
 |tip All around this area.
@@ -17180,7 +16631,6 @@ accept Wyrd and Coven
 step
 goto 69.80,53.01
 'Open _Mines of Khuras_ |q A Brush With Death |future
-|tip Manually skip to the next step.
 step
 goto minesofkhuras_base 61.95,69.81 |q A Brush With Death |future
 step
@@ -17193,7 +16643,6 @@ accept A Brush With Death
 step
 goto 44.84,68.07
 'Use _Skyshard_ |q A Brush With Death/Talk to Odette Vinielle
-|tip Manually skip to the next step.
 step
 goto 38.61,52.73 |q A Brush With Death/Talk to Odette Vinielle
 step
@@ -17205,7 +16654,6 @@ goto 23.20,27.34 |q A Brush With Death/Talk to Odette Vinielle
 step
 goto 32.15,23.62
 kill Lilou |q A Brush With Death/Talk to Odette Vinielle
-|tip Manually skip to the next step.
 step
 goto 32.49,36.90 |q A Brush With Death/Talk to Odette Vinielle
 step
@@ -17215,7 +16663,6 @@ goto 67.86,73.68 |q A Brush With Death/Talk to Odette Vinielle
 step
 goto 83.50,93.82
 'Open _Glenumbra_ |q A Brush With Death/Talk to Odette Vinielle
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 71.10,52.41 |q Wyrd and Coven/Talk to Sibellec
 step
@@ -17246,12 +16693,10 @@ wayshrine Burial Tombs
 step
 goto 78.19,30.92
 'Use _Skyshard_ |q Wyrd and Coven/Talk to Sibellec
-|tip Manually skip to the next step.
 step
 goto 75.36,30.09
 'Use _Burial Tombs_
 'Travel to _Hag Fen_ |q Wyrd and Coven/Talk to Sibellec
-|tip Manually skip to the next step.
 step
 goto 71.52,40.31
 talk Sibellec the Old
@@ -17260,7 +16705,6 @@ step
 goto 73.58,41.12
 'Use _Hag Fen_
 'Travel to _Aldcroft_ |q A Brush With Death/Talk to Odette Vinielle
-|tip Manually skip to the next step.
 step
 goto aldcroft_base 55.12,23.21 |q A Brush With Death/Talk to Odette Vinielle
 step
@@ -17281,40 +16725,34 @@ accept Rally Cry
 step
 goto 56.19,39.74
 'Open _Outer Palisade Gate_ |q Rally Cry/Help Shaza Reclaim the Siege Camp
-|tip Manually skip to the next step.
 step
 goto 55.87,39.42
-|tip Follow and Protect Shaza gra-Dasik
+|tip Follow and Protect her Shaza gra-Dasik
 talk Shaza gra-Dasik |q Rally Cry/Help Shaza Reclaim the Siege Camp
 step
 goto 52.70,40.59
 'Open _West Barricade Gate_ |q Rally Cry/Talk to General Mandin
-|tip Manually skip to the next step.
 step
 goto 52.40,39.50
 talk General Mandin |q Rally Cry/Talk to General Mandin
 step
 goto 52.20,39.24
 'Open _Outer Palisade Gate_ |q Rally Cry/Talk to General Gautier
-|tip Manually skip to the next step.
 step
 goto 54.45,37.41
 talk General Gautier |q Rally Cry/Talk to General Gautier
 step
 goto 52.86,34.84
 'Open _Watch Tower_ |q Rally Cry/Lock the Main Camlorn Gate
-|tip Manually skip to the next step.
 step
 goto 52.43,34.97
 'Open _Gate Control Chamber_ |q Rally Cry/Lock the Main Camlorn Gate
-|tip Manually skip to the next step.
 step
 goto 51.39,34.15
 'Use _Gate Control_ |q Rally Cry/Lock the Main Camlorn Gate
 step
 goto 52.05,34.50
 'Climb _Watch Tower_ |q Rally Cry/Talk to General Gautier
-|tip Manually skip to the next step.
 step
 goto 53.77,35.26
 talk General Gautier
@@ -17327,7 +16765,6 @@ accept Hidden in Flames
 step
 goto 53.19,36.19
 'Open _Camlorn Side Gate_ |q Hidden in Flames/.*Collect Werewolf Blood.* |count 1
-|tip Manually skip to the next step.
 step
 goto 51.28,35.64
 kill Werewolves
@@ -17349,7 +16786,6 @@ goto 51.28,33.78
 step
 goto 51.60,32.72
 'Use the _boxes to jump over the wall_ |q A Lingering Hope/Light the Candle in the Inn
-|tip Manually skip to the next step.
 step
 goto 51.99,32.92
 |tip Go upstairs inside the building.
@@ -17410,14 +16846,12 @@ goto 53.92,33.98
 step
 goto 51.99,30.94
 'Open _Camlorn Keep_ |q The Fall of Faolchu/Defeat Faolchu
-|tip Manually skip to the next step.
 step
 goto 51.62,29.93
 kill Faolchu the Reborn |q The Fall of Faolchu/Defeat Faolchu
 step
 goto glenumbracamlornkeep_base 51.97,30.94
 'Open _Camlorn_ |q The Fall of Faolchu/Talk to General Gautier
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 52.32,31.92
 talk General Gautier |q The Fall of Faolchu/Talk to General Gautier
@@ -17429,7 +16863,6 @@ accept Taking the Fight to the Enemy
 step
 goto 53.29,34.46
 'Open _Camlorn Gate_ |q The White Mask of Merien |future
-|tip Manually skip to the next step.
 step
 goto 54.05,36.60 |q The White Mask of Merien |future
 step
@@ -17458,19 +16891,15 @@ goto 43.31,31.43
 step
 goto 43.34,31.42
 'Search _Box of Glass Gems_ |q The White Mask of Merien/Cast Merien's White Mask
-|tip Manually skip to the next step.
 step
 goto 43.15,31.58
 'Search _Salve Cabinet_ |q The White Mask of Merien/Cast Merien's White Mask
-|tip Manually skip to the next step.
 step
 goto 42.93,31.56
 'Search _Box of Shrouding Ashes_ |q The White Mask of Merien/Cast Merien's White Mask
-|tip Manually skip to the next step.
 step
 goto 42.94,31.38
 'Search _Box of Candles_ |q The White Mask of Merien/Cast Merien's White Mask
-|tip Manually skip to the next step.
 step
 goto 43.18,31.35
 |tip Go upstairs.
@@ -17548,7 +16977,6 @@ goto 41.83,44.94
 talk Edgard the Innkeeper |q The Ghosts of Westtry/Talk to Edgard the Innkeeper
 step
 goto 42.71,45.18
-|tip All around this area.
 'Examine _Hawthorn Shrubs_ |q The Ghosts of Westtry/.*Collect Hawthorn Berries.*
 step
 goto 40.94,41.09
@@ -17576,7 +17004,6 @@ accept Memento Mori
 step
 goto 38.60,41.74
 'Use _Skyshard_ |q Memento Mori/Retrieve Rosalind's Sword
-|tip Manually skip to the next step.
 step
 goto 38.75,40.32
 |tip Inside the building.
@@ -17606,7 +17033,6 @@ turnin Memento Mori
 step
 'Open _Glenumbra_ Map
 'Travel to _Hag Fen_ |q Garments by Odei |future
-|tip Manually skip to the next step.
 step
 goto 59.89,39.70
 talk Odei Philippe
@@ -17620,6 +17046,9 @@ goto 61.46,35.17
 step
 goto 62.38,33.02
 'Take _Book of Patterns_ |q Garments by Odei/Collect Tailor's Book of Patterns
+step
+goto 62.63,32.36
+'Meet _Odei at the North End of the Pass_ |q Garments by Odei/Meet Odei at the North End of the Pass
 step
 goto 62.08,30.92
 talk Dame Veronica
@@ -17672,14 +17101,20 @@ goto 63.67,25.01
 'Examine _Frontier, Conquest_ |lorebook Frontier, Conquest/1/19/2
 step
 goto 60.59,24.93
-talk Blithe Croque |q The Lion Guard's Stand/Talk to Blithe Croque |future
+'Go to the _Redoubt_ |q The Lion Guard's Stand/Go to the Redoubt Wayshrine
+step
+goto 60.59,24.93
+talk Blithe Croque |q The Lion Guard's Stand/Talk to Blithe Croque
 step
 goto 56.60,25.81 |q The Lion Guard's Stand/Search Gabrielle Benele's Campsite
 step
 goto 55.21,27.74
 'Examine _Gabrielle Benele's Journal_ |q The Lion Guard's Stand/Search Gabrielle Benele's Campsite
 step
-goto 58.55,23.37 |q The Lion Guard's Stand/Talk to Gabrielle Benele |future
+goto 58.00,23.49
+'Find the _Crypt_ |q The Lion Guard's Stand/Find the Crypt
+step
+goto 58.55,23.37 |q The Lion Guard's Stand/Talk to Gabrielle Benele
 step
 goto 59.33,23.32
 talk Gabrielle Benele
@@ -17704,7 +17139,6 @@ step
 goto 54.93,19.05
 |tip Watch the Ritual.
 talk Gabrielle Benele |q Mastering the Talisman/Destroy the Daedric Entity |future
-|tip Manually skip to the next step.
 step
 goto 57.58,15.34
 |tip Place Revelation Pool
@@ -17715,7 +17149,6 @@ talk Gabrielle Benele |q Mastering the Talisman/Talk to Gabrielle Benele
 step
 goto 57.64,15.92
 'Use _Portal to the Lion Guard Redoubt_ |q Mastering the Talisman/Talk to Gabrielle Benele at the Redoubt
-|tip Manually skip to the next step.
 step
 goto 62.28,25.99
 talk Gabrielle Benele
@@ -17757,14 +17190,12 @@ step
 goto 67.88,32.82
 'Use _North Hag Fen_
 'Travel to _Lion Guard Redoubt_ |q Mists of Corruption/Find Knights in Cath Bedraud
-|tip Manually skip to the next step.
 step
 goto 60.52,18.48
 'Examine _Ayleid Inscriptions Translated_ |lorebook Ayleid Inscriptions Translated/1/19/1
 step
 goto 60.70,18.50
 'Open _Ebon Crypt_ |q Mists of Corruption/Find Knights in Cath Bedraud
-|tip Manually skip to the next step.
 step
 goto eboncrypt_base 33.72,45.24 |q Mists of Corruption/Find Knights in Cath Bedraud
 step
@@ -17815,7 +17246,6 @@ talk Gabrielle Benele
 step
 goto 69.52,19.07
 'Use _Skyshard_ |q Mists of Corruption/Talk to Gabrielle in the Crypts
-|tip Manually skip to the next step.
 step
 goto 67.05,18.18 |q Mists of Corruption/Talk to Gabrielle in the Crypts
 step
@@ -17826,7 +17256,6 @@ accept The Labyrinth
 step
 goto 66.51,17.65
 'Use _Portal to Cath Bedraud Crypts_ |q The Labyrinth/Find a Location to Use the Binding Stone
-|tip Manually skip to the next step.
 step
 goto cathbedraud_base 18.31,64.66 |q The Labyrinth/Find a Location to Use the Binding Stone
 step
@@ -17853,7 +17282,6 @@ goto 56.10,47.43
 step
 goto 51.25,50.66
 talk Sir Kalhot Nalskin |q The Labyrinth/Find the Remaining Knights
-|tip Manually skip to the next step.
 step
 goto 64.18,43.84 |q The Labyrinth/Find the Remaining Knights
 step
@@ -17864,7 +17292,6 @@ step
 goto 70.19,24.44
 kill Vorthag
 'Collect _Shard of the Lost_ |q Angof the Gravesinger/Collect the Shard of the Lost
-|tip Manually skip to the next step.
 step
 goto 69.85,16.98
 talk Sir Thomas Kinlin |q Angof the Gravesinger/Collect the Shard of the Lost
@@ -17872,7 +17299,6 @@ talk Sir Thomas Kinlin |q Angof the Gravesinger/Collect the Shard of the Lost
 step
 goto 70.86,16.26
 talk Sir Pierre Ginsen |q The Labyrinth/Find the Remaining Knights |future
-|tip Manually skip to the next step.
 step
 goto 63.98,51.07 |q The Labyrinth/Find Limren
 step
@@ -17890,14 +17316,12 @@ goto 62.73,84.20 |q Angof the Gravesinger/Enter Angof's Sanctum
 step
 goto 69.07,34.04
 'Open _Angof's Sanctum_ |q Angof the Gravesinger/Enter Angof's Sanctum |future
-|tip Manually skip to the next step.
 step
 goto cathbedraud_base 81.82,58.30
 kill Angof the Gravesinger |q Angof the Gravesinger/Kill Angof |future
 step
 goto 81.86,61.34
 'Use _Portal to the Lion Guard Redoubt_ |q Angof the Gravesinger/Talk to Gabrielle at the Redoubt
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 62.58,25.61
 talk Gabrielle Benele |q Angof the Gravesinger/Talk to Gabrielle at the Redoubt
@@ -17911,10 +17335,13 @@ goto 62.34,26.41
 talk Recruit Maelle
 accept A Dangerous Dream
 step
-goto 60.53,25.21
-'Use _Lion Guard Redoubt_
+|tip You need Fighters Guild Rank 5 to complete the entire Fighters Guild Questline might as well do it now rather than do each level individually later.
+'_Grind the 3 Domens in this zone till Fighters Guild Rank 5_ |q A Dangerous Dream/Find the Guard Captain
+|tip They look like saw blades on your map.
+|only Daggerfall Covenant
+step
+'Open _Glenumbra_ Map
 'Travel to _North Hag Fen_ |q A Dangerous Dream/Find the Guard Captain
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 69.49,26.12
@@ -17943,7 +17370,6 @@ accept The Jeweled Crown of Anton
 step
 goto 78.05,28.66
 'Open _Tomb of Lost Kings_ |q The Jeweled Crown of Anton/Enter the Tomb |future
-|tip Manually skip to the next step.
 step
 goto tomboflostkings_base 27.23,84.45
 talk Forgotten Seneschal |q The Jeweled Crown of Anton/Talk to the Forgotten Seneschal |future
@@ -17979,9 +17405,11 @@ step
 goto 60.58,44.33
 'Place _Sconce of Flames_ |q The Jeweled Crown of Anton/Place the Key of Flames
 step
+goto 61.88,42.40
+'Watch _What Happens_ |q The Jeweled Crown of Anton/Watch What Happens
+step
 goto 62.05,54.44
-|tip Watch the dialogue.
-talk Forgotten Seneschal |q The Jeweled Crown of Anton/Talk to the Forgotten Seneschal |future
+talk Forgotten Seneschal |q The Jeweled Crown of Anton/Talk to the Forgotten Seneschal
 step
 goto 62.98,55.43
 'Open _Vault of Lost Kings_ |q The Jeweled Crown of Anton/Enter the Vault
@@ -17993,15 +17421,13 @@ goto 62.48,67.87
 step
 goto 62.81,56.32
 'Open _Tomb of Lost Kings_ |q The Jeweled Crown of Anton/Escape the Tomb of Lost Kings
-|tip Manually skip to the next step.
 step
 goto 58.18,42.65 |q The Jeweled Crown of Anton/Escape the Tomb of Lost Kings
 step
 goto 44.89,55.87 |q The Jeweled Crown of Anton/Escape the Tomb of Lost Kings
 step
 goto 26.26,92.46
-'Open _Glenumbra_ |q The Jeweled Crown of Anton/Escape the Tomb of Lost Kings |future
-|tip Manually skip to the next step.
+'Open _Glenumbra_ |q The Jeweled Crown of Anton/Escape the Tomb of Lost Kings
 step
 goto glenumbra_base 78.50,29.62
 talk Lady Clarisse Laurent
@@ -18033,7 +17459,6 @@ step
 goto 76.10,13.57
 |tip Inside the tower.
 'Open _Cryptwatch Fort_ |q Fortune in Failure |future
-|tip Manually skip to the next step.
 step
 goto cryptwatchfort_base 41.81,17.85 |q Fortune in Failure |future
 step
@@ -18047,17 +17472,14 @@ goto 59.35,25.52 |q Fortune in Failure/Talk to Healer Alezan
 step
 goto 74.20,26.31
 'Use _Skyshard_ |q Fortune in Failure/Talk to Healer Alezan
-|tip Manually skip to the next step.
 step
 goto 67.84,57.99 |q Fortune in Failure/Talk to Healer Alezan
 step
 goto 46.00,80.25
 kill Valenwe |q Fortune in Failure/Talk to Healer Alezan
-|tip Manually skip to the next step.
 step
 'Open _Glenumbra_ Map
 'Travel to _Lion Guard Redoubt_ |q Fortune in Failure/Talk to Healer Alezan
-|tip Manually skip to the next step.
 step
 goto glenumbra_base 62.77,26.06
 talk Healer Alezan
@@ -18066,7 +17488,6 @@ step
 goto 60.53,25.20
 'Use _Lion Guard Redoubt_
 'Travel to _Crosswych_ |q Forgotten Ancestry/Honor the Winvale Scion
-|tip Manually skip to the next step.
 step
 goto 77.20,18.20
 |tip Kill Bloodthorn enemies all around this area and collect 4 Sacred Candles for the Forgotten Ancestry Quest.
@@ -18127,7 +17548,6 @@ step
 goto 75.33,30.06
 'Use _Burial Tombs_
 'Travel to _Crosswych_ |q Legitimate Interests/Talk to Tamien Sellan at the Crosswych Inn
-|tip Manually skip to the next step.
 step
 goto crosswych_base 39.16,65.23
 'Examine _Ancient Scrolls of the Dwemer, I-A_ |lorebook Ancient Scrolls of the Dwemer, I-A/1/12/1
@@ -18137,7 +17557,6 @@ goto 61.95,61.00
 talk Tamien Sellan |q Legitimate Interests/Talk to Tamien Sellan at the Crosswych Inn
 step
 goto 62.63,67.41
-|tip Go outside.
 talk Marent Ergend
 accept The End of Extortion
 step
@@ -18169,9 +17588,7 @@ turnin Legitimate Interests
 accept The Miners' Lament
 step
 goto 37.05,32.94
-|tip Go outside.
 'Open _Crosswych Mine_ |q The Miners' Lament/Rescue Len Belland
-|tip Manually skip to the next step.
 step
 goto crosswychmine_base 36.77,65.64 |q The Miners' Lament/Rescue Suriel the Smith
 step
@@ -18197,16 +17614,13 @@ step
 goto 73.82,49.13 |q The Miners' Lament/Kill Foreman Blaise
 step
 goto 84.40,45.24
-'Use _Cave-In Warning Bell_
-kill Foreman Blaise |q The Miners' Lament/Kill Foreman Blaise
+'Use _Cave-In Warning Bell_ |q The Miners' Lament/Kill Foreman Blaise
 step
 goto 84.28,36.47
 'Open _Crosswych_ |q The Miners' Lament/Meet Tamien Sellan at the Inn
-|tip Manually skip to the next step.
 step
 goto crosswych_base 37.62,32.52
 'Use _Skyshard_ |q The Miners' Lament/Meet Tamien Sellan at the Inn
-|tip Manually skip to the next step.
 step
 goto 44.41,46.92 |q The Miners' Lament/Meet Tamien Sellan at the Inn
 step
@@ -18236,11 +17650,9 @@ goto 9.57,34.19
 step
 goto 9.50,34.18
 'Use _Supernal Dreamers' Brazier_ |q A Dangerous Dream/Find a Way to Wake the Guard Captain
-|tip Manually skip to the next step.
 step
 goto 9.50,34.18
 'Repel the _Daedra Attack_ |q A Dangerous Dream/Find a Way to Wake the Guard Captain
-|tip Manually skip to the next step.
 step
 goto 9.58,34.05
 talk Captain Jerick |q A Dangerous Dream/Find a Way to Wake the Guard Captain
@@ -18254,7 +17666,6 @@ goto 14.62,33.74 |q A Dangerous Dream/Talk to Captain Jerick in Koeglin Village
 step
 goto 14.96,34.79
 'Use _Skyshard_ |q A Dangerous Dream/Talk to Captain Jerick in Koeglin Village
-|tip Manually skip to the next step.
 step
 goto koeglinvillage_base 45.77,29.18
 |tip Inside the building.
@@ -18290,7 +17701,6 @@ talk Captain Currod |q False Accusations/Talk to the Ship Captain
 step
 goto 40.75,72.95
 'Open _The Tava's Bounty_ |q False Accusations/Find The Tava's Bounty Ledger
-|tip Manually skip to the next step.
 step
 goto 40.56,61.92
 |tip Inside the ship.
@@ -18327,12 +17737,10 @@ step
 goto 72.50,42.65
 'Use _Koeglin Village_
 'Travel to _The Harborage_ in Glenumbra |q Chasing Shadows/Go to the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.49,79.27
 'Open _The Harborage_ |q Chasing Shadows/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.48,65.15
@@ -18341,7 +17749,6 @@ talk The Prophet |q Chasing Shadows/Talk to the Prophet |future
 step
 goto 25.65,26.61
 'Open _Glenumbra_ |q Chasing Shadows/Investigate Daggerfall
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 68.79,64.35 |q Chasing Shadows/Investigate Daggerfall
@@ -18362,7 +17769,6 @@ goto 50.90,28.16
 |tip Inside the building.
 talk Husniya |q Chasing Shadows/Investigate Daggerfall
 |tip Intimidate her.
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 55.26,54.65 |q Chasing Shadows/Investigate Daggerfall
@@ -18374,7 +17780,6 @@ goto 65.79,65.04
 step
 goto 65.11,65.99
 'Open _Abandoned Cellar_ |q Chasing Shadows/Enter the Cellar  |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto thewormsretreat_base 52.08,87.16
@@ -18388,8 +17793,7 @@ talk Abnur Tharn |q Chasing Shadows/Talk to Abnur Tharn
 |only Daggerfall Covenant
 step
 goto 27.17,17.31
-'Climb _Vulkhel Guard Lighthouse_ |q Chasing Shadows/Return to the Harborage
-|tip Manually skip to the next step.
+'Climb _Vachel's House_ |q Chasing Shadows/Return to the Harborage
 |only Daggerfall Covenant
 step
 goto daggerfall_base 68.79,64.35 |q Chasing Shadows/Return to the Harborage
@@ -18397,7 +17801,6 @@ goto daggerfall_base 68.79,64.35 |q Chasing Shadows/Return to the Harborage
 step
 goto glenumbra_base 35.49,79.27
 'Open _The Harborage_ |q Chasing Shadows/Return to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.92,65.18
@@ -18411,7 +17814,6 @@ turnin Chasing Shadows
 step
 'Open _Stormhaven_ Map
 'Travel to _Koeglin Village_ |q Army at the Gates |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto stormhaven_base 20.49,40.76
@@ -18426,13 +17828,8 @@ goto 20.96,36.83
 talk Brother Perry
 accept The Slumbering Farmer
 step
-goto 21.63,37.07
-|tip All around this area.
-kill Supernal and Dremora enemies
-'Collect _Dremora Head_ |q Can't Leave Without Her/Collect Dremora Head
-step
-goto 20.26,36.81
-talk Marlene Vanne |q Can't Leave Without Her/Show the Dremora Head to Marlene Vanne
+goto 24.62,35.06
+'Reunite _Marlene with Her Brother_ |q Can't Leave Without Her/Reunite Marlene with Her Brother
 step
 goto 24.47,35.13
 talk Phinis Vanne
@@ -18501,7 +17898,8 @@ goto 20.04,32.48
 'Use _Nurin House_ |q A Family Affair/Meet Ganise at Her House
 step
 goto 18.94,32.08
-kill Scamps and Clannfears |q A Family Affair/Find the House Key
+kill Scamps and Clannfears
+'Find _House Key_ |q A Family Affair/Find the House Key
 step
 goto 20.33,32.23
 |tip Inside the building.
@@ -18580,7 +17978,6 @@ step
 goto 74.61,62.56
 |tip Go outside.
 'Challenge _Alik'r Soldiers_ |q Two Sides to Every Coin/.*Challenge Alik'r Soldiers.* |future
-|tip Manually skip to the next step.
 step
 goto 83.25,64.97
 |tip Inside the building.
@@ -18638,14 +18035,17 @@ goto 21.98,21.05 |q Legacy of the Three |future
 step
 goto 22.01,20.19
 'Use _Skyshard_ |q Legacy of the Three |future
-|tip Manually skip to the next step.
 step
 goto 24.55,27.79
 'Open _Weather-Beaten Trunk_
 accept Legacy of the Three
 step
+goto 28.68,27.24
+|tip Inside the cave.
+'Find the _Windridge Caves_ |q Legacy of the Three/Find the Windridge Caves
+step
 goto windridgecave_base 47.81,85.06
-talk Sir Edain's Spirit |q Legacy of the Three/Talk to the Spirit of Sir Edain |future
+talk Sir Edain's Spirit |q Legacy of the Three/Talk to the Spirit of Sir Edain
 step
 goto 48.51,84.73
 'Use _Sir Edain's Sword_ |q Legacy of the Three/Take Sir Edain's Sword
@@ -18701,7 +18101,6 @@ step
 goto 30.79,32.32
 |tip Inside the tower.
 'Open _Portdun Watch_ |q Do as I Say |future
-|tip Manually skip to the next step.
 step
 goto portdunwatch_base 15.59,16.21 |q Do as I Say |future
 step
@@ -18710,11 +18109,9 @@ step
 goto 60.47,45.08
 kill Ariane
 kill Birakh-do |q Do as I Say |future
-|tip Manually skip to the next step.
 step
 goto 70.99,44.47
 'Use _Skyshard_ |q Do as I Say |future
-|tip Manually skip to the next step.
 step
 goto 46.16,30.11
 talk Remy Berard
@@ -18722,11 +18119,9 @@ accept Do as I Say
 step
 goto 40.42,30.70
 'Open _Portdun Watch_ |q False Knights/Talk to Sir Graham
-|tip Manually skip to the next step.
 step
 goto 37.63,15.85
 'Open _Stormhaven_ |q False Knights/Talk to Sir Graham
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 28.66,32.69
 talk Sir Graham
@@ -18753,33 +18148,28 @@ step
 goto 33.65,30.14
 |tip Inside the building.
 'Open _Great Hall Battlements_ |q Retaking Firebrand Keep/Blow the Great Hall Siege Horn
-|tip Manually skip to the next step.
 step
 goto 33.38,29.71
 'Use _Great Hall Siege Horn_ |q Retaking Firebrand Keep/Blow the Great Hall Siege Horn
 step
 goto 33.49,29.85
 'Open _Great Hall_ |q Retaking Firebrand Keep/Talk to Sir Edmund
-|tip Manually skip to the next step.
 step
 goto 32.76,29.86
 talk Sir Edmund |q Retaking Firebrand Keep/Talk to Sir Edmund
 step
 goto 37.69,34.96
-|tip Go outside.
 |tip Inside the building.
 kill Sir Croix |q Retaking Firebrand Keep/Kill Sir Croix
 step
 goto 37.83,33.57
 'Open _Garrison Tower_ |q Retaking Firebrand Keep/Blow Garrison Siege Horn
-|tip Manually skip to the next step.
 step
 goto 37.64,33.43
 'Use _Garrison Siege Horn_ |q Retaking Firebrand Keep/Blow Garrison Siege Horn
 step
 goto 37.62,33.32
 'Open _Garrison_ |q Retaking Firebrand Keep/Talk to Sir Edmund
-|tip Manually skip to the next step.
 step
 goto 38.03,34.37 |q Retaking Firebrand Keep/Talk to Sir Edmund
 step
@@ -18791,7 +18181,6 @@ step
 goto 33.77,29.90
 |tip Inside the building.
 'Open _Great Hall Infirmary_ |q Sir Hughes' Fate/Visit the Infirmary
-|tip Manually skip to the next step.
 step
 goto 33.06,29.59
 |tip She walks around.
@@ -18799,7 +18188,6 @@ talk Odette Jerick |q Sir Hughes' Fate/Talk to Odette |future
 step
 goto 32.98,29.75
 'Examine _Sir Hughes_ |q Sir Hughes' Fate/Examine Sir Hughes |future
-|tip Manually skip to the next step.
 step
 |tip Go upstairs.
 |tip Watch the dialogue
@@ -18814,7 +18202,6 @@ talk Sir Hughes |q Sir Hughes' Fate/Talk to Sir Hughes
 step
 |tip Go to the entry door.
 'Use _Infirmary_ |q Sir Hughes' Fate/Talk to Duke Nathaniel
-|tip Manually skip to the next step.
 step
 goto 33.24,29.81
 talk Duke Nathaniel |q Sir Hughes' Fate/Talk to Duke Nathaniel
@@ -18827,7 +18214,6 @@ accept Unanswered Questions
 step
 'Open _Stormhaven_ Map
 'Travel to _Koeglin Village_ |q Rozenn's Dream/Read the Dreamers' Scroll of Power
-|tip Manually skip to the next step.
 step
 goto 24.69,42.53 |q Rozenn's Dream/Read the Dreamers' Scroll of Power
 step
@@ -18842,7 +18228,6 @@ goto 22.58,45.77
 step
 goto 22.25,46.63
 'Use _Skyshard_ |q Rozenn's Dream/.*Light the Ritual Braziers.*
-|tip Manually skip to the next step.
 step
 goto 23.07,46.04
 'Use _Ritual Brazier_ |q Rozenn's Dream/.*Light the Ritual Braziers.* |count 3
@@ -18903,7 +18288,6 @@ step
 goto 13.66,57.56
 |tip On the ship deck.
 'Open _The Bloody Scupper_ |q Captive Crewmembers/Talk to Captain Marck
-|tip Manually skip to the next step.
 step
 goto 13.54,57.96
 'Examine _The Knightly Orders of High Rock_ |lorebook The Knightly Orders of High Rock/1/2/3
@@ -18939,7 +18323,6 @@ accept Divert and Deliver
 step
 goto 23.68,49.43
 'Open _Koeglin Mine_ |q Divert and Deliver/Collect Burning Log
-|tip Manually skip to the next step.
 step
 goto koeglinmine_base 63.13,66.98 |q Divert and Deliver/Collect Burning Log
 step
@@ -18951,23 +18334,19 @@ goto 48.63,17.54 |q Divert and Deliver/Collect Burning Log
 step
 goto 39.71,12.57
 'Use _Skyshard_ |q Divert and Deliver/Collect Burning Log
-|tip Manually skip to the next step.
 step
 goto 30.69,22.34 |q Divert and Deliver/Collect Burning Log
 step
 goto 45.15,34.00
 kill Girara |q Divert and Deliver/Collect Burning Log
-|tip Manually skip to the next step.
 step
 goto 48.73,44.17
 'Open _Koeglin Mine_ |q Divert and Deliver/Collect Burning Log
-|tip Manually skip to the next step.
 step
 goto 47.08,66.78 |q Divert and Deliver/Collect Burning Log
 step
 goto 22.47,90.17
 'Open _Stormhaven_ |q Divert and Deliver/Collect Burning Log
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 23.57,50.21 |lorebook Our Calling, Our Pledge/1/2/7
 step
@@ -18998,17 +18377,18 @@ goto 26.38,51.32
 step
 goto 28.52,51.82
 'Open _Steelheart Cave_ |q Divert and Deliver/Free Elvira's Crewmates
-|tip Manually skip to the next step.
 step
 goto 29.24,49.77
 'Unlock _Cage Door_ |q Divert and Deliver/Free Elvira's Crewmates
 step
 goto 28.73,51.87
 'Open _Steelheart Moorings_ |q Divert and Deliver/Return to Elvira
-|tip Manually skip to the next step.
 step
 goto 27.01,51.40
-'Use _Ghash_ |q Divert and Deliver/Talk to Ghash |future
+'Return to _Elvira_ |q Divert and Deliver/Return to Elvira
+step
+goto 27.01,51.40
+'Use _Ghash_ |q Divert and Deliver/Talk to Ghash
 step
 goto 27.73,55.78
 kill Ma'jhad
@@ -19027,7 +18407,6 @@ step
 goto 29.55,48.11
 'Use _Bonesnap Ruins_
 'Travel to _Koeglin Village_ |q Lighthouse Attack Plans/Talk to a Deputy in Koeglin Village
-|tip Manually skip to the next step.
 step
 goto koeglinvillage_base 43.87,53.17
 talk Deputy Luric
@@ -19040,9 +18419,8 @@ step
 goto 72.41,42.60
 'Use _Koeglin Village_
 'Travel to _Firebrand Keep_ |q Fire in the Fields |future
-|tip Manually skip to the next step.
 step
-goto stormhaven_base 40.44,41.20 |q Fire in the Fields |future
+goto stormhaven_base 41.50,42.40 |q Fire in the Fields |future
 step
 goto 41.72,41.38
 'Examine _Ancient Scrolls of the Dwemer VI_ |lorebook Ancient Scrolls of the Dwemer VI/1/12/5
@@ -19159,7 +18537,6 @@ accept Pursuing the Shard
 step
 goto 46.24,40.61
 'Open _Pariah Abbey Grounds_ |q Dreams to Nightmares/Find Brother Gerard
-|tip Manually skip to the next step.
 step
 goto 51.58,38.56
 talk Brother Gerard |q Dreams to Nightmares/Find Brother Gerard
@@ -19207,8 +18584,11 @@ goto 51.52,36.64
 step
 goto 52.86,33.65 |q The Gate to Quagmire/Lead the Cultist to the Cave
 step
+goto 54.73,32.03
+'Lead _Cultist to the Cave_ |q The Gate to Quagmire/Lead the Cultist to the Cave
+step
 goto 54.69,32.09
-talk Master Muzgu |q The Gate to Quagmire/Talk to Master Muzgu |future
+talk Master Muzgu |q The Gate to Quagmire/Talk to Master Muzgu
 step
 goto 54.89,32.02
 'Use _Daedric Portal_ |q The Gate to Quagmire/Use Daedric Circle to Sacrifice Cultist
@@ -19219,7 +18599,6 @@ kill Vaermina's Watcher |q The Gate to Quagmire/Use Portal to Quagmire and Slay 
 step
 goto 54.86,32.00
 'Use _Portal to Moonlit Maw_ |q The Gate to Quagmire/Talk to Master Muzgu
-|tip Manually skip to the next step.
 step
 goto 54.69,32.09
 talk Master Muzgu
@@ -19227,7 +18606,6 @@ turnin The Gate to Quagmire
 step
 'Open _Stormhaven_ Map
 'Travel to _Pariah Abbey_ |q Blood Revenge |future
-|tip Manually skip to the next step.
 step
 goto 52.26,43.97
 talk Watch Captain Rama
@@ -19284,7 +18662,6 @@ talk Nellic Sterone |q A Means to an End/Talk to Nellic Sterone
 step
 goto 45.76,42.99
 'Open _Pariah Catacombs_ |q A Means to an End |future
-|tip Manually skip to the next step.
 step
 goto pariahcatacombs_base 31.81,48.97 |q A Means to an End |future
 step
@@ -19298,21 +18675,17 @@ goto 71.95,44.22 |q A Means to an End/Return the Stonechewer Totem
 step
 goto 75.22,31.66
 'Use _Skyshard_ |q A Means to an End/Return the Stonechewer Totem
-|tip Manually skip to the next step.
 step
 goto 52.36,19.52 |q A Means to an End/Return the Stonechewer Totem
 step
 goto 31.49,22.51
 kill Uncle Bones |q A Means to an End/Return the Stonechewer Totem
-|tip Manually skip to the next step.
 step
 goto 30.18,35.25
 'Open _Pariah Catacombs_ |q A Means to an End/Return the Stonechewer Totem
-|tip Manually skip to the next step.
 step
 goto 7.42,43.24
 'Open _Stormhaven_ |q A Means to an End/Return the Stonechewer Totem
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 45.36,45.98 |q A Means to an End/Return the Stonechewer Totem
 step
@@ -19362,15 +18735,12 @@ talk Sergeant Stegine |q The Dreugh Threat/Talk to Sergeant Stegine
 step
 goto 26.73,19.22
 'Collect _Dreugh Egg_ |q The Dreugh Threat/Collect Dreugh Eggs
-|tip Manually skip to the next step.
 step
 goto 23.49,24.70
 'Collect _Dreugh Egg_ |q The Dreugh Threat/Collect Dreugh Eggs
-|tip Manually skip to the next step.
 step
 goto 16.62,25.07
 'Collect _Dreugh Egg_ |q The Dreugh Threat/Collect Dreugh Eggs
-|tip Manually skip to the next step.
 step
 goto 15.85,18.70
 'Collect _Dreugh Egg_ |q The Dreugh Threat/Collect Dreugh Eggs
@@ -19381,15 +18751,12 @@ step
 goto 45.59,56.54
 |tip As you walk, Destroy Trapped Dreughsiders.
 'Use _Dreugh Nest_ |q The Dreugh Threat/Place Dreugh Eggs in Nests
-|tip Manually skip to the next step.
 step
 goto 45.39,57.37
 'Use _Dreugh Nest_ |q The Dreugh Threat/Place Dreugh Eggs in Nests
-|tip Manually skip to the next step.
 step
 goto 44.31,57.26
 'Use _Dreugh Nest_ |q The Dreugh Threat/Place Dreugh Eggs in Nests
-|tip Manually skip to the next step.
 step
 goto 43.93,57.84
 'Use _Dreugh Nest_ |q The Dreugh Threat/Place Dreugh Eggs in Nests
@@ -19397,7 +18764,6 @@ step
 goto 43.60,57.97
 |tip All around this area.
 'Destroy _Trapped Dreughsiders_ |q They Dragged Him Away/Find Arcady Charnis
-|tip Manually skip to the next step.
 step
 goto 41.59,58.99 |q They Dragged Him Away/Find Arcady Charnis
 step
@@ -19448,7 +18814,6 @@ step
 goto 39.42,64.03
 |tip At the top of the tower.
 'Use _Skyshard_ |q Abominations from Beyond/.*Rescue Captives.* |count 3
-|tip Manually skip to the next step.
 step
 goto 38.33,62.52
 'Rescue _Thonine_ |q Abominations from Beyond/.*Rescue Captives.* |count 3
@@ -19463,13 +18828,11 @@ goto 38.35,65.60 |q Stolen Ashes |future
 step
 goto 38.88,65.33
 'Open _Farangel's Delve_ |q Stolen Ashes |future
-|tip Manually skip to the next step.
 step
 goto farangelsdelve_base 77.56,80.96 |q Stolen Ashes |future
 step
 goto 75.35,8.69
 'Use _Skyshard_ |q Stolen Ashes |future
-|tip Manually skip to the next step.
 step
 goto 43.06,42.84
 'Examine _Tomb Urn_
@@ -19477,11 +18840,9 @@ accept Stolen Ashes
 step
 goto 26.09,49.10
 kill Dimitri |q The Sower Reaps/Search Barracks House
-|tip Manually skip to the next step.
 step
 'Open _Stormhaven_ Map
 'Travel to _Pariah Abbey_ |q The Sower Reaps/Search Barracks House
-|tip Manually skip to the next step.
 step
 goto wayrest_base 23.58,9.59
 |tip Go upstairs inside the building.
@@ -19540,17 +18901,20 @@ turnin Do as I Say
 step
 goto 37.41,32.34
 |tip Inside the Fighters Guild.
-talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-All-Colors
+talk Guildmaster Sees-All-Colors
+accept The Dangerous Past
+|only Daggerfall Covenant
+step
+goto 37.16,32.38
+'Wait for _Guildmaster Sees-All-Colors_ |q The Dangerous Past/Wait for Guildmaster Sees-All-Colors
 |only Daggerfall Covenant
 step
 goto 36.70,32.70
 'Use _Portal to Mzeneldt_ |q The Dangerous Past/Enter the Portal |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 'Next to you:
 talk Guildmaster Sees-All-Colors |q The Dangerous Past/Explore Mzeneldt |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto mzendeldt_base 18.24,50.22 |q The Dangerous Past/Explore Mzeneldt
@@ -19563,26 +18927,26 @@ goto 18.15,26.67
 step
 goto 28.06,20.19
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 42.56,20.20
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 63.82,20.15
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 83.98,43.62
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
 |only Daggerfall Covenant
 step
+goto 83.75,47.41
+'Witness _Scene_ |q The Dangerous Past/Witness the Scene
+|only Daggerfall Covenant
+step
 goto 83.49,47.77
-|tip Watch the dialogue.
-'Examine _Valasha's Journal_ |lorebook Valasha's Journal/3/13/17
+'Read _Valasha's Journal_ |q The Dangerous Past/Examine Valasha's Journal
 |only Daggerfall Covenant
 step
 goto 83.24,47.02
@@ -19591,7 +18955,6 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 step
 goto 83.86,64.71
 'Open _Heavy Door_ |q The Dangerous Past/Search Mzeneldt
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 62.30,71.94
@@ -19599,22 +18962,19 @@ goto 62.30,71.94
 |only Daggerfall Covenant
 step
 goto 51.80,71.30
-'Examine _Endarre's Log_ |lorebook Endarre's Log/3/22/22
+'Read _Endarre's Log_ |lorebook Endarre's Log/3/22/22
 |only Daggerfall Covenant
 step
 goto 44.87,65.55
-|tip Collect 2 Red Crystals.
 kill Dwarven Spiders
 'Collect _Red Crystal_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto 44.80,65.69
+goto 44.87,65.55
 'Use _Crystal Stand_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto 44.74,71.38
+goto 44.74,71.65
 'Use _Crystal Stand_ |q The Dangerous Past/Find a Way Through the Doors
 |only Daggerfall Covenant
 step
@@ -19627,11 +18987,10 @@ goto 39.13,92.08
 step
 goto 37.06,62.85
 'Open _Heavy Door_ |q The Dangerous Past/Retrieve the Crystal and the Tome
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 37.34,48.42
-'Examine _Ostarand's Diary_ |lorebook Ostarand's Diary/3/4/23
+'Read _Ostarand's Diary_ |lorebook Ostarand's Diary/3/4/23
 |only Daggerfall Covenant
 step
 goto 37.34,48.42
@@ -19647,12 +19006,15 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 |only Daggerfall Covenant
 step
 goto 36.28,45.64
-talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade |future
+'Wait for _Sees-All-Colors_ |q The Dangerous Past/Wait for Sees-All-Colors
+|only Daggerfall Covenant
+step
+goto 36.28,45.64
+talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade
 |only Daggerfall Covenant
 step
 goto 37.04,45.50
 'Use _Portal to the Guildhall_ |q The Dangerous Past/Talk to Merric at-Aswala |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto wayrest_base 37.25,32.64
@@ -19661,7 +19023,6 @@ turnin The Dangerous Past
 |only Daggerfall Covenant
 step
 goto 40.50,28.98
-|tip Fighters Guild has to be at Rank 3 if not Grind Dolmen's until Rank 3
 talk Bera Moorsmith
 accept The Prismatic Core
 |only Daggerfall Covenant
@@ -19681,12 +19042,12 @@ talk Valaste |q Simply Misplaced/Talk to Valaste
 |only Daggerfall Covenant
 step
 goto 59.70,52.06
-talk Arch-Mage Shalidor |q Simply Misplaced/Talk to Shalidor
+talk Arch-Mage Shalidor
+'Wait for _Shalidor to Open the Portal_ |q Simply Misplaced/Wait for Shalidor to Open the Portal
 |only Daggerfall Covenant
 step
 goto 59.09,52.84
 'Use _Portal to the Shivering Isles_ |q Simply Misplaced/Enter Portal |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto gladeofthedivineshivering_base 50.15,56.46
@@ -19697,22 +19058,12 @@ goto 49.48,57.57
 'Enter _Portal to Vuldngrav_ |q Simply Misplaced/Enter the Portal
 |only Daggerfall Covenant
 step
-goto gladeofthedivinevuldngrav_base 49.54,70.34
-'Open _Vuldngrav Catacombs_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
-|only Daggerfall Covenant
-step
-goto 60.97,64.09
+goto gladeofthedivinevuldngrav_base 60.97,64.09
 'Search _Chest_ |q Simply Misplaced/Examine the Chest |future
 |only Daggerfall Covenant
 step
 goto 53.75,64.08
-kill Draugr |q Simply Misplaced/Defeat the Draugr
-|only Daggerfall Covenant
-step
-goto 49.34,58.87
-'Use _Gate_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
+'Defeat the _Draugr_ |q Simply Misplaced/Defeat the Draugr
 |only Daggerfall Covenant
 step
 goto 50.06,25.32
@@ -19756,31 +19107,25 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Daggerfall Covenant
 step
 goto 63.38,38.27
-kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
-|only Aldmeri Dominion
-step
-goto 63.38,38.27
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
-|only Aldmeri Dominion
+kill Rashomta the Spider
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
+|only Daggerfall Covenant
 step
 goto 51.14,45.94
 'Activate _Spider Seal_ |q Simply Misplaced/Activate the Spider Seal
-|only Aldmeri Dominion
+|only Daggerfall Covenant
 step
 goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
-|only Aldmeri Dominion
+|only Daggerfall Covenant
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
-|only Aldmeri Dominion
-step
-goto 30.23,46.39
-'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
-|only Aldmeri Dominion
+kill Sahdina the Scorpion
+'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
+|only Daggerfall Covenant
 step
 goto 44.05,47.80
 'Activate _Scorpion Seal_ |q Simply Misplaced/Activate Scorpion Seal
-|only Aldmeri Dominion
+|only Daggerfall Covenant
 step
 goto 46.25,39.10
 'Use _Key Ritual Orb_ |q Simply Misplaced/Use the Key Ritual Orb
@@ -19853,8 +19198,7 @@ step
 goto 47.20,37.52 |q A Gang of Thugs/Kill Ondre the Grinder
 step
 goto 75.64,80.14
-'Use _Signal Drum_
-kill Ondre the Grinder |q A Gang of Thugs/Kill Ondre the Grinder
+'Use _Signal Drum_ |q A Gang of Thugs/Kill Ondre the Grinder
 step
 goto 74.38,85.26 |q A Gang of Thugs/Talk to Guard Captain Etienne
 step
@@ -19930,7 +19274,6 @@ turnin A Woman Wronged
 step
 'Open _Stormhaven_ Map
 'Travel to _Wayrest_ |q The Debt Collector's Debts/Talk to Captain Albert Marck
-|tip Manually skip to the next step.
 step
 goto wayrest_base 47.78,14.26
 |tip Inside the building.
@@ -19968,10 +19311,11 @@ goto 43.39,14.51
 step
 goto 43.39,14.51
 'Use _Frodibert Fontbonne's Chest_ |q One Last Game/Find Donel Fontbonne and Give Him the Inheritance
+'Choose _This money belongs to Donel Fontbonne. I will try to find him._
 step
 goto 45.61,36.44
 |tip Go outside.
-talk Recruitment Officer Orgak or Keep it.
+talk Recruitment Officer Orgak
 turnin One Last Game
 step
 goto 46.36,37.78 |q Pursuing the Shard/Talk to a Gate Guard at At-Tura Estate
@@ -19979,7 +19323,6 @@ step
 goto 40.06,50.14
 'Use _Wayrest_
 'Travel to _Soulshriven_ |q Pursuing the Shard/Talk to a Gate Guard at At-Tura Estate
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 33.06,60.78
 talk Mercenary |q Pursuing the Shard/Talk to a Gate Guard at At-Tura Estate
@@ -20022,7 +19365,6 @@ accept Saving Hosni
 step
 goto 29.48,61.33
 'Use _At-Tura Estate_ |q Saving Hosni/Talk to Destane the Bard
-|tip Manually skip to the next step.
 step
 goto 31.91,58.66
 talk Destane the Bard |q Saving Hosni/Talk to Destane the Bard
@@ -20038,7 +19380,6 @@ step
 goto 31.55,61.12
 |tip Inside the courtyard.
 kill Omen of Blood |q Saving Hosni/Collect the Dream Shard to Free Hosni
-|tip Manually skip to the next step.
 step
 goto 31.58,61.24
 'Take _Dream Shard_ |q Saving Hosni/Collect the Dream Shard to Free Hosni
@@ -20053,7 +19394,6 @@ accept The Return of the Dream Shard
 step
 'Open _Stormhaven_ Map
 'Travel _Pariah Abbey_ |q The Return of the Dream Shard/Return the Dream Shard to Abbot Durak
-|tip Manually skip to the next step.
 step
 goto 44.69,40.28 |q The Return of the Dream Shard/Return the Dream Shard to Abbot Durak |tip Go through the gate.
 step
@@ -20071,12 +19411,10 @@ accept Another Omen
 step
 goto 46.26,40.63
 'Open _Pariah Abbey Grounds_ |q Another Omen/Talk to High King Emeric in Wayrest
-|tip Manually skip to the next step.
 step
 goto 49.27,41.05
 'Use _Pariah Abbey_
 'Travel to _Wayrest_ |q Another Omen/Talk to High King Emeric in Wayrest
-|tip Manually skip to the next step.
 step
 goto wayrest_base 45.83,46.42 |q Another Omen/Talk to High King Emeric in Wayrest
 step
@@ -20201,7 +19539,6 @@ goto 78.61,43.89 |q Next of Kin |future
 step
 goto 78.56,43.31
 'Open _Bearclaw Mine_ |q Next of Kin |future
-|tip Manually skip to the next step.
 step
 goto bearclawmine_base 66.45,50.98 |q Next of Kin |future
 step
@@ -20209,7 +19546,6 @@ goto 33.57,22.29 |q Next of Kin |future
 step
 goto 17.79,47.89
 'Use _Skyshard_ |q Next of Kin |future
-|tip Manually skip to the next step.
 step
 goto 32.77,48.61
 'Examine _Hubert_
@@ -20217,17 +19553,14 @@ accept Next of Kin
 step
 goto 28.61,62.91
 kill Octavia |q Ogre Teeth/.*Collect Ogre Teeth.*
-|tip Manually skip to the next step.
 step
 goto 43.15,57.99
 'Open _Bearclaw Mine_ |q Ogre Teeth/.*Collect Ogre Teeth.*
-|tip Manually skip to the next step.
 step
 goto 66.02,61.43 |q Ogre Teeth/.*Collect Ogre Teeth.*
 step
 goto 92.77,85.74
 'Open _Stormhaven_ |q Ogre Teeth/.*Collect Ogre Teeth.*
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 76.33,44.35 |q Ogre Teeth/.*Collect Ogre Teeth.*
 step
@@ -20238,7 +19571,6 @@ goto 77.48,41.23
 step
 goto 77.61,41.38
 'Use _Skyshard_ |q Ogre Teeth/.*Collect Ogre Teeth.*
-|tip Manually skip to the next step.
 step
 goto 76.57,41.76
 |tip All around this area.
@@ -20258,11 +19590,9 @@ goto 71.75,36.89
 step
 goto 70.91,34.27
 'Destroy _Support Column_ |q Ending the Ogre Threat/Destroy the Support Beams
-|tip Manually skip to the next step.
 step
 goto 70.33,34.16
 'Destroy _Support Column_ |q Ending the Ogre Threat/Destroy the Support Beams
-|tip Manually skip to the next step.
 step
 goto 70.02,33.94
 'Destroy _Support Column_ |q Ending the Ogre Threat/Destroy the Support Beams
@@ -20289,30 +19619,24 @@ accept Godrun's Dream
 step
 goto 74.15,48.34
 'Examine _General Godrun_ |q Godrun's Dream/Enter Godrun's Dream |future
-|tip Manually skip to the next step.
 step
 goto godrunsdream_base 20.65,29.76
 'Examine _Godrun's Orders_ |q Godrun's Dream/Find Godrun |future
-|tip Manually skip to the next step.
 step
 goto 24.52,31.00
 |tip Watch the dialogue.
 'Examine _Vaermina's Mirror_ |q Godrun's Dream/Follow Godrun through His Dream |future
-|tip Manually skip to the next step.
 step
 goto 81.49,20.65
 |tip Watch the dialogue.
 'Examine _Godrun's Rage_ |q Godrun's Dream/Follow Godrun through His Dream
-|tip Manually skip to the next step.
 step
 goto 80.64,19.49
 |tip Watch the dialogue.
 'Examine _Vaermina's Mirror_ |q Godrun's Dream/Continue to Follow Godrun through His Dream |future
-|tip Manually skip to the next step.
 step
 goto 50.41,56.42
 'Examine _Godrun's Bargain_ |q Godrun's Dream/Continue to Follow Godrun through His Dream
-|tip Manually skip to the next step.
 step
 goto 50.32,54.06
 |tip Watch the dialogue.
@@ -20327,7 +19651,6 @@ talk Statue of Vaermina |q Godrun's Dream/Talk to Vaermina's Statue
 step
 goto 49.55,46.80
 'Examine _Vaermina's Mirror_ |q Godrun's Dream/Escape Quagmire |future
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 74.30,48.35
 talk Abbot Durak
@@ -20403,17 +19726,14 @@ goto 64.00,39.10
 step
 goto 64.42,38.24
 'Use _Skyshard_ |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto 60.51,36.70
 'Open _Norvulk Ruins_ |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto norvulkruins_base 46.45,35.32 |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
 step
 goto 35.16,53.67
 'Use _Skyshard_ |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto 29.03,39.03 |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
 step
@@ -20423,7 +19743,6 @@ goto 19.60,76.37 |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
 step
 goto 59.11,68.19
 kill Nariam |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto 77.74,68.43 |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
 step
@@ -20431,11 +19750,9 @@ goto 73.59,43.39 |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
 step
 goto 58.19,40.81
 'Open _Norvulk Ruins_ |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto 84.64,15.44
 'Open _Stormhaven_ |q The Perfect Burial/.*Collect Fallen Blossoms.* |count 1
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 65.34,37.11
 'Use _Skygazer Peony_ |q The Perfect Burial/.*Collect Fallen Blossoms.*
@@ -20447,7 +19764,6 @@ talk Elin Gousse |q Gift from a Suitor/Find Sirion
 step
 'Open _Stormhaven_ Map
 'Travel to _Wind Keep_ |q Gift from a Suitor/Warn the Countess
-|tip Manually skip to the next step.
 step
 goto 69.03,40.65
 talk Countess Ilise Manteau |q Gift from a Suitor/Warn the Countess
@@ -20474,7 +19790,6 @@ step
 goto 70.11,41.25
 'Use _Wind Keep_
 'Travel to _Dro-Dara Plantation_ |q King Aphren's Sword |future
-|tip Manually skip to the next step.
 step
 goto 66.83,51.66
 talk Blaise Pamarc
@@ -20486,7 +19801,6 @@ goto 67.32,49.58 |q King Aphren's Sword/Recover the Pommel
 step
 goto 68.40,49.23
 'Use _Skyshard_ |q King Aphren's Sword/Recover the Pommel
-|tip Manually skip to the next step.
 step
 goto 69.94,49.27
 |tip Inside of the tower.
@@ -20505,7 +19819,6 @@ goto 65.60,50.68
 step
 goto 64.09,49.18
 'Open _Aphren's Tomb_ |q King Aphren's Sword/Enter Aphren's Tomb |future
-|tip Manually skip to the next step.
 step
 goto aphrenshold_base 59.86,60.12 |q King Aphren's Sword/Find the King's Crypt |future
 step
@@ -20535,7 +19848,6 @@ turnin King Aphren's Sword
 step
 'Open _Stormhaven_ Map
 'Travel to _Wind Keep_ |q Azura's Aid/.*Collect Glow Dust from Wisps.* |count 1
-|tip Manually skip to the next step.
 step
 goto stormhaven_base 72.25,47.86 |q Azura's Aid/.*Gather Azurite from the Hills.* |count 1
 step
@@ -20547,7 +19859,7 @@ kill Wisps
 'Collect _Glow Dust_ |q Azura's Aid/.*Collect Glow Dust from Wisps.*
 step
 goto 81.48,48.40
-wayshrine Weeping Giant 
+wayshrine Weeping Giant
 step
 goto 81.08,47.33
 talk Sister Tabakah
@@ -20564,7 +19876,6 @@ goto 81.04,41.66 |q Azura's Relics/Retrieve Nchylbar's Box
 step
 goto 82.46,42.34
 'Use _Skyshard_ |q Azura's Relics/Retrieve Nchylbar's Box
-|tip Manually skip to the next step.
 step
 goto 80.01,40.74
 'Search _Sack_ |q Azura's Relics/Retrieve Nchylbar's Box
@@ -20637,11 +19948,9 @@ goto 86.49,47.75 |q Azura's Aid/Talk to Abbot Durak
 step
 goto 86.71,46.38
 'Use _Skyshard_ |q Azura's Aid/Talk to Abbot Durak
-|tip Manually skip to the next step.
 step
 'Open _Stormhaven_ Map
 'Travel to _Wayrest_ |q Azura's Aid/Talk to Abbot Durak
-|tip Manually skip to the next step.
 step
 goto wayrest_base 42.99,46.38
 |tip Go upstairs inside the building.
@@ -20651,7 +19960,6 @@ accept Vaermina's Gambit
 step
 goto 43.08,46.43
 'Examine _High King Emeric_ |q Vaermina's Gambit/Enter High King Emeric's Dream  |future
-|tip Manually skip to the next step.
 step
 goto emericsdream_base 46.09,51.78
 talk High King Emeric |q Vaermina's Gambit/Find High King Emeric |future
@@ -20676,7 +19984,6 @@ kill Hosni at-Tura
 step
 goto 42.91,67.27
 'Open _Wayrest Castle_ |q Vaermina's Gambit/Enter High King Emeric's Palace |future
-|tip Manually skip to the next step.
 step
 goto 31.02,71.97
 kill Galthis |q Vaermina's Gambit/Kill the Night Terror |future
@@ -20692,11 +19999,9 @@ talk Statue of Vaermina |q Vaermina's Gambit/Talk to Vaermina
 step
 goto 61.36,75.14
 'Enter _Tamriel_ |q Vaermina's Gambit/Escape Quagmire
-|tip Manually skip to the next step.
 step
 goto 52.81,24.64
 'Enter _Tamriel_ |q Vaermina's Gambit/Escape Quagmire |future
-|tip Manually skip to the next step.
 step
 goto wayrest_base 42.27,44.71
 talk High King Emeric |q Vaermina's Gambit/Talk to High King Emeric |future
@@ -20716,12 +20021,10 @@ step
 goto 40.07,50.16
 'Use _Wayrest_
 'Travel to _The Harborage_ in Glenumbra |q Castle of the Worm/Go to the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.49,79.27
 'Open _The Harborage_ |q Castle of the Worm/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.75,64.93
@@ -20734,7 +20037,6 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 step
 goto 69.96,61.29
 'Use _Portal to Coldharbour_ |q Castle of the Worm/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto castleoftheworm1_base 44.32,76.82
@@ -20742,12 +20044,17 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
 |only Daggerfall Covenant
 step
 goto 45.03,75.02
-talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris
+|only Daggerfall Covenant
+step
+goto 55.67,45.06
+|tip Inside the building.
+'Find a _Way into the Castle_ |q Castle of the Worm/Find a Way into the Castle
 |only Daggerfall Covenant
 step
 goto 59.24,41.20
 kill Warden Cornexius
-talk Cadwell |q Castle of the Worm/Talk to Cadwell |future
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Daggerfall Covenant
 step
 goto 23.44,19.59
@@ -20755,7 +20062,7 @@ goto 23.44,19.59
 |only Daggerfall Covenant
 step
 goto castleoftheworm2_base 40.93,84.94
-talk Cadwell |q Castle of the Worm/Talk to Cadwell 
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Daggerfall Covenant
 step
 goto 36.35,62.27 |q Castle of the Worm/Follow Cadwell
@@ -20769,7 +20076,6 @@ goto 55.51,26.09 |q Castle of the Worm/Follow Cadwell
 step
 goto 55.51,26.09
 talk Cadwell |q Castle of the Worm/Enter the Keep |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 64.51,25.00
@@ -20814,14 +20120,20 @@ goto 66.77,41.98
 'Use _Ritual of Atronach Binding_ |q Castle of the Worm/Read from the Ritual Book
 |only Daggerfall Covenant
 step
+goto 63.47,42.82
+'Wait for the _Flesh Atronach_ |q Castle of the Worm/Wait for the Flesh Atronach
+|only Daggerfall Covenant
+step
 goto 59.67,37.34
-|tip Watch the dialogue.
-'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn |future
-|tip Manually skip to the next step.
+'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn
+|only Daggerfall Covenant
+step
+goto 37.31,50.36
+'Find _Abnur Tharn_ |q Castle of the Worm/Find Abnur Tharn
 |only Daggerfall Covenant
 step
 goto 33.13,51.23
-talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
+talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Daggerfall Covenant
 step
 goto 32.59,50.71
@@ -20833,17 +20145,24 @@ goto 34.72,50.89
 talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Daggerfall Covenant
 step
+goto 19.29,63.42
+'Flee _Tower Summit_ |q Castle of the Worm/Flee the Tower Summit
+|only Daggerfall Covenant
+step
 goto 19.10,63.88
-talk Cadwell |q Castle of the Worm/Talk to Cadwell |future
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Daggerfall Covenant
 step
 goto 11.57,66.59
 'Open _Path of the Scorned_ |q Castle of the Worm/Flee the Tower Summit
 |only Daggerfall Covenant
 step
+goto 14.13,75.24
+'Traverse _Path of the Scorned_ |q Castle of the Worm/Traverse the Path of the Scorned
+|only Daggerfall Covenant
+step
 goto 15.41,77.99
-'Use _Portal to the Harborage_ |q Castle of the Worm/Talk to Abnur Tharn |future
-|tip Manually skip to the next step.
+'Use _Portal to the Harborage_ |q Castle of the Worm/Return to the Harborage |future
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 68.09,61.24
@@ -20861,18 +20180,15 @@ turnin Castle of the Worm
 step
 'Open _Stormhaven_ Map
 'Travel _Alcaire Castle_ |q The Road to Rivenspire/Go to Rivenspire
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto wayrest_base 40.07,50.16
 'Use _Wayrest_
 'Travel to _Alcaire Castle_ |q The Road to Rivenspire/Go to Rivenspire
-|tip Manually skip to the next step.
 |only not Daggerfall Covenant
 step
 goto stormhaven_base 23.01,19.57
 'Open _Rivenspire_ |q The Road to Rivenspire/Go to Rivenspire
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 45.90,73.89
 talk Darien Gautier
@@ -20886,9 +20202,6 @@ step
 goto rivenspire_base 45.90,73.89
 talk Darien Gautier
 accept Shornhelm Divided
-step
-goto 46.62,72.45
-wayshrine Oldgate
 step
 goto 46.00,69.16
 talk Daribert Hurier
@@ -20996,11 +20309,9 @@ goto 47.45,63.74
 step
 goto 47.61,62.06
 'Examine _Healing Kit_ |q Under Siege/Find Heloise Menoit
-|tip Manually skip to the next step.
 step
 goto 48.28,60.72
 'Examine _Backpack_ |q Under Siege/Find Heloise Menoit
-|tip Manually skip to the next step.
 step
 goto 49.49,60.65
 'Examine _Healer Heloise's Notes_ |lorebook Healer Heloise's Notes/3/22/49
@@ -21045,17 +20356,13 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 step
 goto 76.38,64.40
 'Enter _Portal to Abagarlas_ |q The Prismatic Core/Enter Portal |future
-|tip Manually skip to the next step. 
 |only Daggerfall Covenant
 step
 goto abagarlas_base 51.20,11.08
-talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-All-Colors |future
+talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-All-Colors
 |only Daggerfall Covenant
 step
 goto 56.05,14.60 |q The Prismatic Core/Explore Abagarlas
-|only Daggerfall Covenant
-step
-goto 49.52,30.13 |q The Prismatic Core/Explore Abagarlas
 |only Daggerfall Covenant
 step
 goto 28.16,45.71 |q The Prismatic Core/Explore Abagarlas
@@ -21068,12 +20375,15 @@ step
 goto 38.86,63.11 |q The Prismatic Core/Explore Abagarlas
 |only Daggerfall Covenant
 step
+goto 39.11,70.49
+'Explore _Abagarlas_ |q The Prismatic Core/Explore Abagarlas
+|only Daggerfall Covenant
+step
 goto 39.06,74.40
-kill Queen Palolel |q The Prismatic Core/Kill Queen Palolel |future
+kill Queen Palolel |q The Prismatic Core/Kill Queen Palolel
 |only Daggerfall Covenant
 step
 goto 39.28,80.74
-|tip Watch the dialogue.
 'Destroy _Mortuum Vivicus_ |q The Prismatic Core/Destroy the Mortuum Vivicus
 |only Daggerfall Covenant
 step
@@ -21083,42 +20393,51 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 step
 goto 38.95,81.21
 'Enter _Portal to the Earth Forge_ |q The Prismatic Core/Go to The Earth Forge |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto theearthforge_base 69.88,63.48
 talk Merric at-Aswala |q The Prismatic Core/Talk to Merric |future
 |only Daggerfall Covenant
 step
-goto 73.72,41.68 |q The Prismatic Core/Follow Merric into the Earth Forge |tip Follow Merric at-Aswala
-|only Daggerfall Covenant
-step
-goto 70.70,24.43 |q The Prismatic Core/Follow Merric into the Earth Forge |tip Follow Merric at-Aswala
+goto 39.10,24.17
+'Follow _Merric into the Earth Forge_ |q The Prismatic Core/Follow Merric into the Earth Forge
 |only Daggerfall Covenant
 step
 goto 39.01,24.12
-talk Merric at-Aswala |q The Prismatic Core/Get Instructions from Merric |future
+talk Merric at-Aswala |q The Prismatic Core/Get Instructions from Merric
 |only Daggerfall Covenant
 step
-|tip Watch the dialogue.
+goto 37.63,24.31
 'Use _Forge Valve_
 'Use _Bellows_ twice |q The Prismatic Core/Stoke a Small Fire
 |only Daggerfall Covenant
 step
-|tip Watch the dialogue.
-'Use _Forge Valve_
-'Use _Coals_
-'Use _Bellows_ Three times |q The Prismatic Core/Stoke a Medium-Sized Fire |future
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
 |only Daggerfall Covenant
 step
-|tip Watch the dialogue.
+goto 37.63,24.31
+'Use _Forge Valve_
+'Use _Coals_
+'Use _Bellows_ Three times |q The Prismatic Core/Stoke a Medium-Sized Fire
+|only Daggerfall Covenant
+step
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
+|only Daggerfall Covenant
+step
+goto 37.63,24.31
 'Use _Forge Valve_ Three times
 'Use _Coals_
-'Use _Bellows_ Three Times |q The Prismatic Core/Stoke a Large Fire |future
+'Use _Bellows_ Three Times |q The Prismatic Core/Stoke a Large Fire
+|only Daggerfall Covenant
+step
+goto 37.63,24.31
+'Wait for _Merric_ |q The Prismatic Core/Wait for Merric
 |only Daggerfall Covenant
 step
 goto 39.35,24.47
-talk Merric at-Aswala |q The Prismatic Core/Talk to Merric |future
+talk Merric at-Aswala |q The Prismatic Core/Talk to Merric
 |only Daggerfall Covenant
 step
 goto 39.35,24.47
@@ -21132,10 +20451,13 @@ step
 goto 52.47,24.06 |q The Prismatic Core/Travel with Merric to Find Aelif
 |only Daggerfall Covenant
 step
+goto 73.67,44.11
+|tip Listen to conversation between Merric and Aelif
+'Travel with _Merric to Find Aelif_ |q The Prismatic Core/Travel with Merric to Find Aelif
+|only Daggerfall Covenant
+step
 goto 73.49,42.23
-|tip Watch the dialogue.
-talk Merric at-Aswala |q The Prismatic Core |future
-|tip Manually skip to the next step.
+talk Merric at-Aswala |q The Prismatic Core/Talk to Merric
 |only Daggerfall Covenant
 step
 goto shornhelm_base 76.53,65.33
@@ -21144,7 +20466,6 @@ turnin The Prismatic Core
 |only Daggerfall Covenant
 step
 goto 75.79,67.25
-|tip Fighters Guild has to be at Rank 4 if not Grind Dolmen's until Rank 4.
 |tip Go outside.
 talk Bera Moorsmith
 accept Proving the Deed
@@ -21172,7 +20493,6 @@ step
 goto 20.95,36.79
 |tip Inside the building.
 'Open _Barracks Prison Cells_ |q Shornhelm Divided/Weaken Montclair's Control
-|tip Manually skip to the next step.
 step
 goto 26.84,29.83
 'Examine _Orlozag's Chest_ |lorebook Letter to Reezal-Jul/3/14/69
@@ -21180,15 +20500,12 @@ step
 goto 27.34,28.22
 talk Skordo the Knife
 'Open _Cell_ |q Shornhelm Divided/Weaken Montclair's Control
-|tip Manually skip to the next step.
 step
 goto 21.15,37.03
 'Open _Barracks_ |q Shornhelm Divided/Weaken Montclair's Control
-|tip Manually skip to the next step.
 step
 goto 23.57,32.33
 'Open _Shornhelm_ |q Shornhelm Divided/Weaken Montclair's Control
-|tip Manually skip to the next step.
 step
 goto 41.22,22.14
 |tip Go upstairs inside the building.
@@ -21209,15 +20526,12 @@ step
 goto 41.02,45.90
 |tip Persuade her.
 talk Countess Eselde Tamrith |q Shornhelm Divided/Enter the Fevered Mews
-|tip Manually skip to the next step.
 step
 goto 29.10,52.84
 'Open _Abandoned Cistern_ |q Shornhelm Divided/Enter the Fevered Mews
-|tip Manually skip to the next step.
 step
 goto 46.96,17.25
 'Open _Fevered Mews_ |q Shornhelm Divided/Enter the Fevered Mews |future
-|tip Manually skip to the next step.
 step
 goto fevered_mews_base 46.74,58.37
 kill Montclair enemies
@@ -21236,7 +20550,6 @@ goto 70.55,37.08
 step
 '_Next to you:_
 talk Count Verandis Ravenwatch |q Shornhelm Divided/Confront Reezal-Jul
-|tip Manually skip to the next step.
 step
 goto 68.26,62.03 |q Shornhelm Divided/Confront Reezal-Jul
 step
@@ -21252,21 +20565,17 @@ talk Count Verandis Ravenwatch |q Shornhelm Divided/Close the Portal
 step
 goto 74.96,77.03
 talk Count Verandis Ravenwatch |q Shornhelm Divided/Meet High King Emeric at Shornhelm Castle |future
-|tip Manually skip to the next step.
 step
 goto 20.67,70.85
 'Open _Fevered Mews_ |q Shornhelm Divided/Meet High King Emeric at Shornhelm Castle |future
-|tip Manually skip to the next step.
 step
 goto fevered_mews_base 35.38,51.09 |q Shornhelm Divided/Meet High King Emeric at Shornhelm Castle
 step
 goto 12.93,71.71
 'Open _Shornhelm_ |q Shornhelm Divided/Meet High King Emeric at Shornhelm Castle
-|tip Manually skip to the next step.
 step
 goto shornhelm_base 53.90,28.89
 'Open _Shornhelm Castle_ |q Shornhelm Divided/Meet High King Emeric at Shornhelm Castle
-|tip Manually skip to the next step.
 step
 goto 59.29,21.11
 |tip Inside the building.
@@ -21285,12 +20594,10 @@ accept Circus of Cheerful Slaughter
 |only Daggerfall Covenant
 step
 goto 25.53,66.70
-'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Talk to Sheogorath |future
-|tip Manually skip to the next step.
+'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Read "Circus of Cheerful Slaughter"
 |only Daggerfall Covenant
 step
 goto circusofcheerfulslaughter_base 57.93,71.95
-|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Talk to Sheogorath |future
 |only Daggerfall Covenant
 step
@@ -21307,7 +20614,6 @@ kill the Ebonheart Pact Lead Roles |q Circus of Cheerful Slaughter/Kill Pact Lea
 |only Daggerfall Covenant
 step
 goto 51.54,29.92
-|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Find Sheogorath in Skyroot Hearth
 |only Daggerfall Covenant
 step
@@ -21316,8 +20622,7 @@ goto 45.89,27.90
 |only Daggerfall Covenant
 step
 goto 45.24,27.17
-|tip Watch the dialogue.
-kill the Aldmeri Dominion Actors |q Circus of Cheerful Slaughter/Kill Aldmeri Dominion Actors |future
+kill the Aldmeri Dominion Actors |q Circus of Cheerful Slaughter/Kill Aldmeri Dominion Actors
 |only Daggerfall Covenant
 step
 goto 45.83,29.85
@@ -21325,19 +20630,17 @@ kill Queen Ayrenn |q Circus of Cheerful Slaughter/Kill Queen Ayrenn
 |only Daggerfall Covenant
 step
 goto 26.07,60.23
+|tip Follow the path.
+|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Find Sheogorath in Daggerwaymore
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 22.87,65.45
-|tip Watch the dialogue.
 'Save _Vanus Galerion_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 28.99,60.03
-'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
+'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members
 |only Daggerfall Covenant
 step
 goto 28.32,67.71
@@ -21366,6 +20669,11 @@ talk Arch-Mage Shalidor
 accept Chateau of the Ravenous Rodent
 |only Daggerfall Covenant
 step
+goto 34.99,64.73
+talk Arch-Mage Shalidor
+accept Chateau of the Ravenous Rodent
+|only Daggerfall Covenant
+step
 goto 36.57,58.60 |q Children of Yokuda/Search for Captain Kaleen
 step
 goto 22.41,60.02 |q Children of Yokuda/Search for Captain Kaleen
@@ -21381,17 +20689,14 @@ talk Captain Gogbag gro-Yashna |q Children of Yokuda/Talk to Gate Captain
 step
 goto 27.30,58.59
 talk Nirine Geric |q Children of Yokuda/Ask About Kaleen in Shornhelm
-|tip Manually skip to the next step.
 step
 goto 53.25,71.15
 talk Louise Pendlesmith |q Children of Yokuda/Ask About Kaleen in Shornhelm
-|tip Manually skip to the next step.
 step
 goto 54.46,76.74 |q Children of Yokuda/Ask About Kaleen in Shornhelm
 step
 goto 61.42,80.44
 'Use _Skyshard_ |q Children of Yokuda/Ask About Kaleen in Shornhelm
-|tip Manually skip to the next step.
 step
 goto 54.46,76.74 |q Children of Yokuda/Ask About Kaleen in Shornhelm
 step
@@ -21413,7 +20718,6 @@ kill Abante
 step
 goto 71.96,63.31
 'Open _Hidden Basement_ |q Children of Yokuda/Rescue Captain Kaleen
-|tip Manually skip to the next step.
 step
 goto 74.19,63.41
 |tip Watch the dialogue.
@@ -21421,15 +20725,12 @@ talk Captain Kaleen |q Children of Yokuda/Rescue Captain Kaleen
 step
 goto 72.87,63.27
 'Open _Hidden Basement_ |q Children of Yokuda/Foil the Poison Plot
-|tip Manually skip to the next step.
 step
 goto 67.40,63.39
 'Climb _Abandoned House_ |q Children of Yokuda/Foil the Poison Plot
-|tip Manually skip to the next step.
 step
 goto 77.02,49.82
 'Open _Abandoned Cistern_ |q Children of Yokuda/Enter the Cistern |future
-|tip Manually skip to the next step.
 step
 goto 85.29,51.11
 'Use _Cistern Gate Switch_ |q Children of Yokuda/Lock East Cistern Gate |future
@@ -21439,7 +20740,6 @@ kill Naruk |q Children of Yokuda/Kill Naruk
 step
 goto 75.67,47.33
 'Use _Cistern Gate Switch_ |q Children of Yokuda/Lock West Cistern Gate |future
-|tip Manually skip to the next step.
 step
 goto 77.93,47.55
 'Destroy _Poison Barrel_ |q Children of Yokuda/.*Destroy Poison Barrels.* |count 1 |future
@@ -21452,7 +20752,6 @@ goto 82.62,50.66
 step
 goto 78.70,50.07
 'Climb _Shornhelm_ |q Children of Yokuda/Talk to Captain Kaleen
-|tip Manually skip to the next step.
 step
 goto 45.40,63.53
 |tip Inside Deadwolf Inn.
@@ -21486,21 +20785,18 @@ talk Mayor Gette |q The Blood-Cursed Town/Talk to the Mayor
 step
 goto 25.69,52.49
 talk Mayor Gette |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
-|tip Manually skip to the next step.
 step
 goto 24.59,52.79 |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
 step
 goto 24.66,51.02
 |tip Go upstairs inside the building.
 talk Jonne Surille |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
-|tip Manually skip to the next step.
 step
 goto 24.27,52.37 |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
 step
 goto 26.48,49.98
 |tip Inside the building.
 talk Mage Tharlas |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
-|tip Manually skip to the next step.
 step
 goto 27.10,51.23 |q The Blood-Cursed Town/.*Find the Spirits' Focus Items.* |count 1
 step
@@ -21514,13 +20810,11 @@ goto 29.98,49.82
 step
 goto 29.77,50.67
 'Use _Skyshard_ |q Friend of Trolls |future
-|tip Manually skip to the next step.
 step
 goto 33.21,51.24 |q Friend of Trolls |future
 step
 goto 35.62,48.98
 'Open _Crestshade Mine_ |q Friend of Trolls |future
-|tip Manually skip to the next step.
 step
 goto crestshademine_base 57.92,69.82 |q Friend of Trolls |future
 step
@@ -21530,7 +20824,6 @@ goto 47.11,31.70 |q Friend of Trolls |future
 step
 goto 52.30,44.49
 'Use _Skyshard_ |q Friend of Trolls |future
-|tip Manually skip to the next step.
 step
 goto 41.02,36.42
 'Examine _Troll Socialization Research Notes_
@@ -21538,11 +20831,9 @@ accept Friend of Trolls
 step
 goto 44.60,44.69
 kill Grimtooth |q Dream-Walk Into Darkness/Talk to Verandis at Ravenwatch Castle
-|tip Manually skip to the next step.
 step
 'Open _Rivenspire_ Map
 'Travel to _Crestshade_ |q Dream-Walk Into Darkness/Talk to Verandis at Ravenwatch Castle
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 29.29,46.00
 |tip Watch the dialogue.
@@ -21559,11 +20850,9 @@ step
 goto 28.59,45.83
 |tip Watch the dialogue.
 talk Baron Wylon Montclair |q Dream-Walk Into Darkness/Learn the Secret of the First Memory
-|tip Manually skip to the next step.
 step
 goto 28.15,45.62
 talk Baroness Leila Montclair |q Dream-Walk Into Darkness/Learn the Secret of the First Memory
-|tip Manually skip to the next step.
 step
 goto 29.03,46.07
 talk Reezal-Jul |q Dream-Walk Into Darkness/Learn the Secret of the First Memory
@@ -21574,16 +20863,13 @@ talk Count Verandis Ravenwatch |q Dream-Walk Into Darkness/Talk to Verandis Rave
 step
 goto 29.56,46.00
 talk Baroness Leila Montclair |q Dream-Walk Into Darkness/Learn the Secret of the Second Memory
-|tip Manually skip to the next step.
 step
 goto 29.16,45.70
 talk Baron Wylon Montclair |q Dream-Walk Into Darkness/Learn the Secret of the Second Memory
-|tip Manually skip to the next step.
 step
 goto 29.16,45.76
 |tip Go downstairs.
 talk Reezal-Jul |q Dream-Walk Into Darkness/Learn the Secret of the Second Memory
-|tip Manually skip to the next step.
 step
 goto 28.29,45.66
 'Examine _Translated Ayleid Texts_ |q Dream-Walk Into Darkness/Learn the Secret of the Second Memory
@@ -21593,11 +20879,9 @@ talk Count Verandis Ravenwatch |q Dream-Walk Into Darkness/Talk to Verandis Rave
 step
 goto doomcragshroudedpass_base 48.22,54.05
 'Listen to the _Montclairs_ |q Dream-Walk Into Darkness/Listen to the Montclairs |future
-|tip Manually skip to the next step.
 step
 goto 48.22,54.05
 'Open _Doomcrag Lower Tier_ |q Dream-Walk Into Darkness/Enter the Doomcrag |future
-|tip Manually skip to the next step.
 step
 goto 48.17,61.80
 kill Ancient Warriors |q Dream-Walk Into Darkness/Defeat the Ancient Warriors |future
@@ -21605,11 +20889,9 @@ step
 goto 48.42,79.36
 |tip Go up the ramp.
 'Open _Doomcrag Middle Tier_ |q Dream-Walk Into Darkness/Follow the Montclairs
-|tip Manually skip to the next step.
 step
 goto 52.47,81.34
 talk Baron Wylon Montclair |q Dream-Walk Into Darkness/Follow the Montclairs
-|tip Manually skip to the next step.
 step
 goto 47.21,63.13 |q Dream-Walk Into Darkness/Follow the Montclairs
 step
@@ -21619,7 +20901,6 @@ step
 goto 51.19,75.10
 |tip Go up the ramp.
 'Open _Doomcrag Upper Tier_ |q Dream-Walk Into Darkness/Follow the Montclairs
-|tip Manually skip to the next step.
 step
 goto 57.98,69.25 |q Dream-Walk Into Darkness/Follow the Montclairs
 step
@@ -21628,7 +20909,6 @@ goto 48.36,59.17
 step
 goto 48.48,58.94
 talk Baron Wylon Montclair |q Dream-Walk Into Darkness/Enter the Relic Chamber
-|tip Manually skip to the next step.
 step
 goto 47.44,60.57
 'Open _Relic Chamber_ |q Dream-Walk Into Darkness/Enter the Relic Chamber
@@ -21682,7 +20962,6 @@ goto 19.13,52.84
 step
 goto 19.79,53.35
 'Open _Crestshade_ |q The Blood-Cursed Town/Bury the Items
-|tip Manually skip to the next step.
 step
 goto 24.87,56.45
 'Dig _Grave_ |q The Blood-Cursed Town/Bury the Items
@@ -21711,17 +20990,15 @@ step
 goto 21.58,61.25
 |tip At the top of the tower.
 talk Jonah Marose |q The Blood-Splattered Shield/Talk to Jonah Marose
-step
+
 goto 25.96,64.58
 talk Countess Eselde Tamrith |q The Blood-Splattered Shield/Talk to Countess Tamrith |future
 step
 goto 25.37,64.54
 talk Abadi |q The Blood-Splattered Shield/Ask Guards About Captain Janeve
-|tip Manually skip to the next step.
 step
 goto 25.69,62.81
 talk Remic |q The Blood-Splattered Shield/Ask Guards About Captain Janeve
-|tip Manually skip to the next step.
 step
 goto 26.73,63.47
 talk Lieutenant Sgugh |q The Blood-Splattered Shield/Ask Guards About Captain Janeve
@@ -21737,15 +21014,12 @@ step
 goto 22.43,65.89
 talk Jonah Marose |q The Blood-Splattered Shield/Enter Shadowfate Cavern
 |tip Intimidate him.
-|tip Manually skip to the next step.
 step
 goto 22.67,65.87
 'Enter _Secret Tunnel_ |q The Blood-Splattered Shield/Enter Shadowfate Cavern
-|tip Manually skip to the next step.
 step
 goto 21.03,71.63
 'Open _Shadowfate Cavern_ |q The Blood-Splattered Shield/Enter Shadowfate Cavern |future
-|tip Manually skip to the next step.
 step
 goto shadowfatecavern_base 74.59,61.71 |q The Blood-Splattered Shield/Kill Reezal-Jul |future
 step
@@ -21756,7 +21030,6 @@ kill Reezal-Jul |q The Blood-Splattered Shield/Kill Reezal-Jul
 step
 goto 20.35,65.56
 'Open _Shadowfate Cavern_ |q The Blood-Splattered Shield/Find Captain Janeve
-|tip Manually skip to the next step.
 step
 goto 16.64,40.69
 |tip Watch the dialogue
@@ -21767,7 +21040,6 @@ talk Captain Janeve |q The Blood-Splattered Shield/Decide Captain Janeve's Fate
 step
 goto 18.90,35.09
 'Open _Rivenspire_ |q The Blood-Splattered Shield/Return to Darien Gautier
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 18.44,66.49
 'Examine _The Barrows of Westmark Moor_ |lorebook The Barrows of Westmark Moor/1/3/1
@@ -21912,7 +21184,6 @@ turnin In the Doghouse
 step
 'Open _Rivenspire_ Map
 'Travel to _Shornhelm_ |q A Traitor's Tale |future
-|tip Manually skip to the next step.
 step
 goto shornhelm_base 76.92,54.74
 |tip Inside the building.
@@ -21936,7 +21207,6 @@ goto 55.73,55.33
 step
 goto 53.27,52.56
 'Escort the _Scholar to the Central Tower_ |q A Traitor's Tale/Escort the Scholar to the Central Tower
-|tip Manually skip to the next step.
 step
 goto 53.27,52.55
 'Examine _Skull_ |q A Traitor's Tale/Examine the Skull
@@ -21997,7 +21267,6 @@ turnin A Traitor's Tale
 step
 'Open _Rivenspire_ Map
 'Travel to _Hoarfrost Downs_ |q The Wayward Son |future
-|tip Manually skip to the next step.
 step
 goto hoarfrost_base 46.67,54.55
 talk Captain Thayer
@@ -22008,24 +21277,20 @@ talk Martin Dathieu |q The Wayward Son/Talk to Martin Dathieu
 step
 goto 42.36,58.35
 talk Deputy Ascenge |q The Wayward Son/Convince Martin to Enlist
-|tip Manually skip to the next step.
 step
 goto 54.44,50.86
 talk Olivier Serene |q The Wayward Son/Convince Martin to Enlist
 |tip Intimidate him.
-|tip Manually skip to the next step.
 step
 goto 41.19,45.52 |q The Wayward Son/Convince Martin to Enlist
 step
 goto 47.93,35.03
 talk Aubrey Datheiu |q The Wayward Son/Convince Martin to Enlist
 |tip Persuade her.
-|tip Manually skip to the next step.
 step
 goto 49.61,37.29
 |tip Go upstairs.
 talk Serine Dathieu |q The Wayward Son/Convince Martin to Enlist
-|tip Manually skip to the next step.
 step
 goto 41.66,61.72
 |tip Go outside.
@@ -22116,13 +21381,11 @@ goto 67.08,60.92
 step
 goto 67.15,60.21
 'Open _Tribulation Crypt_ |q A Past Remembered |future
-|tip Manually skip to the next step.
 step
 goto tribulationcrypt_base 31.58,42.87 |q A Past Remembered |future
 step
 goto 33.38,77.36
 'Use _Skyshard_ |q A Past Remembered |future
-|tip Manually skip to the next step.
 step
 goto 89.51,68.42 |q A Past Remembered |future
 step
@@ -22130,7 +21393,6 @@ goto 72.59,44.48 |q A Past Remembered |future
 step
 goto 69.03,20.58
 kill Alameric Daillon |q A Past Remembered |future
-|tip Manually skip to the next step.
 step
 goto 29.97,19.28
 'Examine _Ancient Sword_
@@ -22138,11 +21400,9 @@ accept A Past Remembered
 step
 goto 30.62,35.04
 'Use _Lever_ |q A Past Remembered/Find a Stenric Descendant
-|tip Manually skip to the next step.
 step
 goto 7.23,43.02
 'Open _Rivenspire_ |q A Past Remembered/Find a Stenric Descendant
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 65.33,63.41 |q Crimes of the Past/Talk to Althen
 step
@@ -22204,7 +21464,6 @@ talk Gerard Althen |q Crimes of the Past/Talk to Althen
 step
 'Open _Rivenspire_ Map
 'Travel to _Hoarfrost Downs_ |q Crimes of the Past/Take Althen to the Ring of Daggers
-|tip Manually skip to the next step.
 step
 goto hoarfrost_base 36.59,60.54
 talk Marisette
@@ -22213,7 +21472,6 @@ step
 goto 28.03,49.55
 'Use _Hoarfrost Downs_
 'Travel to _Sanguine Barrows_ |q Hope Lost/Meet Adusa at the Barn
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 58.94,66.12
 'Meet _Adusa at the Barn_ |q Hope Lost/Meet Adusa at the Barn
@@ -22228,7 +21486,6 @@ step
 goto 56.36,66.29
 |tip Inside the building.
 talk Celeste |q Hope Lost/.*Rescue the Missing Townsfolk.* |count 1
-|tip Manually skip to the next step.
 step
 goto 55.81,64.30
 |tip Inside the building.
@@ -22237,11 +21494,9 @@ step
 goto 56.89,64.64
 |tip Go upstairs inside the building.
 talk Corwyn |q Hope Lost/.*Rescue the Missing Townsfolk.* |count 2
-|tip Manually skip to the next step.
 step
 goto 57.44,64.25
 talk Thibierry |q Hope Lost/.*Rescue the Missing Townsfolk.* |count 2
-|tip Manually skip to the next step.
 step
 goto 58.87,66.08
 |tip Inside the building.
@@ -22265,7 +21520,6 @@ goto hoarfrost_base 31.62,41.40 |q Archaic Relics |future
 step
 goto rivenspire_base 59.33,53.89
 'Use _Skyshard_ |q Archaic Relics |future
-|tip Manually skip to the next step.
 step
 goto 58.66,51.59
 talk Alvaren Garoutte
@@ -22294,12 +21548,10 @@ step
 goto 57.88,44.15
 |tip Behind the tower.
 'Use _Skyshard_ |q The Concealing Veil/Enter the Chambers Beneath the Ruins |future
-|tip Manually skip to the next step.
 step
 goto 58.54,43.77
 |tip Inside the crumbled tower.
 'Open _Lorkrata Ruins_ |q The Concealing Veil/Enter the Chambers Beneath the Ruins |future
-|tip Manually skip to the next step.
 step
 goto lorkrataruinsa_base 21.19,66.52
 talk Count Verandis Ravenwatch |q The Concealing Veil/Talk to Verandis Ravenwatch
@@ -22311,13 +21563,11 @@ goto lorkrataruinsb_base 41.32,44.43 |q The Concealing Veil/Explore the Ruins
 step
 goto 41.68,57.33
 'Examine _Tear_ |q The Concealing Veil/Explore the Ruins
-|tip Manually skip to the next step.
 step
 goto lorkrataruinsa_base 44.33,73.05 |q The Concealing Veil/Explore the Ruins
 step
 goto 55.04,82.99
 'Examine _Tear_ |q The Concealing Veil/Explore the Ruins
-|tip Manually skip to the next step.
 step
 goto lorkrataruinsb_base 67.28,46.69 |q The Concealing Veil/Explore the Ruins
 step
@@ -22332,11 +21582,9 @@ goto 52.26,49.68
 step
 goto lorkrataruinsa_base 67.28,34.43
 'Open _Relic Vault_ |q The Concealing Veil/Follow Verandis Ravenwatch |future
-|tip Manually skip to the next step.
 step
 goto 52.90,23.49
 'Open _Lorkrata Ruins_ |q The Concealing Veil/Follow Verandis Ravenwatch
-|tip Manually skip to the next step.
 step
 goto 27.06,23.95
 |tip Watch the dialogue.
@@ -22356,11 +21604,9 @@ step
 goto 66.98,44.65
 'Use _Fell's Run_
 'Travel to _Sanguine Barrows_ |q Archaic Relics/Find the Fingerbone of Saint Marben
-|tip Manually skip to the next step.
 step
 goto 62.43,63.63
 talk Edweg |q Archaic Relics/Find the Fingerbone of Saint Marben
-|tip Manually skip to the next step.
 step
 goto 68.70,62.30
 'Search _Ancient Grave_ |q Archaic Relics/Find the Fingerbone of Saint Marben
@@ -22368,7 +21614,6 @@ step
 goto 66.15,67.67
 'Use _Sanguine Barrows_
 'Travel to _Fell's Run_ |q A Change of Heart |future
-|tip Manually skip to the next step.
 step
 goto 69.39,46.93
 |tip He runs up to you.
@@ -22393,7 +21638,6 @@ step
 goto 70.13,50.17
 |tip Go downstairs inside the building.
 'Open _Edrald Undercroft_ |q A Change of Heart/Enter the Undercroft
-|tip Manually skip to the next step.
 step
 goto edraldundercroftdomed_base 14.68,38.15
 'Read _Krisandra Edrald's Journal, Vol. 2_ |lorebook Krisandra Edrald's Journal, Vol. 2/3/13/88
@@ -22415,12 +21659,10 @@ goto 54.33,46.74
 step
 goto edraldundercroft_base 33.14,24.54
 talk Arlie Edrald |q A Change of Heart/Rescue the Edrald Family
-|tip Manually skip to the next step.
 step
 goto 66.99,43.16
 'Rescue _Allan Edrald_
 talk Allan Edrald |q A Change of Heart/Rescue the Edrald Family
-|tip Manually skip to the next step.
 step
 goto 49.67,79.81
 'Rescue _Krisandra Edrald_
@@ -22434,7 +21676,6 @@ talk Federic Seychelle |q A Change of Heart/Talk to Federic Seychelle
 step
 goto 16.14,33.09
 'Climb _Edrald Manor_ |q A Change of Heart/Talk to Dulkhi
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 69.98,50.18
 |tip Go upstairs.
@@ -22451,11 +21692,9 @@ step
 goto 70.62,42.15
 |tip Watch the dialogue.
 talk Ghak gro-Urish |q Frightened Folk/Talk to Townsfolk to Investigate
-|tip Manually skip to the next step.
 step
 goto 68.66,41.08
 talk Mayor Orrard |q Frightened Folk/Talk to Townsfolk to Investigate
-|tip Manually skip to the next step.
 step
 goto 67.77,41.12
 |tip Inside the building.
@@ -22464,11 +21703,9 @@ step
 goto 71.52,40.28
 |tip Watch the dialogue.
 talk Lauravieve Mondorie |q Frightened Folk/Talk to Townsfolk to Investigate
-|tip Manually skip to the next step.
 step
 goto 72.12,38.22
 talk Gaspard Spletis |q Frightened Folk/Talk to Townsfolk to Investigate
-|tip Manually skip to the next step.
 step
 goto 73.15,38.75
 |tip Inside the building.
@@ -22481,11 +21718,9 @@ step
 goto 71.78,41.47
 |tip Go upstairs.
 talk Dran the Trickster |q Frightened Folk/Distract Bailiff Sagabar
-|tip Manually skip to the next step.
 step
 goto 71.72,41.29
 talk Georgia Matine |q Frightened Folk/Distract Bailiff Sagabar
-|tip Manually skip to the next step.
 step
 goto 71.19,41.38
 talk Bailiff Sagabar
@@ -22535,18 +21770,15 @@ step
 goto 67.02,44.69
 'Use _Fell's Run_
 'Travel to _Tamrith Camp_ |q Archaic Relics/Find Saint Ellenica's Prayer Book
-|tip Manually skip to the next step.
 step
 goto 19.13,61.23 |q Archaic Relics/Find Saint Ellenica's Prayer Book
 step
 goto 15.52,56.75
 'Use _Skyshard_ |q Archaic Relics/Find Saint Ellenica's Prayer Book
-|tip Manually skip to the next step.
 step
 goto 14.53,59.23
 |tip Inside the building.
 'Open _Flyleaf Catacombs_ |q Archaic Relics/Find Saint Ellenica's Prayer Book
-|tip Manually skip to the next step.
 step
 goto flyleafcatacombs_base 26.27,72.63
 'Take _Matthiaume's Journal_ |lorebook Matthiaume's Journal/3/13/79
@@ -22557,14 +21789,12 @@ goto 58.64,47.40 |q Archaic Relics/Find Saint Ellenica's Prayer Book
 step
 goto 61.14,35.36
 'Use _Skyshard_ |q Archaic Relics/Find Saint Ellenica's Prayer Book
-|tip Manually skip to the next step.
 step
 goto 73.57,26.12
 'Search _Ancient Grave_ |q Archaic Relics/Find Saint Ellenica's Prayer Book
 step
 goto 66.83,19.03
 kill Miremonwe Spellslinger |q Fadeel's Freedom |future
-|tip Manually skip to the next step.
 step
 goto 31.66,19.49
 'Examine _Handre's Last Will_
@@ -22575,7 +21805,6 @@ goto 31.66,19.49
 step
 'Open _Rivenspire_ Map
 'Travel to _Hoarfrost Downs_ |q Fadeel's Freedom/Find Master Ozalan in Hoarfrost Downs
-|tip Manually skip to the next step.
 step
 goto hoarfrost_base 54.01,53.90
 'Find _Master Ozalan in Hoarfrost Downs_ |q Fadeel's Freedom/Find Master Ozalan in Hoarfrost Downs
@@ -22595,7 +21824,6 @@ accept The Price of Longevity
 step
 goto 63.98,54.24
 'Use _Skyshard_ |q The Price of Longevity/Search the Cave Near the Sapling
-|tip Manually skip to the next step.
 step
 goto 63.88,55.04 |q The Price of Longevity/Search the Cave Near the Sapling
 step
@@ -22618,7 +21846,6 @@ step
 goto hoarfrost_base 27.86,48.97
 'Use _Hoarfrost Downs_
 'Travel to _Boralis_ |q Northpoint in Peril/Talk to Baron Dorell at Northpoint
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 70.54,32.08 |q Northpoint in Peril/Talk to Baron Dorell at Northpoint
 step
@@ -22638,11 +21865,9 @@ talk Skordo the Knife |q Northpoint in Peril/Find Skordo in Northpoint
 step
 goto 73.51,25.18
 talk Sergeant Nunier |q Northpoint in Peril/Find Darien Gautier
-|tip Manually skip to the next step.
 step
 goto 80.27,29.44
 'Search _Officers' Lockbox_ |q Northpoint in Peril/Find Darien Gautier
-|tip Manually skip to the next step.
 step
 goto 76.72,27.32
 'Open _Officers' Quarters_ |q Northpoint in Peril/Find Darien Gautier
@@ -22691,7 +21916,6 @@ step
 goto 72.92,20.26
 |tip Go upstairs in the lighthouse.
 'Use _Skyshard_ |q The Liberation of Northpoint/Find a Safe Location
-|tip Manually skip to the next step.
 step
 goto 61.82,31.52 |q The Liberation of Northpoint/Find a Safe Location |tip Go outside.
 step
@@ -22705,11 +21929,9 @@ step
 goto 55.09,73.56
 |tip Watch the dialogue.
 kill the enemies that attack in waves |q The Liberation of Northpoint/Find the Rest of Your Assault Team
-|tip Manually skip to the next step.
 step
 goto 26.86,57.50
 talk Countess Eselde Tamrith |q The Liberation of Northpoint/Find the Rest of Your Assault Team
-|tip Manually skip to the next step.
 step
 goto 35.92,46.74
 |tip Inside the building.
@@ -22765,7 +21987,6 @@ talk Lord Ellic Dorell |q The Liberation of Northpoint/Talk to Lord Ellic Dorell
 step
 goto 53.92,60.60
 'Open _Northpoint_ |q The Liberation of Northpoint/Exit Dorell Manor |future
-|tip Manually skip to the next step.
 step
 goto 50.57,57.28
 |tip Watch the dialogue.
@@ -22784,12 +22005,10 @@ goto 37.90,49.27
 |tip Inside the building.
 kill Knight Richion
 kill Ina of the Fangs |q The Last of Them/Hunt Down Lleraya's Remaining Forces
-|tip Manually skip to the next step.
 step
 goto 60.79,40.77
 |tip Go upstairs inside the building.
 kill Louic the Red |q The Last of Them/Hunt Down Lleraya's Remaining Forces
-|tip Manually skip to the next step.
 step
 goto 64.25,42.32
 |tip Standing next to the building outside.
@@ -22820,7 +22039,6 @@ turnin Guar Gone
 step
 goto 39.45,64.91
 'Open _Rivenspire_ |q The Lady's Keepsake |future
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 73.66,19.74
 wayshrine Northpoint
@@ -22838,7 +22056,6 @@ accept The Emerald Chalice
 step
 goto 66.65,26.27
 'Open _Breagha-Fin_ |q The Emerald Chalice/Enter Breagha-Fin |future
-|tip Manually skip to the next step.
 step
 goto breaghafinlower_base 52.84,34.99
 'Find the _Missing Hirelings_ |q The Emerald Chalice/Find the Missing Hirelings |future
@@ -22897,7 +22114,6 @@ talk Strange Goblin |q The Emerald Chalice/Talk to the Strange Goblin
 step
 goto 61.71,4.03
 'Open _Rivenspire_ |q The Emerald Chalice/Leave Breagha-Fin |future
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 68.84,25.36
 talk Lady Clarisse Laurent |q The Emerald Chalice/Tell Lady Laurent the Whole Story |future
@@ -22914,7 +22130,6 @@ goto 80.96,35.08
 step
 goto 80.96,35.08
 'Open _Orc's Finger Ruins_ |q The Lady's Keepsake/Find Marien's Necklace
-|tip Manually skip to the next step.
 step
 goto orcsfingerruins_base 46.66,35.05 |q The Lady's Keepsake/Find Marien's Necklace
 step
@@ -22923,13 +22138,11 @@ goto 33.83,48.32
 step
 goto 18.33,34.93
 'Use _Skyshard_ |q Shedding the Past |future
-|tip Manually skip to the next step.
 step
 goto 20.88,76.33 |q Shedding the Past |future
 step
 goto 77.38,75.23
 kill Fingaenion Forestsmasher |q Shedding the Past |future
-|tip Manually skip to the next step.
 step
 goto 69.45,55.32
 talk Teeba-Ja
@@ -22940,7 +22153,6 @@ talk Teeba-Ja |q Shedding the Past/Talk to Teeba-Ja
 step
 'Open _Rivenspire_ Map
 'Travel _Fell's Run_ |q Shedding the Past/Talk to Brigibeth
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 71.48,39.87
 talk Brigibeth Chauvry |q Shedding the Past/Talk to Brigibeth
@@ -22948,7 +22160,6 @@ step
 goto 67.12,44.63
 'Use _Fell's Run_
 'Travel _Shornhelm_ |q The Lady's Keepsake/Find Lothson in Shornhelm
-|tip Manually skip to the next step.
 step
 goto shornhelm_base 74.85,55.88
 talk Lothson Cold-Eye
@@ -22976,7 +22187,6 @@ goto 29.82,63.56
 step
 goto 37.68,69.92
 'Unlock _Merethrin's House_ |q The Price of Longevity/Go to Merethrin's House |future
-|tip Manually skip to the next step.
 step
 goto 37.74,68.59
 |tip Go upstairs.
@@ -23033,7 +22243,6 @@ kill Arcorion Two-Blades |q Assassin Hunter/Eliminate Arcorion Two-Blades
 step
 'Open _Rivenspire_ Map
 'Travel _Crestshade_ |q Assassin Hunter/Talk to Adusa-daro
-|tip Manually skip to the next step.
 step
 goto 29.52,45.99
 |tip Go upstairs inside the building.
@@ -23044,7 +22253,6 @@ step
 goto 26.76,49.03
 'Open _Crestshade_
 'Travel to _Tamrith Camp_ |q The Assassin's List/Collect the List of Targets
-|tip Manually skip to the next step.
 step
 goto 30.16,65.99
 'Take _List of Targets_ |q The Assassin's List/Collect the List of Targets
@@ -23052,7 +22260,6 @@ step
 goto 25.93,66.14
 'Use _Tamrith Camp_
 'Travel _Crestshade_ |q The Assassin's List/Talk to Adusa-daro
-|tip Manually skip to the next step.
 step
 goto 28.63,46.81
 talk Adusa-Daro
@@ -23073,7 +22280,6 @@ step
 goto 26.82,49.03
 'Use _Crestshade_
 'Travel to _Shornhelm_ |q A Dagger to the Heart/Meet Adusa-daro at Montclair Manor
-|tip Manually skip to the next step.
 step
 goto shornhelm_base 68.43,40.40 |q A Dagger to the Heart/Meet Adusa-daro at Montclair Manor
 step
@@ -23095,7 +22301,6 @@ step
 goto 72.74,38.92
 'Use _Shornhelm_
 'Travel to _Hoarfrost Downs_ |q The Price of Longevity/Return to Cave of Sorrows
-|tip Manually skip to the next step.
 step
 goto hoarfrost_base 57.01,35.48 |q The Price of Longevity/Return to Cave of Sorrows
 step
@@ -23126,7 +22331,6 @@ step
 goto hoarfrost_base 28.04,49.53
 'Use _Hoarfrost Downs_
 'Travel to _Northpoint_ |q A Lucky Break/Find Nedras' Sister Gendinora
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 73.03,18.08
 talk Gendinora
@@ -23137,11 +22341,9 @@ goto northpoint_base 6.88,21.39
 step
 goto rivenspire_base 70.05,12.69
 'Use _Skyshard_ |q Love Lost |future
-|tip Manually skip to the next step.
 step
 goto 69.40,17.93
 'Open _Hildune's Secret Refuge_ |q Love Lost |future
-|tip Manually skip to the next step.
 step
 goto hildunessecretrefuge_base 34.29,65.11 |q Love Lost |future
 step
@@ -23149,7 +22351,6 @@ goto 66.55,73.59 |q Love Lost |future
 step
 goto 57.83,50.22
 'Use _Skyshard_ |q Love Lost |future
-|tip Manually skip to the next step.
 step
 goto 69.69,31.86
 'Examine _Nadafa's Journal_
@@ -23157,15 +22358,12 @@ accept Love Lost
 step
 goto 83.19,27.48
 kill Leidmir Corpse-Caller |q Love Lost/Find Giran in Northpoint
-|tip Manually skip to the next step.
 step
 goto 54.90,45.91
 'Open _Hildune's Secret Refuge_ |q Love Lost/Find Giran in Northpoint
-|tip Manually skip to the next step.
 step
 goto 9.30,21.96
 'Climb _Rivenspire_ |q Love Lost/Find Giran in Northpoint
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 71.30,17.50
 'Open _Aren Belaine's House_ |q Love Lost/Find Giran in Northpoint
@@ -23214,7 +22412,6 @@ wayshrine Staging Grounds
 step
 goto 40.01,31.14
 'Open _Erokii Ruins_ |q Ancient Power |future
-|tip Manually skip to the next step.
 step
 goto erokii_base 73.90,36.49
 talk Anenya
@@ -23226,13 +22423,11 @@ goto 13.78,77.97 |q Ancient Power/Search for the Tear of Anurraame
 step
 goto 52.71,87.85
 'Use _Skyshard_ |q Ancient Power/Search for the Tear of Anurraame
-|tip Manually skip to the next step.
 step
 goto 69.88,70.24
 kill Abal-jo
 kill Earelcar
 kill Miruin Woodwalker |q Ancient Power/Search for the Tear of Anurraame
-|tip Manually skip to the next step.
 step
 goto 70.32,77.89
 'Search for the _Journal_ |q Ancient Power/Search for the Tear of Anurraame
@@ -23244,13 +22439,11 @@ goto 67.65,45.42 |q Ancient Power/Find the Montclair Soldiers' Boat
 step
 goto 51.12,42.91
 'Use _Switch_ |q Ancient Power/Find the Montclair Soldiers' Boat
-|tip Manually skip to the next step.
 step
 goto 76.37,36.06 |q Ancient Power/Find the Montclair Soldiers' Boat
 step
 goto 77.41,17.77
 'Open _Rivenspire_ |q Ancient Power/Find the Montclair Soldiers' Boat
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 38.48,30.09
 'Find the _Montclair Soldiers' Boat_ |q Ancient Power/Find the Montclair Soldiers' Boat
@@ -23265,11 +22458,9 @@ goto 38.74,35.88
 step
 goto 38.55,36.58
 'Use _Skyshard_ |q Puzzle of the Pass/Activate the First Portal Chamber
-|tip Manually skip to the next step.
 step
 goto shroudedpass2_base 07.59,38.86
 'Open _Varlasel_ |q Puzzle of the Pass/Activate the First Portal Chamber
-|tip Manually skip to the next step.
 step
 goto 34.06,45.03 |q Puzzle of the Pass/Activate the First Portal Chamber
 step
@@ -23277,7 +22468,6 @@ goto 38.67,69.08 |q Puzzle of the Pass/Activate the First Portal Chamber
 step
 goto 68.61,46.97
 'Activate _Tile Switch_ |q Puzzle of the Pass/Activate the First Portal Chamber
-|tip Manually skip to the next step.
 step
 goto 68.86,42.34
 |tip Watch dialogue.
@@ -23286,11 +22476,9 @@ goto 68.86,42.34
 .' Use _The Mage_
 .' Use _The Tower_
 .' Use _The Shadow_ |q Puzzle of the Pass/Activate the First Portal Chamber |goto 72.60,43.41
-|tip Manually skip to the next step.
 step
 goto 40.02,49.12
 'Open _Shrouded Pass_ |q Puzzle of the Pass/Activate the First Portal Chamber
-|tip Manually skip to the next step.
 step
 goto rivenspire_base 40.69,39.10 |q Puzzle of the Pass/Activate the First Portal Chamber
 step
@@ -23298,7 +22486,6 @@ goto 40.88,39.87 |q Puzzle of the Pass/Activate the First Portal Chamber
 step
 goto 42.97,39.34
 'Open _First Portal Chamber_ |q Puzzle of the Pass/Activate the First Portal Chamber
-|tip Manually skip to the next step.
 step
 goto 44.16,39.36
 'Activate _Portal Switch_ |q Puzzle of the Pass/Activate the First Portal Chamber
@@ -23315,7 +22502,6 @@ goto 36.18,37.75 |q Puzzle of the Pass/Activate the Second Portal Chamber
 step
 goto 34.40,39.54
 'Open _Chamber of the Stone Guardian_ |q Puzzle of the Pass/Activate the Second Portal Chamber
-|tip Manually skip to the next step.
 step
 goto shroudedpass_base 76.67,37.53
 talk Stone Guardian |q Puzzle of the Pass/Activate the Second Portal Chamber
@@ -23323,11 +22509,9 @@ talk Stone Guardian |q Puzzle of the Pass/Activate the Second Portal Chamber
 'Tell her _Wenayasille?_
 'Tell her _Morilatta?_
 'Tell her _Angalayond?_
-|tip Manually skip to the next step.
 step
 goto 74.31,35.54
 'Open _Ceynaril_ |q Puzzle of the Pass/Activate the Second Portal Chamber
-|tip Manually skip to the next step.
 step
 goto 16.56,36.37
 'Activate _Portal Switch_ |q Puzzle of the Pass/Activate the Second Portal Chamber
@@ -23361,7 +22545,6 @@ talk Count Verandis Ravenwatch |q The Lightless Remnant/Cross the Bridge and Tal
 step
 goto 31.97,41.02
 'Open _Doomcrag Lower Tier_ |q The Lightless Remnant/Enter the Doomcrag |future
-|tip Manually skip to the next step.
 step
 goto doomcragground_base 48.53,36.13
 |tip Watch the dialogue.
@@ -23373,7 +22556,6 @@ step
 goto 50.14,81.76
 |tip Go up the ramp.
 'Open _Doomcrag Middle Tier_ |q The Lightless Remnant/Follow Verandis Ravenwatch
-|tip Manually skip to the next step.
 step
 goto doomcragmiddle_base 79.77,72.16 |q The Lightless Remnant/Follow Verandis Ravenwatch |tip Follow Verandis Ravenwatch
 step
@@ -23384,7 +22566,6 @@ step
 goto 50.51,51.45
 |tip Watch the dialogue.
 talk Count Verandis Ravenwatch |q The Lightless Remnant |future
-|tip Manually skip to the next step.
 step
 |tip There are 4 statues in the room with a black spell chaneling from them toward the altar.  Run to each statue and position yourself so the statues are between you and the gargoyle.  When the gargoyle attacks you, it will destroy the statue.  Do this for all 4 statues to kill the gargoyle.
 kill Gargoyle |q The Lightless Remnant/Protect Verandis Ravenwatch
@@ -23396,13 +22577,11 @@ step
 goto 54.63,65.15
 |tip Go up the ramp.
 'Open _Doomcrag Upper Tier_ |q The Lightless Remnant/Go to the Top of the Doomcrag
-|tip Manually skip to the next step.
 step
 goto doomcragtop_base 83.44,66.09 |q The Lightless Remnant/Go to the Top of the Doomcrag
 step
 goto 47.18,22.86
 'Open _Relic Chamber_ |q The Lightless Remnant/Defeat Baron Montclair |future
-|tip Manually skip to the next step.
 step
 goto doomcragtop_base 50.80,40.74
 kill Baron Wylon Montclair |q The Lightless Remnant/Defeat Baron Montclair
@@ -23423,7 +22602,6 @@ accept The Crown of Shornhelm
 step
 goto 31.92,37.67
 'Use _Portal to Shornhelm_ |q The Crown of Shornhelm/Talk to High King Emeric
-|tip Manually skip to the next step.
 step
 goto shornhelm_base 34.31,64.88
 'Open _Mages Guild_ |q Ancient Power/Go to the Mages Guild in Shornhelm
@@ -23458,13 +22636,11 @@ step
 goto 72.74,38.89
 'Use _Shornhelm_ 
 'Travel to _Northpoint_ |q Favor for the Queen/Talk to Elvira
-|tip Manually skip to the next step.
 |only not Daggerfall Covenant
 step
 goto 72.74,38.89
 'Use _Shornhelm_
 'Travel to _Daggerfall_ in Glenumbra |q The Tharn Speaks/Go to the Daggerfall Mages Guild
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 51.02,39.12
@@ -23479,7 +22655,6 @@ goto 49.09,20.74
 |tip Go outside.
 'Use _Daggerfall_
 'Travel to _Wind Keep_ in Stormhaven |q The Tharn Speaks/Search for Information in Norvulk Ruins
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto stormhaven_base 61.91,41.23 |q The Tharn Speaks/Search for Information in Norvulk Ruins
@@ -23487,17 +22662,14 @@ goto stormhaven_base 61.91,41.23 |q The Tharn Speaks/Search for Information in N
 step
 goto 60.54,36.70
 'Open _Norvulk Ruins_ |q The Tharn Speaks/Search for Information in Norvulk Ruins
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto norvulkruins_base 42.57,19.08
-'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information in Wormroot Depths
-|tip Manually skip to the next step.
+'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information
 |only Daggerfall Covenant
 step
 goto 17.83,35.06
 'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 18.91,75.73 |q The Tharn Speaks/Search for Information
@@ -23517,12 +22689,10 @@ talk Abnur Tharn |q The Tharn Speaks/Talk to Abnur Tharn
 step
 'Open _Glenumbra_ Map
 'Travel to _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.51,79.26
 'Open _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 67.36,62.94
@@ -23532,7 +22702,6 @@ turnin The Tharn Speaks
 step
 goto 25.65,26.61
 'Open _Glenumbra_ |q Halls of Torment |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 71.16,65.42
@@ -23542,7 +22711,6 @@ accept Halls of Torment
 step
 goto glenumbra_base 35.49,79.28
 'Open _The Harborage_ |q Halls of Torment/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.47,65.18
@@ -23551,21 +22719,23 @@ talk Varen Aquilarios |q Halls of Torment/Talk to Varen Aquilarios |future
 step
 goto 66.05,63.10
 talk Lyris Titanborn |q Halls of Torment/Choose Your Companion
-'_OR_
 talk Abnur Tharn |q Halls of Torment/Choose Your Companion
 |only Daggerfall Covenant
 step
-goto 56.56,32.85
-'Use _Portal to Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
-|tip Manually skip to the next step.
+goto 70.25,63.94
+'Wait for _Varen to Open the Portal_ |q Halls of Torment/Wait for Varen to Open Portal
 |only Daggerfall Covenant
 step
-goto hallsoftorment1_base 28.81,14.23 |q Halls of Torment/Defeat Tharn Doppelganger |future
-|only Ebonheart Pact
+goto 70.25,63.94
+'Use _Portal to Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
+|only Daggerfall Covenant
+step
+goto hallsoftorment1_base 32.07,37.40
+'Explore _Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
+|only Daggerfall Covenant
 step
 goto 32.07,37.40
-|tip Watch the dialogue.
-kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger |future
+kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger
 |only Daggerfall Covenant
 step
 'Next to you:
@@ -23574,30 +22744,26 @@ talk Your Companion |q Halls of Torment/Talk to Your Companion
 step
 goto 32.93,55.27
 'Open _Brimstone Steppes_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 47.57,84.43
 'Open _Chamber of Dark Seduction_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto 63.55,85.78 |q Halls of Torment/Continue through Halls of Torment
+goto 63.55,85.78
+'Continue _Through the Halls of Torment_ |q Halls of Torment/Continue through Halls of Torment
 |only Daggerfall Covenant
 step
 goto 66.97,90.70
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Daggerfall Covenant
 step
 goto 77.95,89.90
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Daggerfall Covenant
 step
 goto 78.12,78.99
 'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 66.69,79.29
@@ -23605,7 +22771,6 @@ goto 66.69,79.29
 |only Daggerfall Covenant
 step
 goto 72.30,83.31
-|tip Watch the dialogue.
 kill Lyris Doppelganger |q Halls of Torment/Defeat the Lyris Doppelganger
 |only Daggerfall Covenant
 step
@@ -23638,7 +22803,6 @@ talk Sai Sahan |q Halls of Torment/Talk to Sai Sahan
 step
 goto 62.41,35.78
 'Use _Portal to the Harborage_ |q Halls of Torment/Talk to Varen Aquilarios |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.47,65.18
@@ -23652,12 +22816,10 @@ turnin Halls of Torment
 step
 'Open _Rivenspire_ Map
 'Travel to _Northpoint_ |q Favor for the Queen/Talk to Elvira
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto rivenspire_base 71.91,14.70
 talk First Mate Elvira Derre |q Favor for the Queen/Talk to Elvira
-|tip Manually skip to the next step.
 step
 goto sentinel_base 27.79,15.53
 talk First Mate Elvira Derre
@@ -23732,7 +22894,6 @@ accept Past in Ruins
 step
 goto 14.45,49.86
 talk Azei at-Owynok |q Past in Ruins/Find the Ancient Blade |future
-|tip Manually skip to the next step.
 step
 goto 8.56,49.74
 'Find _Ancient Blade_ |q Past in Ruins/Find the Ancient Blade
@@ -23835,7 +22996,6 @@ step
 goto 38.18,64.53
 |tip Go upstairs inside the tower.
 'Use _Skyshard_ |q Seize the Moment/Deliver Package to Market Contact
-|tip Manually skip to the next step.
 step
 goto 37.25,53.24
 talk Suspicious Monkey
@@ -23896,7 +23056,6 @@ accept The Impervious Vault
 step
 goto 48.20,86.87
 'Climb _Sentinel_ |q The Impervious Vault/Escort the Prince to the Palace
-|tip Manually skip to the next step.
 step
 goto sentinel_base 58.42,68.38 |q The Impervious Vault/Escort the Prince to the Palace
 step
@@ -23933,7 +23092,6 @@ step
 goto 68.56,69.91
 |tip Watch the dialogue.
 'Open _Impervious Vault_ |q The Impervious Vault/Explore the Impervious Vault |future
-|tip Manually skip to the next step.
 step
 goto imperviousvault_base 17.65,29.83 |q The Impervious Vault/Explore the Impervious Vault
 step
@@ -23949,7 +23107,6 @@ goto 29.15,61.31 |q The Impervious Vault/Talk to King Fahara'jad
 step
 goto 28.55,86.56
 'Use _Door to Sentinel_ |q The Impervious Vault/Talk to King Fahara'jad
-|tip Manually skip to the next step.
 step
 goto sentinel_base 67.87,69.51
 talk King Fahara'jad
@@ -23970,11 +23127,9 @@ talk Overseer Jahi |q Trouble at the Rain Catchers/Talk to Overseer Jahi
 step
 goto 26.26,56.70
 'Take _Vial_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 26.27,56.77
 talk Almur |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 26.30,56.61
 'Examine _The Exclusionary Mandates_ |lorebook The Exclusionary Mandates/1/13/5
@@ -23983,20 +23138,17 @@ goto 22.70,56.35 |q Trouble at the Rain Catchers/Investigate the Contaminated Jo
 step
 goto 22.23,56.78
 'Open _Santaki_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto santaki_base 75.21,78.23 |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
 step
 goto 91.72,70.91
 'Use _Skyshard_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 62.96,29.91 |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
 step
 goto 35.70,21.21
 |tip Up on the wooden platform.
 kill Tarrent Herano |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 26.45,30.72 |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
 step
@@ -24006,15 +23158,12 @@ goto 42.17,72.13 |q Trouble at the Rain Catchers/Investigate the Contaminated Jo
 step
 goto 24.85,85.21
 'Open _Alik'r Desert_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto alikr_base 24.85,59.95
 'Examine _Johad_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 25.78,57.67
 'Examine _Johad_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
-|tip Manually skip to the next step.
 step
 goto 27.71,57.46
 'Examine _Johad_ |q Trouble at the Rain Catchers/Investigate the Contaminated Johads
@@ -24094,18 +23243,15 @@ goto 30.15,57.56
 step
 'Next to you:
 talk Fermouzh |q Trouble at the Rain Catchers/Talk to Fermouzh
-|tip Manually skip to the next step.
 step
 goto 29.78,60.35
 talk Fermouzh |q Trouble at the Rain Catchers/Talk to Fermouzh
 step
 goto 30.89,59.77
 'Search _Table_ |q Trouble at the Rain Catchers/Search the House for Evidence
-|tip Manually skip to the next step.
 step
 goto 30.98,59.89
 'Search _Bed_ |q Trouble at the Rain Catchers/Search the House for Evidence
-|tip Manually skip to the next step.
 step
 goto 30.78,60.01
 'Search _Dresser_ |q Trouble at the Rain Catchers/Search the House for Evidence
@@ -24188,7 +23334,6 @@ goto 23.58,69.84
 step
 goto 23.15,70.12
 'Use _Skyshard_ |q Thwarting the Aldmeri Dominion/Reactivate the West Pillar
-|tip Manually skip to the next step.
 step
 goto 22.80,66.74
 'Use _Ayleid Tome_ |q Thwarting the Aldmeri Dominion/Reactivate the West Pillar
@@ -24199,7 +23344,6 @@ turnin Lady Laurent's Favor
 step
 goto 22.11,68.19
 'Open _Lower Ruins_ |q Thwarting the Aldmeri Dominion/Enter the Lower Ruins |future
-|tip Manually skip to the next step.
 step
 goto salasen_base 72.43,12.60
 talk Lady Clarisse Laurent |q Thwarting the Aldmeri Dominion/Talk to Lady Laurent |future
@@ -24219,47 +23363,36 @@ accept The Oldest Orc
 step
 goto 16.81,77.40
 'Examine _Tile of The Ritual_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 16.92,65.18
 'Examine _Tile of The Lover_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 24.01,74.96
 'Examine _Tile of The Lord_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 19.12,77.47
 'Examine _Tile of The Mage_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 19.32,65.17
 'Examine _Tile of The Shadow_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 24.02,72.48
 'Examine _Tile of The Steed_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 21.65,77.53
 'Examine _Tile of The Apprentice_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 24.09,70.24
 'Examine _Tile of The Warrior_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 24.15,67.70
 'Examine _Tile of The Lady_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 21.71,65.22
 'Examine _Tile of The Tower_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 23.98,77.33
 'Examine _Tile of The Atronach_ |q The Oldest Orc/Set Gurlak Free
-|tip Manually skip to the next step.
 step
 goto 24.06,65.34
 'Examine _Tile of The Thief_ |q The Oldest Orc/Set Gurlak Free
@@ -24291,7 +23424,6 @@ turnin Thwarting the Aldmeri Dominion
 step
 'Open _Alik'r Desert_ Map
 'Travel to _Morwha's Bounty_ |q Morwha's Curse/Meet Talia At Her Tent
-|tip Manually skip to the next step.
 step
 goto alikr_base 31.45,64.49
 'Meet _Talia At Her Tent_ |q Morwha's Curse/Meet Talia At Her Tent
@@ -24369,7 +23501,6 @@ kill King Xakhwan |q The Initiation/Kill Wraithmaster Venerien
 step
 goto 36.85,39.92
 'Open _Palace Sanctum_ |q The Initiation/Talk to Prince Haqmir
-|tip Manually skip to the next step.
 step
 goto 37.38,60.30
 talk Prince Haqmir |q The Initiation/Talk to Prince Haqmir
@@ -24379,7 +23510,6 @@ talk Vizier Yeqdah |q The Initiation/Talk to the Vizier
 step
 goto 36.85,77.82
 'Use _Alik'r_ |q The Initiation/Leave the Palace |future
-|tip Manually skip to the next step.
 step
 goto alikr_base 29.71,65.87
 talk Talia at-Marimah
@@ -24395,11 +23525,9 @@ accept Satak was the First Serpent
 step
 goto 40.02,63.91
 'Use _Goat hearder's Whistle on Goat_ |q Satak was the First Serpent/Feed a Goat to a Serpent
-|tip Manually skip to the next step.
 step
 goto 40.77,62.76
 'Use _Skyshard_ |q Satak was the First Serpent/Feed a Goat to a Serpent
-|tip Manually skip to the next step.
 step
 goto 41.67,63.21
 |tip Watch the dialogue.
@@ -24418,7 +23546,6 @@ goto 40.46,58.83 |q The Search is Over |future
 step
 goto 40.02,58.35
 'Open _Divad's Chagrin Mine_ |q The Search is Over |future
-|tip Manually skip to the next step.
 step
 goto divadschagrinmine_base 49.38,30.05 |q The Search is Over |future
 step
@@ -24432,7 +23559,6 @@ goto 35.00,62.99 |q Ash'abah Rising/Talk to Ramati at-Gar
 step
 goto 40.75,53.36
 'Use _Skyshard_ |q Ash'abah Rising/Talk to Ramati at-Gar
-|tip Manually skip to the next step.
 step
 goto 36.31,75.48 |q Ash'abah Rising/Talk to Ramati at-Gar
 step
@@ -24441,7 +23567,6 @@ step
 goto 73.02,55.94
 kill Even Bigger
 kill Nokhailaedhaz |q Ash'abah Rising/Talk to Ramati at-Gar
-|tip Manually skip to the next step.
 step
 goto 76.94,42.36 |q Ash'abah Rising/Talk to Ramati at-Gar
 step
@@ -24449,7 +23574,6 @@ goto 52.11,22.64 |q Ash'abah Rising/Talk to Ramati at-Gar
 step
 goto 59.10,10.94
 'Open _Alik'r Desert_ |q Ash'abah Rising/Talk to Ramati at-Gar
-|tip Manually skip to the next step.
 step
 goto alikr_base 41.37,58.61 |q Ash'abah Rising/Talk to Ramati at-Gar
 step
@@ -24480,7 +23604,6 @@ goto 43.23,55.12 |q Tu'whacca's Breath/Light the South Brazier
 step
 goto 44.60,56.42
 'Use _Southern Tower Brazier_ |q Tu'whacca's Breath/Light the South Brazier |future
-|tip Manually skip to the next step.
 step
 goto 46.97,54.19
 'Examine _Tu'whacca's Prayer_ |lorebook Tu'whacca's Prayer/1/5/4
@@ -24490,14 +23613,12 @@ kill Armiger Rhina |q Revered Ancestors/Visit the Grave of Armiger Rhina
 step
 goto 46.89,53.05
 'Use _Eastern Tower Brazier_ |q Tu'whacca's Breath/Light the East Brazier |future
-|tip Manually skip to the next step.
 step
 goto 46.66,50.75
 kill Yokeda Razul |q Revered Ancestors/Visit the Grave of Yokeda Razul
 step
 goto 44.59,49.62
 'Use _Northern Tower Brazier_ |q Tu'whacca's Breath/Light the North Brazier |future
-|tip Manually skip to the next step.
 step
 goto 44.59,49.62
 'Defend _North Brazier_ |q Tu'whacca's Breath/Defend North Brazier |future
@@ -24519,7 +23640,6 @@ goto 42.92,53.03
 step
 goto 43.52,53.04
 'Open _Tu'whacca's Sanctum_ |q A Reckoning with Uwafa/Enter Tu'whacca's Sanctum |future
-|tip Manually skip to the next step.
 step
 goto 45.18,53.06
 kill Uwafa |q A Reckoning with Uwafa/Kill Uwafa |future
@@ -24529,7 +23649,6 @@ goto 45.47,53.04
 step
 goto 43.62,53.06
 'Open _Tu'whacca's Throne_ |q A Reckoning with Uwafa/Talk to Throne Keeper Farvad
-|tip Manually skip to the next step.
 step
 goto 43.16,53.06
 talk Throne Keeper Farvad
@@ -24545,14 +23664,13 @@ step
 goto 42.49,56.50
 'Use _Goat's Head Oasis_
 'Travel _Divad's Chagrin Mine_ |q Gone Missing |future
-|tip Manually skip to the next step.
 step
 goto bergama_base 20.00,55.87
 talk Qadim
 accept Gone Missing
 step
 goto 25.90,60.76
-|tip Located upstairs, on the exterior balcony.
+|tip Go upstairs on the balcony of the building.
 'Examine _Varieties of Faith, Crown Redguards_ |lorebook Varieties of Faith, Crown Redguards/1/5/5
 step
 goto 37.43,38.98
@@ -24575,7 +23693,6 @@ step
 goto 44.31,47.98
 |tip Inside the Fighters Guild.
 talk Provost Riud |q Proving the Deed/.*Talk to Fighters Guild Members.* |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 59.71,44.82
@@ -24610,7 +23727,6 @@ step
 goto 30.21,49.93
 |tip Equip the Crown Dishdasha disguise in your inventory.
 talk Crown Warden Seral |q Gone Missing/Listen to Crown Rumor
-|tip Manually skip to the next step.
 step
 goto 31.03,50.72
 |tip Watch the dialogue.
@@ -24619,7 +23735,6 @@ step
 goto 57.62,36.47
 |tip Equip the Forebear Dishdasha disguise in your inventory.
 talk Forebear Warden Zakriah |q Gone Missing/Listen to Forebear Rumor
-|tip Manually skip to the next step.
 step
 goto 58.76,35.51
 |tip Watch the dialogue.
@@ -24646,12 +23761,10 @@ step
 goto 42.56,61.61
 |tip On the roof of the building.
 'Use _Skyshard_ |q Gone Missing/Investigate the Magistrate's House
-|tip Manually skip to the next step.
 step
 goto 39.73,62.02
 |tip Inside this building.
 'Open _Basement_ |q Gone Missing/Investigate the Magistrate's House |future
-|tip Manually skip to the next step.
 step
 goto magistratesbasement_base 85.65,48.70
 'Examine _Note from Alasan_ |q Gone Missing/Search the Basement |future
@@ -24688,7 +23801,6 @@ step
 goto 49.50,61.29
 talk Rena |q A Winner for Onwyn/Obtain a Racing Lizard
 'Tell her _I think I'll go buy a lizzard in Sentinel or Bergama then._
-|tip Manually skip to the next step.
 step
 goto bergama_base 11.13,55.73
 talk Hatiha |q A Winner for Onwyn/Obtain a Racing Lizard
@@ -24741,11 +23853,9 @@ goto 64.13,60.73 |q Trapped in the Bluffs/Find Taren
 step
 goto 64.05,64.23
 'Open _Aldunz_ |q Trapped in the Bluffs/Find Taren
-|tip Manually skip to the next step.
 step
 goto aldunz_base 14.65,43.66
 'Use _Skyshard_ |q Trapped in the Bluffs/Find Taren
-|tip Manually skip to the next step.
 step
 goto 11.65,66.63 |q Trapped in the Bluffs/Find Taren
 step
@@ -24757,7 +23867,6 @@ goto 78.74,74.95 |q Trapped in the Bluffs/Find Taren
 step
 goto 70.61,55.50
 kill Thinks-in-Gears |q Trapped in the Bluffs/Find Taren
-|tip Manually skip to the next step.
 step
 goto 78.66,31.87 |q Trapped in the Bluffs/Find Taren
 step
@@ -24765,13 +23874,11 @@ goto 75.69,27.88 |q Trapped in the Bluffs/Find Taren
 step
 goto 48.05,29.02
 'Open _Aldunz_ |q Trapped in the Bluffs/Find Taren
-|tip Manually skip to the next step.
 step
 goto 20.03,26.89 |q Trapped in the Bluffs/Find Taren
 step
 goto 19.90,16.41
 'Open _Alik'r Desert_ |q Trapped in the Bluffs/Find Taren
-|tip Manually skip to the next step.
 step
 goto alikr_base 66.69,59.92
 talk Taren |q Trapped in the Bluffs/Find Taren
@@ -24791,19 +23898,24 @@ step
 goto 69.82,58.00 |q Proving the Deed/Follow Aelif to Ragnthar
 |only Daggerfall Covenant
 step
+goto 68.36,59.19
+'Follow _Aelif to Ragnthar_ |q Proving the Deed/Follow Aelif to Ragnthar
+|only Daggerfall Covenant
+step
 goto 68.43,59.24
-|tip Follow Aelif to Ragnthar.
-talk Aelif |q Proving the Deed |future
-|tip Manually skip to the next step.
+talk Aelif |q Proving the Deed/Talk to Aelif
+|only Daggerfall Covenant
+step
+goto 68.71,59.48
+'Wait for _Aelif to Bring Down the Barrier_ |q Proving the Deed/Wait for Aelif to Bring down the Barrier
 |only Daggerfall Covenant
 step
 goto 68.70,59.48
-|tip Watch the dialogue.
 'Open _Ragnthar_ |q Proving the Deed/Enter Ragnthar |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto ragnthar_base 71.63,50.44 |q Proving the Deed/Search Ragnthar for Clues |future
+goto ragnthar_base 67.12,50.44
+'Search _Ragnthar for Clues_ |q Proving the Deed/Search Ragnthar for Clues |future
 |only Daggerfall Covenant
 step
 goto 61.65,50.19
@@ -24831,26 +23943,28 @@ goto 66.48,50.10
 |only Daggerfall Covenant
 step
 goto 66.48,50.10
+'Discover _Source of the Noise_ |q Proving the Deed/Discover the Source of the Noise
+|only Daggerfall Covenant
+step
+goto 66.48,50.10
 kill Dwarven Forces
-kill Auroran Battlemage |q Proving the Deed/Survive the Trap |future
+kill Auroran Battlemage |q Proving the Deed/Survive the Trap
 |only Daggerfall Covenant
 step
 'Next to you:
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Daggerfall Covenant
 step
-goto 69.72,50.15
-|tip Watch the dialogue.
-talk Aelif |q Proving the Deed/Witness Jofnir Iceblade's Testimony |future
+goto 71.33,50.12
+'Witness _Jofnir Iceblade's Testimony_ |q Proving the Deed/Witness Jofnir Iceblade's Testimony
 |only Daggerfall Covenant
 step
-'Next to you:
+goto 69.72,50.15
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Daggerfall Covenant
 step
 goto 12.48,50.15
 'Open _Tamriel_ |q Proving the Deed/Talk to Merric at-Aswala
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto alikr_base 69.78,57.85 |q Proving the Deed/Talk to Merric at-Aswala
@@ -24867,7 +23981,6 @@ step
 goto alikr_base 56.61,59.14
 'Use _Bergama_
 'Travel to _Sentinel_ |q The Search is Over/Talk to Falisa
-|tip Manually skip to the next step.
 step
 goto sentinel_base 35.51,61.80 |q Proving the Deed/Talk to Merric at-Aswala
 |only Daggerfall Covenant
@@ -24888,9 +24001,12 @@ goto 49.44,47.21
 talk Valaste |q Chateau of the Ravenous Rodent/Talk to Valaste
 |only Daggerfall Covenant
 step
+goto 49.41,46.91
+'Wait for _Valaste to Open the Portal_ |q Chateau of the Ravenous Rodent/Wait for Valaste to Open the Portal
+|only Daggerfall Covenant
+step
 goto 48.55,45.91
 'Use _Portal to the Shivering Isles_ |q Chateau of the Ravenous Rodent/Enter the Shivering Isles |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto chateauravenousrodent_base 23.65,23.61
@@ -24906,6 +24022,7 @@ goto 31.73,38.62
 'Open _Chateau Guesthouse_ |q Chateau of the Ravenous Rodent/Enter the Chateau Guesthouse
 |only Daggerfall Covenant
 step
+goto 34.56,41.78
 |tip Random Door.
 'Listen _Door_ |q Chateau of the Ravenous Rodent/Evict the Guest That Doesn't Belong
 |only Daggerfall Covenant
@@ -24943,17 +24060,20 @@ goto 47.33,74.87
 'Light _Cold Brazier_ |q Chateau of the Ravenous Rodent/.*Light the Braziers.* |count 4
 |only Daggerfall Covenant
 step
-goto 65.90,75.97
-talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath |future
+goto 63.31,71.86
+'Find the _Maze Exit_ |q Chateau of the Ravenous Rodent/Find the Maze Exit
 |only Daggerfall Covenant
 step
-goto 69.99,76.54
-'Open _Chateau Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
-|tip Manually skip to the next step.
+goto 65.90,75.97
+talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
+|only Daggerfall Covenant
+step
+goto 86.83,70.74
+'Explore _Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
 |only Daggerfall Covenant
 step
 goto 86.87,66.05
-'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms |future
+'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms
 |only Daggerfall Covenant
 step
 goto 86.03,64.01
@@ -24962,7 +24082,6 @@ talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
 step
 goto 86.82,63.39
 'Open _The Master Bedroom_ |q Chateau of the Ravenous Rodent/Kill Uncle Leo
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto chateaumasterbedroom_base 68.05,47.83
@@ -24990,7 +24109,6 @@ step
 goto 29.99,72.41
 'Use _Sentinel_
 'Travel to _Bergama_ |q Master of Leki's Blade |future
-|tip Manually skip to the next step.
 step
 goto alikr_base 60.32,51.41
 talk Disciple Tafa at-Makela
@@ -25044,7 +24162,6 @@ goto 58.32,48.70 |q Master of Leki's Blade/Collect Raifa's Sword
 step
 goto 58.54,50.02
 'Use _Skyshard_ |q Master of Leki's Blade/Collect Raifa's Sword
-|tip Manually skip to the next step.
 step
 goto 57.66,48.91
 'Take _Raifa's Sword_ |q Master of Leki's Blade/Collect Raifa's Sword
@@ -25053,12 +24170,10 @@ goto 60.66,49.38 |q Master of Leki's Blade/Pray at Leki's Shrines
 step
 goto 60.63,48.89
 'Use _Shrine of Tafa's Shield_ |q Master of Leki's Blade/Pray at Leki's Shrines
-|tip Manually skip to the next step.
 step
 goto 60.56,48.32
 |tip Follow the path up.
 'Use _Shrine of Nabeenam's Hammer_ |q Master of Leki's Blade/Pray at Leki's Shrines
-|tip Manually skip to the next step.
 step
 goto 60.78,47.95
 |tip Follow the path up.
@@ -25079,7 +24194,6 @@ goto 63.50,49.15
 step
 goto 63.73,49.15
 'Open _Crypt_ |q Master of Leki's Blade/Defeat Master Ahram Sesnit
-|tip Manually skip to the next step.
 step
 goto the_masters_crypt_base 91.27,51.75
 kill Lord Ahram Sesnit |q Master of Leki's Blade/Defeat Master Ahram Sesnit
@@ -25104,19 +24218,15 @@ goto 56.46,51.63
 step
 goto 57.42,52.42
 'Dig _Mound of Sand_ |q Undying Loyalty/Re-assemble the Sketon |future
-|tip Manually skip to the next step.
 step
 goto 56.61,52.97
 'Dig _Mound of Sand_ |q Undying Loyalty/Re-assemble the Sketon |future
-|tip Manually skip to the next step.
 step
 goto 56.30,54.80
 'Dig _Mound of Sand_ |q Undying Loyalty/Re-assemble the Sketon |future
-|tip Manually skip to the next step.
 step
 goto 57.53,54.90
 'Dig _Mound of Sand_ |q Undying Loyalty/Re-assemble the Sketon |future
-|tip Manually skip to the next step.
 step
 goto 58.23,55.62
 'Find _Skull_ |q Undying Loyalty/Find the Skull |future
@@ -25137,7 +24247,6 @@ accept Crawling Chaos
 step
 goto 49.74,50.79
 'Open _Kulati Mines_ |q Crawling Chaos/Find Seqbar and Shagora
-|tip Manually skip to the next step.
 step
 goto kulatimines-a_base 67.96,47.57
 'Search _Knapsack_ |q Crawling Chaos/Find Seqbar and Shagora
@@ -25157,7 +24266,6 @@ talk Naluroen |q Crawling Chaos/Talk to Naluroen |future
 step
 goto 23.86,70.33
 talk Elder Spider |q Crawling Chaos/Convince Naluroen to Let You Enter Her Nest
-|tip Manually skip to the next step.
 step
 goto 27.93,69.40
 talk Naluroen |q Crawling Chaos/Convince Naluroen to Let You Enter Her Nest
@@ -25176,7 +24284,6 @@ talk Naluroen |q Crawling Chaos/Rescue Seqbar and Shagora
 step
 goto 16.90,54.93
 'Enter _Portal to Kulati Mines_ |q Crawling Chaos |future
-|tip Manually skip to the next step.
 step
 goto kulatimines-a_base 20.48,56.95 |q Crawling Chaos |future
 step
@@ -25184,7 +24291,6 @@ goto 64.97,47.90 |q Crawling Chaos |future
 step
 goto 87.07,25.39
 'Open _Alik'r Desert_ |q Crawling Chaos |future
-|tip Manually skip to the next step.
 step
 goto alikr_base 52.43,52.22
 talk Shagora or Kasal
@@ -25298,7 +24404,6 @@ step
 goto 55.84,34.71
 |tip Drop down.
 'Use _Skyshard_ |q Warship Designs/Find Ranser's Regret Designs
-|tip Manually skip to the next step.
 step
 goto 54.37,33.26 |q Warship Designs/Find Ranser's Regret Designs
 step
@@ -25340,7 +24445,6 @@ goto 58.15,27.77 |q Alasan's Plot/Enter the Lighthouse
 step
 goto 56.84,25.33
 'Open _Lighthouse_ |q Alasan's Plot/Enter the Lighthouse |future
-|tip Manually skip to the next step.
 step
 goto 56.80,25.42
 |tip Watch the dialogue.
@@ -25354,7 +24458,6 @@ talk Ansei Maja |q Alasan's Plot/Talk to Ansei Maja
 step
 goto 56.79,25.32
 'Open _Tava's Blessing_ |q Alasan's Plot/Exit the Lighthouse
-|tip Manually skip to the next step.
 step
 goto 57.15,26.89 |q Alasan's Plot/Collect Goat's Milk |future
 step
@@ -25378,7 +24481,6 @@ goto 58.46,33.21
 step
 goto 58.47,33.21
 'Take _Ansei Ward_ |q Alasan's Plot/Collect Reforged Blade |future
-|tip Manually skip to the next step.
 step
 goto 58.47,29.84
 'Use _Ansei Shrine_ |q Alasan's Plot/Place the Blade on the Shrine |future
@@ -25406,7 +24508,6 @@ accept Shiri's Research
 step
 goto 64.81,34.84
 'Open _Coldrock Diggings_ |q Past Due |future
-|tip Manually skip to the next step.
 step
 goto coldrockdiggings_base 45.03,34.45 |q Past Due |future
 step
@@ -25418,7 +24519,6 @@ goto 90.55,34.70 |q Malignant Militia |future
 step
 goto 90.26,26.23
 'Use _Skyshard_ |q Malignant Militia |future
-|tip Manually skip to the next step.
 step
 goto 71.38,41.86 |q Malignant Militia |future
 step
@@ -25430,13 +24530,11 @@ goto 74.78,73.17 |q Malignant Militia |future
 step
 goto 21.04,82.23
 kill Feremuzh |q Malignant Militia |future
-|tip Manually skip to the next step.
 step
 goto 41.59,30.85 |q Malignant Militia |future
 step
 goto 22.76,11.55
 'Open _Alik'r Desert_ |q Malignant Militia |future
-|tip Manually skip to the next step.
 step
 goto alikr_base 66.35,38.91
 wayshrine Sep's Spine
@@ -25589,7 +24687,6 @@ turnin Trials of the Hero
 step
 goto 75.59,56.82
 'Use _Portal_ |q The Search for Shiri |future
-|tip Manually skip to the next step.
 step
 goto 73.67,50.92
 talk Captain Rawan
@@ -25612,7 +24709,6 @@ talk Darius |q Honoring the Dishonored/Talk to Darius
 step
 goto 83.12,58.06
 'Open _Sandblown Mine_ |q The Real Snake |future
-|tip Manually skip to the next step.
 step
 goto sandblownmine_base 31.84,41.87 |q The Real Snake |future
 step
@@ -25627,19 +24723,15 @@ goto 73.54,44.70 |q Honoring the Dishonored/Examine Remains to Locate Zariya's B
 step
 goto 85.41,34.66
 'Use _Skyshard_ |q Honoring the Dishonored/Examine Remains to Locate Zariya's Body
-|tip Manually skip to the next step.
 step
 goto 90.25,67.30
 kill Mirudda |q Honoring the Dishonored/Examine Remains to Locate Zariya's Body
-|tip Manually skip to the next step.
 step
 'Open _Alik'r Desert_ Map
 'Travel to _Shrikes' Aerie_ |q Honoring the Dishonored/Examine Remains to Locate Zariya's Body
-|tip Manually skip to the next step.
 step
 goto alikr_base 88.11,54.89
 'Use _Skyshard_ |q Honoring the Dishonored/Examine Remains to Locate Zariya's Body
-|tip Manually skip to the next step.
 step
 goto 88.21,54.90
 'Examine _Zariya_ |q Honoring the Dishonored/Examine Remains to Locate Zariya's Body
@@ -25656,7 +24748,6 @@ goto 87.54,56.71
 step
 goto 90.09,52.13
 'Open _Yldzuun_ |q Honoring the Dishonored/Talk to Darius
-|tip Manually skip to the next step.
 step
 goto yldzuun_base 32.07,32.13 |q Honoring the Dishonored/Talk to Darius
 step
@@ -25666,15 +24757,12 @@ goto 73.55,17.70 |q Honoring the Dishonored/Talk to Darius
 step
 goto 69.44,33.00
 'Use _Skyshard_ |q Honoring the Dishonored/Talk to Darius
-|tip Manually skip to the next step.
 step
 goto 82.63,77.96
 kill Captain Candidus |q Honoring the Dishonored/Talk to Darius
-|tip Manually skip to the next step.
 step
 'Open _Alik'r Desert_ Map
 'Travel to _Shrikes' Aerie_ |q Honoring the Dishonored/Talk to Darius
-|tip Manually skip to the next step.
 step
 goto alikr_base 84.83,54.21
 talk Darius
@@ -25688,7 +24776,6 @@ step
 goto 83.22,50.87
 'Use _Shrikes' Aerie_
 'Travel to _HoonDing's Watch_ |q Feathered Fiends |future
-|tip Manually skip to the next step.
 step
 goto kozanset_base 44.10,72.99
 talk Gold Coast Scout
@@ -25697,13 +24784,11 @@ step
 goto 52.67,62.34
 |tip Watch the dialogue.
 talk Kabrahla |q Feathered Fiends/Talk to Townsfolk about the Harpy Situation
-|tip Manually skip to the next step.
 step
 goto 61.21,62.82
 |tip On the roof of the building.
 'Open _Tampered Crate_
 talk Zihlran |q Feathered Fiends/Talk to Townsfolk about the Harpy Situation
-|tip Manually skip to the next step.
 step
 goto 50.41,51.85 |q Feathered Fiends/Talk to Townsfolk about the Harpy Situation
 step
@@ -25719,7 +24804,6 @@ talk Magistrate Andrin at-Lehiel |q Feathered Fiends/Talk to Magistrate Andrin a
 step
 goto 58.19,54.86
 talk Leja at-Lehiel |q Feathered Fiends/Talk to Leja at-Lehiel in Her Home
-|tip Manually skip to the next step.
 step
 goto 43.57,37.88
 'Open _Leja's House_ |q Feathered Fiends/Talk to Leja at-Lehiel in Her Home
@@ -25762,7 +24846,6 @@ step
 goto 65.20,33.37
 |tip On the roof of the building.
 'Use _Skyshard_ |q Feathered Fiends/Bring the Harpy Eggs to Leja at-Lehiel in Town
-|tip Manually skip to the next step.
 step
 goto 54.38,31.61
 talk Joroh at-Nazdar
@@ -25789,7 +24872,6 @@ talk Magistrate Andrin at-Lehiel |q Feathered Fiends/Talk to Magistrate Andrin a
 step
 goto alikr_base 79.74,47.76 
 'Examine _Villager_ |q Feathered Fiends/Search for Leja by the Harpy Nests
-|tip Manually skip to the next step.
 step
 goto 81.17,47.48 |q Feathered Fiends/Search for Leja by the Harpy Nests
 step
@@ -25803,7 +24885,6 @@ talk Leja at-Lehiel |q Feathered Fiends/Talk to Leja at-Lehiel
 step
 goto 80.22,45.30
 talk Harpy |q Feathered Fiends/Find Magistrate Andrin at-Lehiel |future
-|tip Manually skip to the next step.
 step
 goto kozanset_base 51.87,40.22
 |tip Watch the dialogue.
@@ -25834,7 +24915,6 @@ turnin Feathered Fiends
 step
 goto alikr_base 75.16,40.92
 'Use _Skyshard_ |q The Search for Shiri/Find Nahirah's House
-|tip Manually skip to the next step.
 step
 goto kozanset_base 78.78,18.78 |q The Search for Shiri/Find Nahirah's House
 step
@@ -25902,7 +24982,6 @@ step
 goto 84.45,32.32
 |tip Go downstairs.
 'Open _Smuggling Tunnel_ |q Imperial Incursion/.*Collect Barrels of Kindlepitch.* |count 1
-|tip Manually skip to the next step.
 step
 goto smugglerkingtunnel_base 23.69,46.64
 |tip All around this area.
@@ -25921,7 +25000,6 @@ goto 73.29,50.12
 step
 goto 64.61,68.75
 'Open _Satakalaam_ |q Imperial Incursion/Talk to General Thoda
-|tip Manually skip to the next step.
 step
 goto alikr_base 84.02,34.07
 talk General Thoda
@@ -25977,18 +25055,15 @@ talk Prince Azah |q Amputating the Hand/Rescue Prince Azah
 step
 goto 81.07,30.44
 'Open _Tomb_ |q Amputating the Hand/Reclaim Ansei Maja's Ward
-|tip Manually skip to the next step.
 step
 goto 81.31,29.57
 'Take _Ansei Maja's Ward_ |q Amputating the Hand/Reclaim Ansei Maja's Ward
 step
 goto 81.09,30.37
 'Open _Tomb_ |q Amputating the Hand/Find Throne Keeper Farvad
-|tip Manually skip to the next step.
 step
 goto 80.02,31.24
 'Open _Motalion Necropolis_ |q Amputating the Hand/Find Throne Keeper Farvad
-|tip Manually skip to the next step.
 step
 goto 78.25,30.97 |q Amputating the Hand/Find Throne Keeper Farvad
 step
@@ -25996,14 +25071,12 @@ goto 76.25,27.82 |q Amputating the Hand/Find Throne Keeper Farvad
 step
 goto 79.21,26.58
 'Open _Tomb of Blessed Interment_ |q Amputating the Hand/Find Throne Keeper Farvad |future
-|tip Manually skip to the next step.
 step
 goto 81.18,25.53
 talk Throne Keeper Farvad |q Amputating the Hand/Rescue Farvad |future
 step
 goto 81.07,25.29
 'Open _Sepulcher of Blessed Interment_ |q Amputating the Hand/Help Farvad Cleanse the Ward
-|tip Manually skip to the next step.
 step
 goto 81.27,24.52
 kill the enemies that attack in waves |q Amputating the Hand/Help Farvad Cleanse the Ward
@@ -26025,7 +25098,6 @@ step
 goto 77.47,29.84
 |tip Watch the dialogue.
 'Open _Suturah's Crypt_ |q Amputating the Hand/Enter the Final Tomb |future
-|tip Manually skip to the next step.
 step
 goto suturahs_crypt_base 50.79,73.83
 kill Shiri
@@ -26036,7 +25108,6 @@ goto 50.79,73.83
 step
 goto 36.06,8.93
 'Open _Motalion Necropolis_ |q Amputating the Hand/Meet Your Friends Outside |future
-|tip Manually skip to the next step.
 step
 goto alikr_base 77.42,29.61
 talk Ansei Halelah
@@ -26045,7 +25116,6 @@ accept Restoring the Ansei Wards
 step
 goto 77.46,29.62
 'Enter _Portal to the Impervious Vault_ |q Restoring the Ansei Wards/Return to Sentinel |future
-|tip Manually skip to the next step.
 step
 goto imperviousvault_base 74.50,32.20
 talk King Fahara'jad |q Restoring the Ansei Wards/Talk to King Fahara'jad |future
@@ -26067,11 +25137,9 @@ accept Kingdom in Mourning
 step
 goto 77.92,51.54
 talk Gabrielle Benele |q Kingdom in Mourning/Find the Stables in Evermore
-|tip Manually skip to the next step.
 step
 goto 78.21,52.44
 'Use _Portal to Evermore_ |q Kingdom in Mourning/Find the Stables in Evermore
-|tip Manually skip to the next step.
 step
 goto evermore_base 24.08,59.86
 talk Sergeant Antieve
@@ -26097,7 +25165,6 @@ goto 36.22,66.43 |q Conflicted Emotions |future
 step
 goto 35.48,67.99
 'Use _Skyshard_ |q Conflicted Emotions |future
-|tip Manually skip to the next step.
 step
 goto 23.86,60.14 |q Conflicted Emotions |future
 step
@@ -26111,7 +25178,6 @@ goto 48.71,35.34 |q Conflicted Emotions |future
 step
 goto 50.85,34.08
 'Open _Dragonstar Caravan Company_ |q Conflicted Emotions |future
-|tip Manually skip to the next step.
 step
 goto 50.85,34.08
 |tip Go downstairs.
@@ -26120,7 +25186,6 @@ accept Conflicted Emotions
 step
 goto 50.46,33.68
 'Open _Evermore_ |q A Grave Matter |future
-|tip Manually skip to the next step.
 step
 goto 65.17,21.22
 talk Llotha Nelvani
@@ -26156,12 +25221,10 @@ step
 goto 46.63,37.16
 'Use _Eastern Evermore_
 'Travel to _The Harborage_ in Glenumbra |q Valley of Blades/Enter The Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.50,79.27
 'Open _The Harborage_ |q Valley of Blades/Enter The Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 67.23,62.74
@@ -26170,12 +25233,10 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan |future
 step
 goto 69.80,60.90
 'Use _Portal to Valley of Blades_ |q Valley of Blades/Travel to the Valley of Blades |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 'Next to you:
 talk Sai Sahan |q Valley of Blades/Enter the Abbey of Blades |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto valleyofblades1_base 26.20,18.90 |q Valley of Blades/Enter the Abbey of Blades
@@ -26212,12 +25273,11 @@ goto 58.54,48.89 |q Valley of Blades/Enter the Ancestral Crypt
 |only Daggerfall Covenant
 step
 goto 74.43,44.86
-'Open _Ancestral Crypt_ |q Valley of Blades/Enter the Ancestral Crypt
+'Open _Ancestral Crypt_ |q Valley of Blades/Enter the Ancestral Crypt |future
 |only Daggerfall Covenant
 step
 'Next to you:
-talk Sai Sahan |q Valley of Blades/Find the Ring of Stendarr's Mercy
-|tip Manually skip to the next step.
+talk Sai Sahan |q Valley of Blades/Find the Ring of Stendarr's Mercy |future
 |only Daggerfall Covenant
 step
 goto valleyofblades2_base 30.10,49.60 |q Valley of Blades/Find the Ring of Stendarr's Mercy
@@ -26242,7 +25302,6 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan
 step
 goto 72.65,49.20
 'Use _Portal to The Harborage_ |q Valley of Blades/Return to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 67.08,65.31
@@ -26252,7 +25311,6 @@ turnin Valley of Blades
 step
 goto 25.85,26.71
 'Open _Glenumbra_ |q Shadow of Sancre Tor |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 71.30,66.36
@@ -26262,7 +25320,6 @@ accept Shadow of Sancre Tor
 step
 goto glenumbra_base 35.51,79.29
 'Open _The Harborage_ |q Shadow of Sancre Tor/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 67.08,65.31
@@ -26273,14 +25330,20 @@ goto 70.00,64.06
 talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Daggerfall Covenant
 step
-goto 69.05,59.73
-'Use _Portal to Sancre Tor_ |q Shadow of Sancre Tor/Enter Portal to Sancre Tor |future
-|tip Manually skip to the next step.
+goto 70.00,64.06
+'Wait for _Varen to Open the Portal_ |q Shadow of Sancre Tor/Wait for Varen to Open the Portal
 |only Daggerfall Covenant
 step
-goto sancretor1_base 44.88,67.60
-|tip Watch the dialogue.
-talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan |future
+goto 69.05,59.73
+'Use _Portal to Sancre Tor_ |q Shadow of Sancre Tor/Enter Portal to Sancre Tor |future
+|only Daggerfall Covenant
+step
+goto sancretor1_base 45.16,65.23
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco |future
+|only Daggerfall Covenant
+step
+goto 44.88,67.60
+talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Daggerfall Covenant
 step
 goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
@@ -26288,17 +25351,22 @@ goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
 step
 goto 47.97,91.18
 'Open _Sancre Tor Interior_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto sancretor2_base 59.22,89.65
 'Open _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto sancretor3_base 45.64,54.13
-|tip Watch the dialogue.
-kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions |future
+goto sancretor3_base 40.56,54.36
+'Go to the _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
+|only Daggerfall Covenant
+step
+goto 40.56,54.36
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Daggerfall Covenant
+step
+goto 45.64,54.13
+kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions
 |only Daggerfall Covenant
 step
 goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
@@ -26306,13 +25374,18 @@ goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
 step
 goto 86.10,44.71
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto sancretor4_base 52.55,60.97
-|tip Watch the dialogue.
-talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan |future
-|tip Manually skip to the next step.
+goto sancretor4_base 46.41,67.70
+'Continue to the _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
+|only Daggerfall Covenant
+step
+goto 46.48,63.06
+'Wait for Sai to _Catch His Breath_ |q Shadow of Sancre Tor/Wait for Sai to Catch His Breath
+|only Daggerfall Covenant
+step
+goto 52.55,60.97
+talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Daggerfall Covenant
 step
 goto 45.85,61.24
@@ -26341,7 +25414,6 @@ goto 54.61,35.96 |q Shadow of Sancre Tor/Go to the Reman Vault
 step
 goto 89.94,51.33
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Go to the Reman Vault
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto sancretor4_base 68.49,49.26 |q Shadow of Sancre Tor/Go to the Reman Vault
@@ -26353,7 +25425,6 @@ goto 80.68,65.81
 step
 goto sancretor5_base 61.32,40.31
 'Use _3, 1, 2_ |q Shadow of Sancre Tor/Consecrate the Shrine in the Reman Vault
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 37.81,68.52
@@ -26365,21 +25436,26 @@ goto 58.23,65.50 |q Shadow of Sancre Tor/Continue to the Vault Antechamber
 step
 goto 49.95,13.37
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto sancretor4_base 52.54,11.46
 'Open _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto sancretor7_base 50.37,62.10
-kill the waves of enemies that attack you |q Shadow of Sancre Tor/Defeat the Undead |future
+'Continue to the _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
+|only Daggerfall Covenant
+step
+goto 50.37,62.10
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Daggerfall Covenant
+step
+goto 50.37,62.10
+kill the waves of enemies that attack you |q Shadow of Sancre Tor/Defeat the Undead
 |only Daggerfall Covenant
 step
 goto 57.35,43.53
 'Open _Gate_ |q Shadow of Sancre Tor/Enter the Vault of Kings
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 33.07,18.65
@@ -26399,12 +25475,11 @@ kill Mannimarco |q Shadow of Sancre Tor/Defeat Mannimarco
 |only Daggerfall Covenant
 step
 goto 23.53,50.60
-'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Take the Amulet of Kings
+'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Collect the Amulet of Kings
 |only Daggerfall Covenant
 step
 goto 18.72,50.49
-'Use _Portal to Harborage_ |q Shadow of Sancre Tor/Return to the Harborage
-|tip Manually skip to the next step.
+'Use _Portal to Harborage_ |q Shadow of Sancre Tor/Return to the Harborage |future
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.80,65.21
@@ -26414,7 +25489,6 @@ turnin Shadow of Sancre Tor
 step
 'Open _Bangkorai_ Map
 'Travel to _Eastern Evermore_ |q The Mad God's Bargain |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto evermore_base 69.59,37.38 |q The Mad God's Bargain |future
@@ -26455,15 +25529,18 @@ goto 64.01,46.08
 step
 goto 64.04,46.20
 'Use _Portal to Eyevea_ |q The Mad God's Bargain/Enter Portal to Eyevea |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto eyevea_base 83.99,37.81
 talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor |future
 |only Daggerfall Covenant
 step
+goto 53.04,48.46
+'Find _Shalidor_ |q The Mad God's Bargain/Find Shalidor at the Guild Hall
+|only Daggerfall Covenant
+step
 goto 52.45,48.39
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Daggerfall Covenant
 step
 goto 52.98,47.93
@@ -26478,7 +25555,7 @@ kill Tazzak
 'Take _Crystal_ |q The Mad God's Bargain/Close the Southeast Portal
 |only Daggerfall Covenant
 step
-goto 82.00,60.35 |q The Mad God's Bargain/Close the Northeast Portal
+goto 81.63,60.50 |q The Mad God's Bargain/Close the Northeast Portal
 |only Daggerfall Covenant
 step
 goto 69.35,25.80
@@ -26513,22 +25590,27 @@ goto 51.50,43.75
 |only Daggerfall Covenant
 step
 goto 52.99,47.80
-talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor
+talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor |future
 |only Daggerfall Covenant
 step
 goto 51.62,48.25
 'Open _Mages Guild Hall_ |q The Mad God's Bargain/Enter the Guildhall |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto 47.60,47.39
-|tip Watch the dialogue.
-kill Haskill |q The Mad God's Bargain/Defeat Haskill |future
+'Confront _Sheogorath_ |q The Mad God's Bargain/Confront Sheogorath |future
+|only Daggerfall Covenant
+step
+goto 47.60,47.39
+kill Haskill |q The Mad God's Bargain/Defeat Haskill
+|only Daggerfall Covenant
+step
+goto 46.78,47.24
+'Watch the _Confrontation_ |q The Mad God's Bargain/Watch the Confrontation
 |only Daggerfall Covenant
 step
 goto 46.29,47.35
-|tip Watch the dialogue.
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Daggerfall Covenant
 step
 goto 46.84,47.20
@@ -26537,6 +25619,7 @@ turnin The Mad God's Bargain
 |only Daggerfall Covenant
 step
 goto 52.70,48.52
+|tip Go Outside.
 talk Arch-Mage Shalidor
 accept The Arch-Mage's Boon
 |only Daggerfall Covenant
@@ -26554,7 +25637,6 @@ step
 goto 86.59,35.76
 'Use _Eyevea_
 'Travel to _Eastern Evermore_ in Bangkorai |q Will of the Council |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto evermore_base 71.08,54.04 |q Will of the Council |future
@@ -26567,7 +25649,6 @@ goto 46.00,61.04 |q Will of the Council |future
 |only Daggerfall Covenant
 step
 goto 49.72,57.94
-|tip Fighters Guild has to be at Rank 5 if not Grind Dolmen's until Rank 5.
 |tip Go upstairs inside the Fighters Guild.
 talk Aelif
 accept Will of the Council
@@ -26575,10 +25656,113 @@ accept Will of the Council
 step
 goto 49.22,58.24
 'Use _Portal to Earth Forge_ |q Will of the Council/Enter Portal to the Earth Forge |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-
+goto theearthforge_base 73.60,40.98 |q Will of the Council/Follow Aelif into the Forge |future
+|only Daggerfall Covenant
+step
+goto 41.72,24.17
+'Follow _Aelif into the Forge_ |q Will of the Council/Follow Aelif into the Forge
+|only Daggerfall Covenant
+step
+goto 38.28,24.15
+talk Merric at-Aswala |q Will of the Council/Talk to Merric
+|only Daggerfall Covenant
+step
+goto 40.61,24.33
+'Wait for _Aelif_ |q Will of the Council/Wait for Aelif
+|only Daggerfall Covenant
+step
+goto 39.03,24.29
+'Take _Prismatic Weapon_ |q Will of the Council/Take the Prismatic Weapon
+|only Daggerfall Covenant
+step
+goto 39.70,24.47
+'Use _Portal to Halls of Submission_ |q Will of the Council/Enter Portal to Halls of Submission |future
+|only Daggerfall Covenant
+step
+goto hallsofsubmission_base 10.69,30.51 |q Will of the Council/Explore the Halls |future
+|only Daggerfall Covenant
+step
+goto 16.82,24.50 |q Will of the Council/Explore the Halls
+|only Daggerfall Covenant
+step
+goto 19.79,38.78
+'Open _Halls of Submission_ |q Will of the Council/Explore the Halls
+|only Daggerfall Covenant
+step
+goto 19.80,43.17
+'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
+|only Daggerfall Covenant
+step
+goto 18.94,49.00
+'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
+|only Daggerfall Covenant
+step
+goto 37.24,48.56
+'Open _Outer Courtyard_ |q Will of the Council/Confront Sees-All-Colors |future
+|only Daggerfall Covenant
+step
+goto 65.33,50.42
+talk Sees-All-Colors |q Will of the Council/Confront Sees-All-Colors
+|only Daggerfall Covenant
+step
+goto 65.33,50.42
+|tip Watch the dialogue.
+talk Sees-All-Colors |q Will of the Council/Decide the Fate of Sees-All-Colors
+|only Daggerfall Covenant
+step
+goto 66.57,67.06
+'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts |future
+|only Daggerfall Covenant
+step
+goto 88.49,52.31
+'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
+|only Daggerfall Covenant
+step
+goto 69.28,28.33
+'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
+|only Daggerfall Covenant
+step
+goto 67.99,48.11
+kill Aelif |q Will of the Council/Kill Aelif
+|only Daggerfall Covenant
+step
+goto 66.27,48.60
+talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir Iceblade 
+|only Daggerfall Covenant
+step
+goto 66.86,50.04
+'Destroy _Mortuum Vivicus_ |q Will of the Council/Destroy the Mortuum Vivicus
+|only Daggerfall Covenant
+step
+goto theearthforge_base 39.03,22.38
+talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir |future
+|only Daggerfall Covenant
+step
+goto 39.42,24.98
+talk Countess Hakruba |q Will of the Council/Talk to Countess Hakruba
+|only Daggerfall Covenant
+step
+goto 39.61,24.38
+'Observe the _Council's Justice_ |q Will of the Council/Observe the Council's Justice
+|only Daggerfall Covenant
+step
+goto 72.77,26.21 |q Will of the Council/Follow Merric out of the Earth Forge
+|only Daggerfall Covenant
+step
+goto 73.56,44.07
+'Follow _Merric out of the Earth Forge_ |q Will of the Council/Follow Merric out of the Earth Forge
+|only Daggerfall Covenant
+step
+goto 73.56,44.07
+talk Merric at-Aswala |q Will of the Council/Talk to Merric
+|only Daggerfall Covenant
+step
+goto 73.44,45.35
+'Use _Portal to the Guildhall_ |q Will of the Council/Return to the Guild Hall |future
+|only Daggerfall Covenant
+step
 goto evermore_base 49.68,57.79
 talk Jofnir Iceblade
 turnin Will of the Council
@@ -26586,12 +25770,10 @@ turnin Will of the Council
 step
 'Open _Glenumbra_ Map
 'Travel to _The Harborage_ |q Council of the Five Companions/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.51,79.29
 'Open _The Harborage_ |q Council of the Five Companions/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 66.79,65.21
@@ -26630,7 +25812,6 @@ turnin Council of the Five Companions
 step
 'Open _Bangkorai_ Map
 'Travel to _Eastern Evermore_ |q Messages Across Tamriel |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto bangkorai_base 50.09,34.74 |q Beyond the Call |future
@@ -26664,7 +25845,6 @@ talk Wyress Asteria |q Beyond the Call/Talk to Wyress Asteria |future
 step
 goto 50.20,23.25
 'Open _Ruins_ |q Beyond the Call/Talk to Wyress Delphique
-|tip Manually skip to the next step.
 step
 goto 50.41,24.42
 talk Wyress Delphique |q Beyond the Call/Talk to Wyress Delphique
@@ -26678,7 +25858,6 @@ talk Wyress Delphique |q Beyond the Call/Talk to Wyress Delphique
 step
 goto 50.40,22.25
 'Open _Northglen_ |q Beyond the Call/.*Destroy the Markers.* |count 1
-|tip Manually skip to the next step.
 step
 goto 49.02,23.24 |q Beyond the Call/.*Destroy the Markers.* |count 1
 step
@@ -26715,7 +25894,6 @@ goto 49.23,31.18
 step
 goto 49.13,31.19
 'Use _Elgenie's Poultice_ |q Beyond the Call/Return to the Evermore Camp
-|tip Manually skip to the next step.
 step
 goto 46.19,28.82 |q Beyond the Call/Return to the Evermore Camp
 step
@@ -26767,7 +25945,6 @@ kill Arnitole's Anger |q Conflicted Emotions/Recover Arnitole's Anger
 step
 goto 58.23,24.75
 'Use _Skyshard_ |q Conflicted Emotions/Recover Arnitole's Happiness
-|tip Manually skip to the next step.
 step
 goto 59.42,24.03
 talk Arnitole's Happiness |q Conflicted Emotions/Recover Arnitole's Happiness
@@ -26798,7 +25975,6 @@ goto 53.20,16.37
 step
 goto 51.97,16.80
 'Open _Bisnensel_ |q Mistress of the Lake/.*Investigate the Essence Trough.* |count 1
-|tip Manually skip to the next step.
 step
 goto bisnensel_base 65.03,54.75 |q Mistress of the Lake/.*Investigate the Essence Trough.* |count 1
 step
@@ -26883,7 +26059,6 @@ talk Herald Kixathi |q Sunken Knowledge/Talk to Herald Kixathi
 step
 goto 20.52,36.25
 'Open _Nereid's Sanctum_ |q Sunken Knowledge/Search the Nereid's Lair for Relics
-|tip Manually skip to the next step.
 step
 goto 21.20,30.54
 'Search _Nereid's Altar_ |q Sunken Knowledge/Search the Nereid's Lair for Relics
@@ -26893,7 +26068,6 @@ talk Lorelia |q Sunken Knowledge/Talk to the Nereid
 step
 goto 20.67,35.22
 'Open _Bisnensel_ |q Sunken Knowledge/Talk to Herald Kixathi
-|tip Manually skip to the next step.
 step
 goto 20.66,36.58
 talk Herald Kixathi |q Sunken Knowledge/Talk to Herald Kixathi
@@ -26929,7 +26103,6 @@ goto 65.13,50.33 |q The Charge of Evermore |future
 step
 goto 65.13,47.94
 'Open _Halcyon Lake_ |q The Charge of Evermore |future
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 52.48,8.54
 wayshrine Halcyon Lake
@@ -26959,14 +26132,12 @@ goto 41.56,23.08 |q The Charge of Evermore/.*Check the Fortifications.*
 step
 goto 42.32,24.37 |q The Charge of Evermore/.*Check the Fortifications.*
 'Take _Bucket_ |q The Charge of Evermore/.*Check the Fortifications.*
-|tip Manually skip to the next step.
 step
 goto 41.57,23.41
 'Extinguish _Fortifications_ |q The Charge of Evermore/.*Check the Fortifications.* |count 2
 step
 goto 40.32,20.19
 'Open _Medya Zurric's Home_ |q The Charge of Evermore/Talk to Theo
-|tip Manually skip to the next step.
 step
 goto 39.81,20.11
 talk Squire Theo Rocque |q The Charge of Evermore/Talk to Theo
@@ -26976,7 +26147,6 @@ goto 39.83,20.14
 step
 goto 39.92,20.15
 'Examine _Dining Area_ |q The Charge of Evermore/Investigate Sir Etienne's Fate
-|tip Manually skip to the next step.
 step
 goto 39.83,20.38
 'Examine _Vital Records, 2E 540—2E 542_ |lorebook Vital Records, 2E 541—2E 542/3/7/73
@@ -26989,7 +26159,6 @@ talk Squire Theo Rocque |q The Charge of Evermore/Talk to Theo
 step
 goto 39.98,20.26
 'Open _Murcien's Hamlet_ |q The Charge of Evermore/Talk to Rolbert Foucher
-|tip Manually skip to the next step.
 step
 goto 40.91,24.73
 talk Rolbert Foucher |q The Charge of Evermore/Talk to Rolbert Foucher
@@ -26998,7 +26167,6 @@ goto 34.14,25.61 |q Claim to Fame |future
 step
 goto 33.18,26.94
 'Open _Torog's Spite_ |q Claim to Fame |future
-|tip Manually skip to the next step.
 step
 goto murciensclaim_base 47.30,65.50
 'Examine _Letter from Historian Maaga_
@@ -27008,7 +26176,6 @@ goto 31.50,57.86 |q Claim to Fame/Look for a Letter Claiming Credit
 step
 goto 18.19,23.48
 'Use _Skyshard_ |q Claim to Fame/Look for a Letter Claiming Credit
-|tip Manually skip to the next step.
 step
 goto 57.19,14.09
 'Examine _Borzugh's Letter_ |q Claim to Fame/Look for a Letter Claiming Credit
@@ -27019,11 +26186,9 @@ step
 goto 62.41,35.55
 |tip Go up the ramp.
 kill Lorogdu gra-Gulash |q Claim to Fame/Talk to Historian Maaga in Evermore
-|tip Manually skip to the next step.
 step
 goto 53.90,45.32
 'Open _Torog's Spite_ |q Claim to Fame/Talk to Historian Maaga in Evermore
-|tip Manually skip to the next step.
 step
 goto 52.82,63.72 |q Claim to Fame/Talk to Historian Maaga in Evermore
 step
@@ -27031,18 +26196,15 @@ goto 40.85,70.38 |q Claim to Fame/Talk to Historian Maaga in Evermore
 step
 goto 32.92,90.66
 'Open _Bangkorai_ |q Claim to Fame/Talk to Historian Maaga in Evermore
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 40.12,21.89
 'Open _Abandoned House_ |q The Charge of Evermore/Search Inside Houses
-|tip Manually skip to the next step.
 step
 goto 39.59,21.96
 'Examine _The Reachmen Are Coming!_ |q The Charge of Evermore/Search Inside Houses
 step
 goto 40.03,21.89
 'Open _Murcien's Hamlet_ |q The Charge of Evermore/Find the Site Medya Visits
-|tip Manually skip to the next step.
 step
 goto 43.73,21.20
 'Examine _Grisly Totem_ |q The Charge of Evermore/Find the Site Medya Visits
@@ -27059,7 +26221,6 @@ turnin The Charge of Evermore
 step
 'Open _Bangkorai_ Map
 'Travel to _Halcyon Lake_ |q Destroying the Dark Witnesses/Find the Wyresses in Jackdaw Cove
-|tip Manually skip to the next step.
 step
 goto 57.26,9.30
 talk Wyress Freyda
@@ -27069,7 +26230,6 @@ step
 goto 52.52,8.46
 'Use _Halcyon Lake_
 'Travel to _Eastern Evermore_ |q Dark Wings/Speak to Phylgaux
-|tip Manually skip to the next step.
 step
 goto evermore_base 71.00,53.98 |q Dark Wings/Speak to Phylgaux
 step
@@ -27081,7 +26241,6 @@ goto 58.96,48.28 |q Claim to Fame/Talk to Historian Maaga in Evermore
 step
 goto 44.33,41.51
 'Open _Anchor's Point Inn_ |q Claim to Fame/Talk to Historian Maaga in Evermore
-|tip Manually skip to the next step.
 step
 goto 38.33,43.05
 |tip Go upstairs.
@@ -27111,7 +26270,6 @@ wayshrine Bangkorai Pass
 step
 goto 45.43,50.41
 'Open _Crypt of the Exiles_ |q A Favor Between Kings |future
-|tip Manually skip to the next step.
 step
 goto cryptoftheexiles_base 92.85,75.86 |q A Favor Between Kings |future
 step
@@ -27127,7 +26285,6 @@ goto 68.85,45.79 |q A Favor Between Kings/Recover the Memory Stone
 step
 goto 67.78,33.71
 'Use _Skyshard_ |q A Favor Between Kings/Recover the Memory Stone
-|tip Manually skip to the next step.
 step
 goto 78.66,33.41 |q A Favor Between Kings/Recover the Memory Stone
 step
@@ -27144,11 +26301,9 @@ goto 26.78,42.75 |q A Favor Between Kings/Talk to Madaima
 step
 goto 18.11,59.44
 kill Ulbazar Thief-Lord |q A Favor Between Kings/Talk to Madaima
-|tip Manually skip to the next step.
 step
 'Open _Bangkorai_ Map
 'Travel to _Bangkorai Pass_ |q A Favor Between Kings/Talk to Madaima
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 49.09,51.09
 'Examine _Ancient Scrolls of the Dwemer IV_ |lorebook Ancient Scrolls of the Dwemer IV/1/12/16
@@ -27157,23 +26312,18 @@ goto 47.17,45.84 |q The Waking Darkness/Talk to Prince Adrien |future
 step
 goto 45.33,46.00
 talk Prince Adrien |q The Waking Darkness/Talk to Prince Adrien |future
-|tip Manually skip to the next step.
 step
 goto 45.32,46.60
 'Open _Royal Crypt_ |q The Waking Darkness/Investigate the Royal Crypt
-|tip Manually skip to the next step.
 step
 goto 34.91,48.14
 'Examine _Coffin_ |q The Waking Darkness/Investigate the Royal Crypt
-|tip Manually skip to the next step.
 step
 goto 34.89,48.56
 'Examine _Coffin_ |q The Waking Darkness/Investigate the Royal Crypt
-|tip Manually skip to the next step.
 step
 goto 35.63,48.11
 'Examine _Coffin_ |q The Waking Darkness/Investigate the Royal Crypt
-|tip Manually skip to the next step.
 step
 goto 35.64,48.56
 'Examine _Coffin_ |q The Waking Darkness/Investigate the Royal Crypt
@@ -27183,7 +26333,6 @@ talk Mysterious Voice |q The Waking Darkness/Examine the Candle Holder
 step
 goto 35.26,47.83
 'Open _Pelin Graveyard_ |q The Waking Darkness/Talk to Prince Adrien
-|tip Manually skip to the next step.
 step
 goto 45.29,46.21
 talk Prince Adrien |q The Waking Darkness/Talk to Prince Adrien
@@ -27269,11 +26418,9 @@ goto 38.94,44.77 |q The Waking Darkness/Find a Way into the Church
 step
 goto 37.69,44.84
 'Use _Skyshard_ |q The Waking Darkness/Find a Way into the Church
-|tip Manually skip to the next step.
 step
 goto 36.52,45.93
 'Search _Loose Soil_ |q The Waking Darkness/Find a Way into the Church
-|tip Manually skip to the next step.
 step
 goto 39.05,45.94
 'Open _Pelin Church_ |q The Waking Darkness/Find a Way into the Church
@@ -27283,14 +26430,12 @@ talk Prince Adrien |q The Waking Darkness/Talk to Prince Adrien |future
 step
 goto 37.59,45.91
 'Open _Pelin Church Crypt_ |q The Waking Darkness/Destroy Preinrha
-|tip Manually skip to the next step.
 step
 goto 37.90,45.91
 kill Preinrha |q The Waking Darkness/Destroy Preinrha
 step
 goto 39.22,46.37
 'Climb _Pelin Church_ |q The Waking Darkness/Talk to Prince Adrien
-|tip Manually skip to the next step.
 step
 goto 37.84,45.90
 talk Prince Adrien |q The Waking Darkness/Talk to Prince Adrien
@@ -27302,7 +26447,6 @@ turnin The Waking Darkness
 step
 goto 38.92,45.90
 'Open _Pelin Graveyard_ |q A City in Black/Collect Strastnoc's Head
-|tip Manually skip to the next step.
 step
 goto 37.50,44.00 |q A City in Black/Collect Strastnoc's Head |tip Drop down carefully.
 step
@@ -27340,7 +26484,6 @@ step
 goto 39.23,51.67
 |tip Go outside.
 'Open _St. Pelin's Sanctuary_ |q A City in Black/Talk to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto 34.21,50.37
 talk Queen Arzhela |q A City in Black/Talk to Queen Arzhela
@@ -27356,7 +26499,6 @@ step
 goto 25.89,21.51
 |tip On the deck of the ship.
 talk Strange Crow |q A City in Black/Investigate the Bjoulsae Queen
-|tip Manually skip to the next step.
 step
 goto 30.41,21.08
 |tip At the top of the ship.
@@ -27365,7 +26507,6 @@ talk Captain Ahnu.
 step
 goto 25.78,21.61
 'Open _Bjoulsae Queen_ |q A City in Black/Search the Ship's Hold
-|tip Manually skip to the next step.
 step
 goto 19.63,24.71
 'Search _Ship's Hold_ |q A City in Black/Search the Ship's Hold
@@ -27450,7 +26591,6 @@ step
 goto bangkorai_base 46.65,37.15
 'Use _Eastern Evermore_
 'Travel to _Halcyon Lake_ |q Heart of Evil |future
-|tip Manually skip to the next step.
 step
 goto 57.30,9.30
 talk Wyress Freyda
@@ -27463,7 +26603,6 @@ goto 60.65,10.00 |q Heart of Evil/.*Burn the Totems.* |count 1
 step
 goto 60.18,9.59
 'Use _Skyshard_ |q Heart of Evil/.*Burn the Totems.* |count 1
-|tip Manually skip to the next step.
 step
 goto 62.31,10.59
 'Burn _Dark Witness Totem_ |q Heart of Evil/.*Burn the Totems.* |count 1
@@ -27547,7 +26686,6 @@ talk Crow |q Heart of Evil/Talk to the Crow
 step
 goto 59.01,16.40
 'Open _Jackdaw Cove_ |q Heart of Evil/Talk to Wyress Rashan
-|tip Manually skip to the next step.
 step
 goto 60.08,14.80
 talk Wyress Rashan |q Heart of Evil/Talk to Wyress Rashan
@@ -27573,20 +26711,17 @@ turnin The Last Spriggan
 step
 'Open _Bangkorai_ Map
 'Travel to _Troll's Toothpick_ |q Troll's Dessert |future
-|tip Manually skip to the next step.
 step
 goto 70.49,20.72
 'Examine _The Glenmoril Wyrd_ |lorebook The Glenmoril Wyrd/1/4/10
 step
 goto 71.17,19.81
 'Open _Troll's Toothpick_ |q Troll's Dessert |future
-|tip Manually skip to the next step.
 step
 goto trollstoothpick_base 39.34,23.51 |q Troll's Dessert |future
 step
 goto 65.75,33.37
 'Use _Skyshard_ |q Troll's Dessert |future
-|tip Manually skip to the next step.
 step
 goto 61.51,40.53 |q Troll's Dessert |future
 step
@@ -27594,7 +26729,6 @@ goto 77.66,53.04 |q Troll's Dessert |future
 step
 goto 57.66,52.39
 kill Pale Squnque |q Troll's Dessert |future
-|tip Manually skip to the next step.
 step
 goto 48.95,75.74 |q Troll's Dessert |future
 step
@@ -27616,7 +26750,6 @@ goto 35.94,13.08
 step
 goto 39.04,13.21
 'Open _Bangkorai_ |q Troll's Dessert/Talk to Gluineth in Evermore
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 66.14,22.89
 talk Renoit Leonciele
@@ -27644,23 +26777,19 @@ talk Renoit Leonciele |q Freedom's Chains/Talk to Renoit Leonciele
 step
 goto 67.87,29.42
 talk Nizran |q Freedom's Chains/Investigate Kerbol's Hollow
-|tip Manually skip to the next step.
 step
 goto 68.72,30.27
 |tip Inside the building.
 'Search _Basket of Clothing_ |q Freedom's Chains/Investigate Kerbol's Hollow
-|tip Manually skip to the next step.
 step
 goto 67.83,30.08
 'Examine _The Book of Reason_ |lorebook The Book of Reason/3/5/77
 step
 goto 68.83,29.34
 'Examine _Tree Bar_ |q Freedom's Chains/Investigate Kerbol's Hollow
-|tip Manually skip to the next step.
 step
 goto 68.93,29.61
 talk Liranaire |q Freedom's Chains/Investigate Kerbol's Hollow
-|tip Manually skip to the next step.
 step
 goto 67.76,28.49
 'Examine _Dwemer Inquiries Volume I_ |lorebook Dwemer Inquiries Volume I/1/12/13
@@ -27727,7 +26856,6 @@ turnin Freedom's Chains
 step
 'Open _Bangkorai_ Map
 'Travel to _Eastern Evermore_ |q The Parley/Return to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto evermore_base 60.62,56.22 |q The Parley/Return to Queen Arzhela
 step
@@ -27751,7 +26879,6 @@ talk Gabrielle Benele |q The Parley/Tell Gabrielle to Open the Portal
 step
 goto 64.24,71.93
 'Use _Portal to Parley Site_ |q The Parley/Enter Portal to Parley Site |future
-|tip Manually skip to the next step.
 step
 goto nchuduabtharthreshold_base 46.99,39.09
 'Go to the _Strategic Position_ |q The Parley/Go to the Strategic Position |future
@@ -27765,7 +26892,6 @@ kill the enemies that attack |q The Parley/Defend the Queen
 step
 goto 47.21,50.42
 'Enter _Evermore Castle Portal_ |q The Parley/Return to Evermore Castle |future
-|tip Manually skip to the next step.
 step
 goto evermore_base 65.39,72.66
 talk Queen Arzhela |q The Parley/Talk to Queen Arzhela |future
@@ -27810,19 +26936,15 @@ talk Stenwick Gurles |q The Will of the Woods/Talk to Stenwick Gurles
 step
 goto 53.99,34.30
 'Use _Fairy Ring_ |q The Will of the Woods/Charge Stenwick's Amulet in the Fairy Rings
-|tip Manually skip to the next step.
 step
 goto 53.94,33.15
 'Use _Skyshard_ |q The Will of the Woods/Charge Stenwick's Amulet in the Fairy Rings
-|tip Manually skip to the next step.
 step
 goto 55.52,33.22
 'Use _Fairy Ring_ |q The Will of the Woods/Charge Stenwick's Amulet in the Fairy Rings
-|tip Manually skip to the next step.
 step
 goto 56.50,33.40
 'Use _Fairy Ring_ |q The Will of the Woods/Charge Stenwick's Amulet in the Fairy Rings
-|tip Manually skip to the next step.
 step
 goto 55.57,37.11
 'Use _Fairy Ring_ |q The Will of the Woods/Charge Stenwick's Amulet in the Fairy Rings
@@ -27846,7 +26968,6 @@ talk Stenwick Gurles |q The Will of the Woods/Talk to the Viridian Sentinel
 step
 goto 58.54,38.61
 talk Princess Elara |q The Will of the Woods/Find the Voice of the Forest
-|tip Manually skip to the next step.
 step
 goto 61.95,34.36 |q The Will of the Woods/Get a Spriggan Bud from the Voice of the Forest |future
 step
@@ -27902,7 +27023,6 @@ step
 goto 56.46,34.86
 |tip Watch the dialogue.
 talk Voice of the Forest |q The Will of the Woods/Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 56.49,35.68
 |tip Wait for Elara to gather the Mote. **Note Gather 4 motes**
@@ -27930,7 +27050,6 @@ talk Knight Commander Cheryline |q Raiders at the Crossing/Talk to Knight Comman
 step
 goto 55.98,47.59
 'Use _Skyshard_ |q Raiders at the Crossing/Talk to Silver-Paws
-|tip Manually skip to the next step.
 step
 goto 53.98,45.80
 talk Silver-Paws |q Raiders at the Crossing/Talk to Silver-Paws
@@ -27954,23 +27073,19 @@ step
 goto 64.41,42.16
 |tip Inside the crumbled tower.
 'Open _Viridian Watch_ |q We Live In Fear/Find Skyward-Eyes
-|tip Manually skip to the next step.
 step
 goto viridianwatch_base 33.08,21.74 |q We Live In Fear/Find Skyward-Eyes
 step
 goto 11.81,33.51
 'Use _Skyshard_ |q We Live In Fear/Find Skyward-Eyes
-|tip Manually skip to the next step.
 step
 goto 53.25,62.55 |q We Live In Fear/Find Skyward-Eyes
 step
 goto 71.96,49.06
 kill Curnard the Generous |q We Live In Fear/Find Skyward-Eyes
-|tip Manually skip to the next step.
 step
 goto 55.17,21.79
 'Open _Bangkorai_ |q We Live In Fear/Find Skyward-Eyes
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 65.46,49.19 |q We Live In Fear/Find Skyward-Eyes
 step
@@ -28066,7 +27181,6 @@ goto 44.96,56.25
 step
 goto 47.40,55.38
 'Open _Garrison Sewers_ |q Storming the Garrison/Enter the Sewer |future
-|tip Manually skip to the next step.
 step
 goto bangkoraigarrisonsewer_base 13.42,35.73 |q Storming the Garrison/Find the Gatehouse |future
 step
@@ -28084,14 +27198,12 @@ goto 68.22,41.47 |q Storming the Garrison/Find the Gatehouse
 step
 goto 81.38,44.70
 'Climb _Garrison Gatehouse_ |q Storming the Garrison/Find the Gatehouse |future
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 52.58,56.73
 'Use _Main Gate Switch_ |q Storming the Garrison/Activate the Main Gate Switch |future
 step
 goto 52.78,56.53
 'Open _Garrison Courtyard_ |q Storming the Garrison/Meet High King Emeric Outside
-|tip Manually skip to the next step.
 step
 goto 52.97,56.46
 talk High King Emeric |q Storming the Garrison/Meet High King Emeric Outside
@@ -28107,13 +27219,11 @@ goto 49.43,56.95
 step
 goto 48.95,57.65
 'Open _Garrison Barracks_ |q Storming the Garrison/Assault the Barracks |future
-|tip Manually skip to the next step.
 step
 goto bangkoraigarrisontop_base 47.68,50.96 |q Storming the Garrison/.*Free the Imprisoned Knights.* |future
 step
 goto 60.05,31.95
 'Open _Barracks Dungeon_ |q Storming the Garrison/.*Free the Imprisoned Knights.*
-|tip Manually skip to the next step.
 step
 goto bangkoraigarrisonbtm_base 49.08,36.90 |q Storming the Garrison/.*Free the Imprisoned Knights.*
 step
@@ -28134,11 +27244,9 @@ goto 47.92,37.51 |q Storming the Garrison/Meet High King Emeric Outside the Barr
 step
 goto 69.56,31.25
 'Open _Garrison Barracks_ |q Storming the Garrison/Meet High King Emeric Outside the Barracks
-|tip Manually skip to the next step.
 step
 goto bangkoraigarrisontop_base 60.53,52.62
 'Open _Bangkorai Garrison_ |q Storming the Garrison/Meet High King Emeric Outside the Barracks
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 49.27,57.51
 talk High King Emeric |q Storming the Garrison/Meet High King Emeric Outside the Barracks
@@ -28148,7 +27256,6 @@ goto 55.06,55.18
 step
 goto 56.30,54.60
 'Open _Royal Crypt_ |q Storming the Garrison/Enter the Royal Crypt |future
-|tip Manually skip to the next step.
 step
 goto bangkoraigarrison_alt_base 65.15,38.86 |q Storming the Garrison/Defeat Battlemage Papus |future
 step
@@ -28160,7 +27267,6 @@ step
 goto 27.61,85.06
 |tip Go upstairs.
 'Open _Garrison Courtyard_ |q Storming the Garrison/Talk to High King Emeric
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 58.08,56.95
 talk High King Emeric |q Storming the Garrison/Talk to High King Emeric
@@ -28173,7 +27279,6 @@ goto 57.70,56.96
 step
 'Open _Bangkorai_ Map
 'Travel to _Bangkorai Pass_ |q The Heart of the Beast |future
-|tip Manually skip to the next step.
 step
 goto 43.85,54.42
 talk Wyress Linnae
@@ -28229,7 +27334,6 @@ talk Statue of Hircine |q The Heart of the Beast/Talk to Hircine's Statue
 step
 goto 38.44,54.43
 talk Wyress Nyronie |q The Heart of the Beast/Defeat Hircine's Aspect of Speed
-|tip Manually skip to the next step.
 step
 goto 38.75,51.26
 kill Aspect of Strength |q The Heart of the Beast/Defeat Hircine's Aspect of Strength
@@ -28271,15 +27375,12 @@ goto 35.92,58.97 |q Present in Memory |future
 step
 goto 35.77,59.97
 'Use _Skyshard_ |q Present in Memory |future
-|tip Manually skip to the next step.
 step
 'Open _Bangkorai_ Map
 'Travel to _Sunken Road_ |q Present in Memory |future
-|tip Manually skip to the next step.
 step
 goto 31.67,53.89
 'Open _Sunken Road_ |q Present in Memory |future
-|tip Manually skip to the next step.
 step
 goto sunkenroad_base 89.41,24.41
 talk Herminius Sophus
@@ -28305,7 +27406,6 @@ turnin Present in Memory
 step
 goto 26.93,55.99
 'Listen to the _Discussion_ |q Publish or Perish/Find Aminyas's Research |future
-|tip Manually skip to the next step.
 step
 goto 41.89,55.22
 talk Herminius Sophus
@@ -28338,7 +27438,6 @@ goto 32.94,57.18 |q Storming the Garrison/Talk to Queen Arzhela
 step
 goto 10.68,71.78
 'Open _Bangkorai_ |q Storming the Garrison/Talk to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 34.28,60.61
 'Examine _The Lusty Argonian Maid, Vol. 1_ |lorebook The Lusty Argonian Maid, Vol. 1/1/14/3
@@ -28349,15 +27448,12 @@ step
 goto 33.34,63.40
 'Use _Nilata Ruins_
 'Travel to _Bangkorai Pass_ |q Storming the Garrison/Talk to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto 52.70,55.73
 'Open _Bangkorai Garrison_ |q Storming the Garrison/Talk to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto 54.07,59.10
 'Open _Southern Bangkorai_ |q Storming the Garrison/Talk to Queen Arzhela
-|tip Manually skip to the next step.
 step
 goto 54.39,59.98
 talk Queen Arzhela
@@ -28456,7 +27552,6 @@ goto 54.28,74.12 |q Urenenya's Lament |future
 step
 goto 55.65,75.17
 'Open _Klathzgar_ |q Urenenya's Lament |future
-|tip Manually skip to the next step.
 step
 goto jaggerjaw_base 27.59,49.94 |q Urenenya's Lament |future
 step
@@ -28466,7 +27561,6 @@ goto 45.44,69.53 |q Urenenya's Lament |future
 step
 goto 53.30,82.74
 'Use _Skyshard_ |q Urenenya's Lament |future
-|tip Manually skip to the next step.
 step
 goto 45.05,69.81 |q Urenenya's Lament |future
 step
@@ -28485,7 +27579,6 @@ goto 57.22,22.55
 step
 goto 47.29,11.98
 kill Klathzgar's Centurion |q Urenenya's Lament/Search for Signs of the Scholar's Fate
-|tip Manually skip to the next step.
 step
 goto 40.07,25.77
 'Search _Signs of the Scholar's Fate_ |q Urenenya's Lament/Search for Signs of the Scholar's Fate
@@ -28503,7 +27596,6 @@ kill Urenenya's Soul
 step
 'Open _Bangkorai_ Map
 'Travel to _Old Tower_ |q A Handful of Stolen Dreams/.*Recover the Refugees' Valuables.*
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 57.43,74.73 |q A Handful of Stolen Dreams/.*Recover the Refugees' Valuables.*
 step
@@ -28518,7 +27610,6 @@ goto 63.05,72.36
 step
 goto 63.00,72.49
 'Use _Skyshard_ |q A Handful of Stolen Dreams/.*Recover the Refugees' Valuables.* |count 4
-|tip Manually skip to the next step.
 step
 goto 63.39,72.43
 'Take _Dagger_ |q A Handful of Stolen Dreams/.*Recover the Refugees' Valuables.* |count 4
@@ -28577,7 +27668,6 @@ turnin A Token Trophy
 step
 'Open _Bangkorai_ Map
 'Travel to _Old Tower_ |q A Handful of Stolen Dreams/Talk to Jean-Jacques Alois
-|tip Manually skip to the next step.
 step
 goto 55.91,72.15
 talk Jean-Jacques Alois
@@ -28586,7 +27676,6 @@ step
 goto 57.18,71.42
 'Use _Old Tower_
 'Travel to _Nilata Ruins_ |q A Marriage in Ruins |future
-|tip Manually skip to the next step.
 step
 goto 32.60,64.11
 talk Najan
@@ -28616,7 +27705,6 @@ step
 goto 24.59,65.99
 |tip Drop down.
 'Open _Rubble Butte_ |q Back in Time |future
-|tip Manually skip to the next step.
 step
 goto rubblebutte_base 82.61,29.01
 talk Gahgdar
@@ -28634,7 +27722,6 @@ goto 36.19,68.79 |q Back in Time/Find Lady Edwyge
 step
 goto 65.53,85.92
 'Use _Skyshard_ |q Back in Time/Find Lady Edwyge
-|tip Manually skip to the next step.
 step
 goto 64.28,77.47 |q Back in Time/Find Lady Edwyge
 step
@@ -28643,7 +27730,6 @@ goto 62.41,45.42
 step
 goto 62.41,45.42
 kill Lady Edwyge |q Back in Time/Read Lady Edwyge's Notes
-|tip Manually skip to the next step.
 step
 goto 65.79,48.97
 'Examine _Lady Edwyge's Notes_ |q Back in Time/Read Lady Edwyge's Notes
@@ -28655,7 +27741,6 @@ goto 75.21,41.74 |q Back in Time/Return to Gahgdar
 step
 goto 61.25,24.30
 'Use _Switch_ |q Back in Time/Return to Gahgdar
-|tip Manually skip to the next step.
 step
 goto 79.93,18.84
 talk Gahgdar
@@ -28663,7 +27748,6 @@ turnin Back in Time
 step
 goto 82.31,35.51
 'Open _Bangkorai_ |q A Marriage in Ruins/.*Destroy the Focus Stones.*
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 28.06,66.83
 'Destroy _Focus Stone_ |q A Marriage in Ruins/.*Destroy the Focus Stones.* |count 3
@@ -28686,7 +27770,6 @@ talk Izzara |q A Marriage in Ruins/Talk to Izzara
 step
 goto 28.09,60.15
 'Open _Nilata_ |q A Marriage in Ruins/.*Unbind the Sacrifices.*
-|tip Manually skip to the next step.
 step
 goto nilataruins_base 72.88,57.43
 'Use _Talisman on Captive_ |q A Marriage in Ruins/.*Unbind the Sacrifices.* |count 1
@@ -28738,7 +27821,6 @@ talk Izzara |q A Marriage in Ruins/Talk to Izzara |or |future
 step
 goto 7.13,50.14
 'Open _Anexiel's Lair_ |q A Marriage in Ruins/Kill Anexiel
-|tip Manually skip to the next step.
 step
 goto nilataruinsboss_base 28.57,47.19
 kill Anexiel |q A Marriage in Ruins/Kill Anexiel
@@ -28748,7 +27830,6 @@ talk Mephala |q A Marriage in Ruins/Talk to the Daedra
 step
 goto 87.22,46.10
 'Open _Nilata Ruins_ |q A Marriage in Ruins/Talk to Adeena |future
-|tip Manually skip to the next step.
 step
 goto nilataruins_base 10.11,50.05
 talk Adeena |q A Marriage in Ruins/Talk to Adeena |or |future
@@ -28757,7 +27838,6 @@ talk Izzara |q A Marriage in Ruins/Talk to Izzara |or |future
 step
 'Open _Bangkorai_ Map
 'Travel to _Nilata Ruins_ |q A Marriage in Ruins/Return to Najan
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 32.64,63.94
 'Return _Najan_ |q A Marriage in Ruins/Return to Najan
@@ -28775,7 +27855,6 @@ goto 32.25,66.45 |q Hallin's Burden |future
 step
 goto hallinsstand_base 56.95,28.93
 'Open _Hallin's Stand_ |q Striking Back |future
-|tip Manually skip to the next step.
 step
 goto 56.15,28.90
 talk Ayma
@@ -28886,18 +27965,15 @@ step
 goto 46.40,73.03
 |tip Inside the building, you must pick the lock.
 talk Runid |q A Thirst for Revolution/Find Captain Dhakir's Men
-|tip Manually skip to the next step.
 step
 goto 50.81,62.21 |q A Thirst for Revolution/Find Captain Dhakir's Men
 step
 goto 46.85,43.29
 |tip Inside the building.
 'Examine _Aishah_ |q A Thirst for Revolution/Find Captain Dhakir's Men
-|tip Manually skip to the next step.
 step
 goto 47.60,46.81
 talk Nasir |q A Thirst for Revolution/Find Captain Dhakir's Men
-|tip Manually skip to the next step.
 step
 goto 49.87,45.39 |q A Thirst for Revolution/Find Captain Dhakir's Men
 step
@@ -28922,7 +27998,6 @@ talk Niha |q A Thirst for Revolution/Talk to Niha at The Drowsy Owl Inn
 step
 goto 40.93,26.17
 'Use _Wine_ |q A Thirst for Revolution/Drug Maradem
-|tip Manually skip to the next step.
 step
 goto 38.66,25.59
 |tip Watch the dialogue.
@@ -29048,7 +28123,6 @@ goto 36.76,70.46
 step
 '_Next to you:_
 talk Lady Clarisse Laurent |q Tongues of Stone/Add the Stoneflesh Potion to Goblins' Stew |future
-|tip Manually skip to the next step.
 step
 goto 37.35,68.19
 'Use _Jumping Rodent Stew_ |q Tongues of Stone/Add the Stoneflesh Potion to Goblins' Stew
@@ -29065,7 +28139,6 @@ talk Mareh the Hermit |q Tongues of Stone/Talk to the Hermit
 step
 goto 43.04,65.57
 talk Lady Clarisse Laurent |q Tongues of Stone/Get Information about Ruins from the Hermit
-|tip Manually skip to the next step.
 step
 goto 43.03,65.63
 'Examine _Yokudan "Mother and Son" Enigma_ |lorebook Yokudan "Mother and Son" Enigma/3/11/47
@@ -29119,7 +28192,6 @@ turnin Tongues of Stone
 step
 'Open _Bangkorai_ Map
 'Travel to _Hallin's Stand_ |q Rising Against Onsi's Breath |future
-|tip Manually skip to the next step.
 step
 goto hallinsstand_base 74.47,62.23 |q Rising Against Onsi's Breath |future
 step
@@ -29135,14 +28207,12 @@ goto 38.02,86.92 |q Rising Against Onsi's Breath/Free Snaruga
 step
 goto 39.56,87.76
 talk Snaruga |q Rising Against Onsi's Breath/Free Snaruga
-|tip Manually skip to the next step.
 step
 goto 38.55,89.21 |q Rising Against Onsi's Breath/Free Snaruga
 step
 goto onsisbreathmine_base 81.47,33.51
 |tip Inside the tent.
 'Open _Imperial Lockbox_ |q Rising Against Onsi's Breath/Free Snaruga
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 39.47,87.74
 talk Snaruga |q Rising Against Onsi's Breath/Free Snaruga
@@ -29176,7 +28246,6 @@ goto 13.90,41.33
 step
 goto bangkorai_base 32.22,90.85
 talk Snaruga |q Rising Against Onsi's Breath/Defeat Panthius Varro
-|tip Manually skip to the next step.
 step
 goto 33.71,88.79 |q Rising Against Onsi's Breath/Defeat Panthius Varro
 step
@@ -29198,7 +28267,6 @@ turnin Striking Back
 step
 goto 46.53,83.01
 'Use _Skyshard_ |q Trials and Tribulations |future
-|tip Manually skip to the next step.
 step
 goto 44.25,83.88
 talk High King Emeric
@@ -29231,7 +28299,6 @@ goto 47.76,92.81 |q Trials and Tribulations/Enter the Hall of Heroes |future
 step
 goto 47.78,94.59
 'Open _Hall of Heroes_ |q Trials and Tribulations/Enter the Hall of Heroes |future
-|tip Manually skip to the next step.
 step
 goto hallofheroes_base 23.52,49.48
 talk Keeper of the Hall |q Trials and Tribulations/Talk to the Keeper of the Hall |future
@@ -29258,17 +28325,14 @@ step
 goto 7.93,70.50
 'Use _Pedestal_
 'Choose _Place "Mastery of Discipline_ |q Trials and Tribulations/Return Frandar's Scrolls
-|tip Manually skip to the next step.
 step
 goto 7.94,70.10
 'Use _Pedestal_
 'Choose _Place "Mastery of Devotion_ |q Trials and Tribulations/Return Frandar's Scrolls
-|tip Manually skip to the next step.
 step
 goto 7.89,68.97
 'Use _Pedestal_
 'Choose _Place "Mastery of Wisdom_ |q Trials and Tribulations/Return Frandar's Scrolls
-|tip Manually skip to the next step.
 step
 goto 7.90,68.58
 'Use _Pedestal_
@@ -29288,12 +28352,10 @@ step
 goto 49.32,72.47
 |tip Keep using the flame until the flame is Blue.
 'Use _Flame_ |q Trials and Tribulations/Light the Braziers in the Proper Colors
-|tip Manually skip to the next step.
 step
 goto 44.95,73.35
 |tip Keep using the flame until the flame is White.
 'Use _Flame_ |q Trials and Tribulations/Light the Braziers in the Proper Colors
-|tip Manually skip to the next step.
 step
 goto 43.48,66.48
 |tip Keep using the flame until the flame is Red.
@@ -29308,7 +28370,6 @@ talk Makela Leki |q Trials and Tribulations/Talk to Makela Leki's Spirit |future
 step
 goto 61.38,56.02
 'Use _Simple Training Sword_ |q Trials and Tribulations/Bring the Correct Sword to Makela Leki
-|tip Manually skip to the next step.
 step
 goto 60.13,50.18
 talk Makela Leki |q Trials and Tribulations/Bring the Correct Sword to Makela Leki
@@ -29327,7 +28388,6 @@ accept To Walk on Far Shores
 step
 goto 72.63,58.50
 'Open _Chamber of Passage_ |q To Walk on Far Shores/Investigate the Chamber of Passage
-|tip Manually skip to the next step.
 step
 goto 73.93,29.73
 'Investigate _Chamber of Passage_ |q To Walk on Far Shores/Investigate the Chamber of Passage
@@ -29341,7 +28401,6 @@ talk High King Emeric |q To Walk on Far Shores/Talk to King Emeric
 step
 goto 73.84,16.83
 'Cross into _Far Shores_ |q To Walk on Far Shores/Cross into the Far Shores |future
-|tip Manually skip to the next step.
 step
 goto thefarshores_base 63.94,40.37
 |tip Watch the dialogue.
@@ -29355,7 +28414,6 @@ talk High King Emeric |q To Walk on Far Shores/Collect Emeric's Soul
 step
 goto 56.95,44.96
 talk Keeper of the Hall |q To Walk on Far Shores/Return Emeric's Soul to His Body
-|tip Manually skip to the next step.
 step
 goto hallofheroes_base 74.24,23.52
 |tip Watch the dialogue.
@@ -29367,7 +28425,6 @@ turnin To Walk on Far Shores
 step
 'Open _Bangkorai_ Map
 'Travel to _Troll's Toothpick_ |q Urenenya's Lament/Take Urenenya's Soul Gem to the Silaseli Ruins
-|tip Manually skip to the next step.
 step
 goto bangkorai_base 60.51,24.10 |q Urenenya's Lament/Take Urenenya's Soul Gem to the Silaseli Ruins
 step
@@ -29383,7 +28440,6 @@ turnin Urenenya's Lament
 step
 'Open _Glenumbra_ Map
 'Travel to _Daggerfall_ in Glenumbra |q Messages Across Tamriel/Talk to Copper Dariah in Daggerfall
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto daggerfall_base 48.96,38.09
@@ -29398,7 +28454,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion |future
 step
 goto 49.38,38.42
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 '_After taking the portal:_
@@ -29416,7 +28471,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Run back towards the place you came in:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 '_In the large room in Elden Root:_
@@ -29433,7 +28487,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Go to the opposite end of the room:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto wayrest_base 36.04,30.01
@@ -29444,18 +28497,16 @@ accept The Weight of Three Crowns
 step
 goto 36.46,29.97
 'Use _Portal to Stirk_ |q The Weight of Three Crowns/Enter Portal to Stirk |future
-|tip Manually skip to the next step. |next LEVELING\\Coldharbour
+|next LEVELING\\Coldharbour
 |only Daggerfall Covenant
 step
 goto bangkorai_base 67.90,19.30
 'Open _Stonefalls_ Map
 'Travel to _Harborage_ |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.45,36.57
 'Open _The Harborage_ |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 70.90,32.79
@@ -29471,12 +28522,10 @@ step
 goto bangkorai_base 67.90,19.30
 'Open _Auridon_ Map
 'Travel to _The Harborage_ |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.87
 'Open _The Harborage_ |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 73.98,22.34
@@ -29491,8 +28540,7 @@ loadingimage loadscreen_bleakrock_01.dds
 description Bleakrock is an island off the northeast coast of Skyrim between Windhelm and Solstheim. The hardy Nords who inhabit Bleakrock are mostly farmers and fisherfolk. A small contingent of Pact soldiers keeps a sharp lookout for pirates and raiders.
 step
 |tip Recommended to complete The Wailing Prison guide prior to this guide as its required for The Five Companions questline which is required to complete Cold Harbour.
-'_Save 2 Extra Skill Points as you Level_ |q A Beginning at Bleakrock |future
-|tip Manually skip to the next step.
+'_Save 2 Extra Skill Points as you Level_ |q A Beginning at Bleakrock
 |only Ebonheart Pact
 step
 goto bleakrockvillage_base 78.70,44.08
@@ -29506,7 +28554,6 @@ goto 78.79,47.18
 talk Captain Rana |q A Beginning at Bleakrock/Find Darj |future
 'Tell her _What is Skyshroud Barrow?_
 'Tell her _I'll start at Skyshroud Barrow._
-|tip Manually skip to the next step.
 step
 goto 69.40,35.61 |q A Beginning at Bleakrock/Find Darj |tip Go outside.
 step
@@ -29518,7 +28565,6 @@ accept Tracking the Game
 step
 goto 67.60,66.93
 'Examine _Deer_ |q Tracking the Game/Collect Deathclaw Talon
-|tip Manually skip to the next step.
 step
 goto 68.24,67.39
 'Use _Bone Pile_
@@ -29558,7 +28604,6 @@ goto 73.80,42.92 |q What Waits Beneath/Place the Eagle Runestone
 step
 goto 77.45,43.87
 'Use _Skyshard_ |q What Waits Beneath/Place the Eagle Runestone
-|tip Manually skip to the next step.
 step
 goto 78.56,45.12
 'Place _Eagle Runestone Column_ |q What Waits Beneath/Place the Eagle Runestone
@@ -29597,9 +28642,6 @@ goto 13.09,27.90
 talk Rexus |q Lost on Bleakrock/Pet Rexus
 step
 goto bleakrock_base 20.96,68.80
-'Follow _Rexus_ |q Lost on Bleakrock/Follow Rexus
-step
-goto 20.96,68.80
 talk Geilund
 turnin Lost on Bleakrock
 step
@@ -29625,7 +28667,6 @@ goto 33.93,44.78
 step
 goto 27.81,40.15
 'Use _Skyshard_ |q Hozzin's Folly/Get Inside the Mine
-|tip Manually skip to the next step.
 step
 goto 25.46,39.66
 'Equip the _Frostedge Bandit Disguise_
@@ -29709,7 +28750,6 @@ accept The Frozen Man
 step
 goto 49.84,22.50
 'Use _Skyshard_ |q The Frozen Man/Enter Orkey's Hollow
-|tip Manually skip to the next step.
 step
 goto 51.01,18.45
 'Open _Orkey's Hollow_ |q The Frozen Man/Enter Orkey's Hollow |future
@@ -29755,7 +28795,6 @@ talk Eiman |q The Frozen Man/Free Eiman
 step
 goto 45.49,94.17
 'Open _Bleakrock Isle_ |q The Frozen Man/Talk to Rolunda
-|tip Manually skip to the next step.
 step
 goto bleakrock_base 49.87,20.80
 talk Rolunda
@@ -29782,7 +28821,6 @@ turnin At Frost's Edge
 step
 'Open _Bleakrock Isle_ Map
 'Travel to _Bleakrock_ |q Underfoot/Talk to Molla
-|tip Manually skip to the next step.
 step
 goto bleakrockvillage_base 59.79,57.16
 |tip Behind building.
@@ -29839,9 +28877,11 @@ step
 goto 46.78,10.85
 'Use _Switch_ |q Escape from Bleakrock/Use the Switch
 step
+goto 46.78,11.18
+'Wait for the _Refugees_ |q Escape from Bleakrock/Wait for Refugees
+step
 goto 47.56,11.99
-|tip Wait for Refugees to arrive.
-talk Captain Rana |q Escape from Bleakrock/Talk to Captain Rana |future
+talk Captain Rana |q Escape from Bleakrock/Talk to Captain Rana
 step
 goto 47.75,40.14 |q Escape from Bleakrock/Unlock the Door for Captain Rana
 step
@@ -29863,14 +28903,14 @@ step
 goto 50.99,80.18
 talk Captain Rana |q Escape from Bleakrock/Talk to Captain Rana
 step
+goto 51.13,88.54
+'Wait for the _Refugees_ |q Escape from Bleakrock/Wait for Refugees
+step
 goto 50.33,93.69
-|tip Wait for Refugees to arrive.
-'Open _Bleakrock Isle_ |q Escape from Bleakrock |future
-|tip Manually skip to the next step.
+'Open _Bleakrock Isle_ |q Escape from Bleakrock/Talk to Captain Rana
 step
 goto bleakrock_base 46.85,88.75
 talk Captain Rana |q Escape from Bleakrock/Talk to Captain Rana
-|tip Manually skip to the next step.
 step
 goto balfoyen_base 72.87,57.75
 talk Captain Rana
@@ -29888,7 +28928,6 @@ accept Finding the Family
 step
 goto 33.12,45.41
 'Use _Skyshard_ |q If By Sea/Get to the Dhalmora Watchtower
-|tip Manually skip to the next step.
 step
 goto balfoyen_base 50.33,51.52 |q If By Sea/Get to the Dhalmora Watchtower
 step
@@ -29942,11 +28981,9 @@ wayshrine Fort Zeren
 step
 goto 24.61,74.41
 'Use _Skyshard_ |q If By Sea/Get Kindlepitch Powder at the Foyen Dockyards
-|tip Manually skip to the next step.
 step
 goto 29.98,67.91
 'Open _Bal Foyen_ |q If By Sea/Get Kindlepitch Powder at the Foyen Dockyards
-|tip Manually skip to the next step.
 step
 goto 31.15,47.77 |q If By Sea/Get Kindlepitch Powder at the Foyen Dockyards
 step
@@ -29957,11 +28994,9 @@ goto 35.32,29.32 |q If By Sea/Head to the Signal Fires
 step
 goto 37.74,31.60
 'Use _Skyshard_ |q If By Sea/Head to the Signal Fires
-|tip Manually skip to the next step.
 step
 goto 44.39,29.26
 'Open _Supply Tunnel_ |q If By Sea/Head to the Signal Fires
-|tip Manually skip to the next step.
 step
 goto smugglertunnel_base 92.30,49.83
 'Climb _Bal Foyen Watchfires_ |q If By Sea/Head to the Signal Fires
@@ -29976,11 +29011,9 @@ goto 66.35,38.72
 step
 goto 60.28,36.78
 'Open _Supply Tunnel_ |q If By Sea/Return to Dhalmora
-|tip Manually skip to the next step.
 step
 goto smugglertunnel_base 14.17,50.21
 'Climb _Foyen Dockyard_ |q If By Sea/Return to Dhalmora
-|tip Manually skip to the next step.
 step
 goto balfoyen_base 43.79,31.00
 talk Bishalus
@@ -30002,9 +29035,11 @@ step
 goto 28.44,25.05
 'Use _Foyen Docks_
 'Travel to _Dhalmora_ |q Unorthodox Tactics/Talk to Iron-Claws
-|tip Manually skip to the next step.
 step
-goto dhalmora_base 60.09,55.48
+goto dhalmora_base 59.59,55.21
+'Return to _Dhalmora_ |q If By Sea/Return to Dhalmora
+step
+goto 60.09,55.48
 talk Nolu-Azza
 turnin Salt of the Earth
 step
@@ -30024,8 +29059,7 @@ talk Esqoo
 turnin Finding the Family
 step
 'Open _Bal Foyen_ Map
-'Travel to _Fort Zeren_ |q Crossroads/Help Darj at the Fort
-|tip Manually skip to the next step.
+'Travel to _Fort Zeren_ in Bal Foyen |q Crossroads/Help Darj at the Fort
 step
 goto balfoyen_base 26.32,75.95
 |tip Inside Fort Zeren Keep.
@@ -30037,10 +29071,14 @@ goto 28.75,76.21
 'Open _Fort Zeren_ |q Zeren in Peril/Defend Fort Zeren
 step
 goto 39.24,79.79
-kill Covenant Ravager |q Zeren in Peril/.*Close Portals.*
+kill Covenant enemies near Reinforcement Portals
+'Close _Portal_ |q Zeren in Peril/.*Close Portals.*
 step
 goto 38.88,74.93
-'Defend _Denskar and Littrek_ |q Zeren in Peril/Defend Denskar and Littrek |future
+'Find _Denskar and Littrek_ |q Zeren in Peril/Find Denskar and Littrek
+step
+goto 38.88,74.93
+'Defend _Denskar and Littrek_ |q Zeren in Peril/Defend Denskar and Littrek
 step
 goto 35.21,74.21
 talk Aera Earth-Turner |q Zeren in Peril/Talk to Aera Earth-Turner
@@ -30059,11 +29097,10 @@ accept Warning Davon's Watch
 step
 goto 29.99,67.91
 'Open _Bal Foyen_ |q Warning Davon's Watch/Talk to Holgunn
-|tip Manually skip to the next step.
 step
 goto 18.49,56.21
 'Open _Stonefalls_ |q Warning Davon's Watch/Talk to Holgunn
-|tip Manually skip to the next step. |next Ebonheart Pact Leveling Guides\\Stonefalls
+|next Ebonheart Pact Leveling Guides\\Stonefalls
 ]])
 
 CGV:RegisterGuide("Ebonheart Pact Leveling Guides\\Stonefalls",[[
@@ -30072,15 +29109,12 @@ description The ashfall from the volcanoes of the Velothi Mountains and from gre
 step
 goto stonefalls_base 94.57,47.18
 'Use _Skyshard_ |q Warning Davon's Watch/Talk to Holgunn
-|tip Manually skip to the next step.
 step
 goto davonswatch_base 70.73,66.75
 'Examine _Jorunn the Skald-King_ |lorebook Jorunn the Skald-King/1/9/4
 step
-'If your are level 10 or higher use _Cyrodiil Introduction Guide_ Healing spell and 30% gallop mount speed _Assault War/Alliance Skill Line._ |q Welcome to Cyrodiil |future
-'Click _Here_ for Cyrodiil Tutorial Guide |confirm |nextreload LEVELING\\Cyrodiil Tutorial
+'_If your are level 10 or higher use Cyrodiil Introduction guide_ and and complete it to gain a healing spell and 30% gallop mount speed through the Assault War/Alliance Skill Line. |q Welcome to Cyrodiil 
 |tip If your not Level 10 once your are level it is recommended.
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 65.76,65.70
@@ -30101,7 +29135,6 @@ turnin Hilan's Invitation
 |only Ebonheart Pact
 step
 'Learn _Intimidating Presence_ Skill |q Legacy of the Ancestors/Meet Holgunn
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 70.01,51.98
@@ -30109,12 +29142,11 @@ talk Guildmaster Sees-All-Colors
 accept Anchors from the Harbour
 |only Ebonheart Pact
 step
-goto 56.00,55.93 |q Long Lost Lore |future
+goto 56.00,55.93 |q Rudrasa's Invitation
 |only Ebonheart Pact
 step
 goto 48.94,49.61
 'Open _Mages Guild_ |q Long Lost Lore |future
-|tip Manually skip to the next step.
 step
 goto 48.56,45.03
 talk Rudrasa
@@ -30122,8 +29154,7 @@ accept Rudrasa's Invitation
 turnin Rudrasa's Invitation
 |only Ebonheart Pact
 step
-'Learn _Persuasive Will_ Skill |q Long Lost Lore |future
-|tip Manually skip to the next step.
+'Learn _Persuasive Will_ Skill |q Long Lost Lore
 |only Ebonheart Pact
 step
 goto 46.42,40.95
@@ -30139,9 +29170,12 @@ goto 47.27,40.66
 talk Valdam Andoren
 accept The Wizard's Tome
 step
-goto 53.89,44.96
+goto 54.00,45.00
 |tip Go outside.
-'Examine _Valdam's Spellbook_ |q The Wizard's Tome/Close the Book |future
+'Find _Spellbook_ |q The Wizard's Tome/Find the Spellbook
+step
+goto 53.89,44.96
+'Examine _Valdam's Spellbook_ |q The Wizard's Tome/Close the Book
 'Choose _Eyes of Akatosh!_
 step
 goto 53.89,44.96
@@ -30152,21 +29186,21 @@ goto 47.10,40.66
 talk Valdam Andoren
 turnin The Wizard's Tome
 step
-goto 48.49,74.01
-|tip Go outside.
-talk Prophet |q The Harborage |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
+goto 66.80,65.49 |q Legacy of the Ancestors/Meet Holgunn |tip Go outside.
+step
+goto 72.12,60.13 |q Legacy of the Ancestors/Meet Holgunn
 step
 goto 68.23,54.30 |q Legacy of the Ancestors/Meet Holgunn
 step
-goto 60.44,32.78
+goto 60.60,32.73
 |tip He is inside Indoril Manor.
-talk Tanval Indoril |q Legacy of the Ancestors/Talk to Tanval Indoril |future
+'Meet _Holgunn at Indoril Manor_ |q Legacy of the Ancestors/Meet Holgunn
+step
+goto 60.44,32.78
+talk Tanval Indoril |q Legacy of the Ancestors/Talk to Tanval Indoril
 step
 goto 54.01,38.33
 'Open _House Indoril Crypt_ |q Legacy of the Ancestors/Collect the Skull of Nam Indoril
-|tip Manually skip to the next step.
 step
 goto davonswatchcrypt_base 57.67,35.42 |q Legacy of the Ancestors/Collect the Skull of Nam Indoril
 step
@@ -30177,7 +29211,6 @@ goto 57.67,35.42 |q Legacy of the Ancestors/Talk to Tanval Indoril
 step
 goto 12.85,22.35
 'Open _Davon's Watch_ |q Legacy of the Ancestors/Talk to Tanval Indoril
-|tip Manually skip to the next step.
 step
 goto davonswatch_base 60.41,32.74
 talk Tanval Indoril
@@ -30186,18 +29219,15 @@ accept Delaying the Daggers
 step
 goto 60.61,32.90
 talk Garyn Indoril |q Delaying the Daggers/Talk to Holgunn
-|tip Manually skip to the next step.
 step
 goto 26.24,39.33
 talk Holgunn |q Delaying the Daggers/Talk to Holgunn
 step
 goto 25.56,40.29
 'Open _Stonefalls_ |q Delaying the Daggers/.*Burn Siege Equipment.* |count 1
-|tip Manually skip to the next step.
 step
 goto 9.44,51.17
 'Use _Skyshard_ |q Delaying the Daggers/.*Burn Siege Equipment.* |count 1
-|tip Manually skip to the next step.
 step
 goto 3.85,39.96
 'Burn _Trebuchet_ |q Delaying the Daggers/.*Burn Siege Equipment.* |count 1
@@ -30228,7 +29258,6 @@ goto 76.19,36.48 |q The Harborage/Find the Harborage
 step
 goto 77.44,36.58
 'Open _The Harborage_ |q The Harborage/Find the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.07,38.48
@@ -30240,7 +29269,7 @@ goto 66.43,37.87
 |only Ebonheart Pact
 step
 goto visionofthecompanions_base 39.21,55.56
-'Follow _The Prophet_ |q The Harborage/Follow the Prophet |future
+'Follow _The Prophet_ |q The Harborage/Follow the Prophet
 |only Ebonheart Pact
 step
 goto 39.21,55.56
@@ -30278,7 +29307,6 @@ turnin The Harborage
 step
 goto 12.91,84.91
 'Open _Stonefalls_ |q Delaying the Daggers/Talk to Holgunn
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 76.02,35.03 |q Delaying the Daggers/Talk to Holgunn
@@ -30288,7 +29316,6 @@ goto davonswatch_base 11.41,44.82 |q Delaying the Daggers/Talk to Holgunn
 step
 goto 24.71,41.91
 'Open _Davon's Watch_ |q Delaying the Daggers/Talk to Holgunn
-|tip Manually skip to the next step.
 step
 goto 26.02,39.40
 talk Holgunn
@@ -30297,28 +29324,27 @@ accept City Under Siege
 step
 goto 53.96,38.34
 'Open _House Indoril Crypt_ |q City Under Siege/Find Tanval Indoril
-|tip Manually skip to the next step.
 step
 goto davonswatchcrypt_base 57.67,35.42 |q City Under Siege/Find Tanval Indoril
 step
 goto 65.75,63.08
 'Open _House Indoril Inner Crypt_ |q City Under Siege/Find Tanval Indoril
-|tip Manually skip to the next step.
+step
+goto 72.79,70.29
+'Find _Tanval Indoril_ |q City Under Siege/Find Tanval Indoril
 step
 goto 82.45,63.05
 |tip Watch the dialogue.
-'Defend _Tanval Indoril_ |q City Under Siege/Defend Tanval Indoril |future
+'Defend _Tanval Indoril_ |q City Under Siege/Defend Tanval Indoril
 step
 goto 84.90,60.00
 'Use _Portal_ |q City Under Siege/Observe Balreth's Attack
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 75.19,29.66
 'Observe _Balreth's Attack_ |q City Under Siege/Observe Balreth's Attack
 step
 'Open _Stonefalls_ Map
 'Travel to _Davon's Watch_ |q City Under Siege/Talk to Tanval Indoril
-|tip Manually skip to the next step.
 step
 goto davonswatch_base 69.00,69.01 |q City Under Siege/Talk to Tanval Indoril
 step
@@ -30342,15 +29368,12 @@ talk Niima |q Exquisite Tears/.*Ask Bar Patrons about Distracting the Bartender.
 step
 goto 79.53,46.18
 talk Deep-in-Cups |q Exquisite Tears/Steal a Bottle of Tears of Amaya
-|tip Manually skip to the next step.
 step
 goto 81.90,45.66
 'Catch _Wharf Rat_ |q Exquisite Tears/Steal a Bottle of Tears of Amaya
-|tip Manually skip to the next step.
 step
 goto 79.05,48.40
 'Use _Caught Wharf Rat_ |q Exquisite Tears/Steal a Bottle of Tears of Amaya
-|tip Manually skip to the next step.
 step
 goto 77.93,49.43
 'Steal _Tears of Amaya_ |q Exquisite Tears/Steal a Bottle of Tears of Amaya
@@ -30385,6 +29408,7 @@ talk Reesa |q Through the Aftermath/Talk to Reesa
 step
 goto 85.04,40.65
 talk Sergeant Rhorlak |q Through the Aftermath/Choose Reesa's Plan |future
+'Tell him _Reesa's right. We should set them free._
 step
 goto 85.08,40.81
 talk Reesa |q Through the Aftermath/Talk to Reesa |or |future
@@ -30425,7 +29449,10 @@ goto 84.79,44.56
 talk Ix-Utha
 turnin Enslaved in Death
 step
-goto 90.60,45.83 |q Giving for the Greater Good/Collect Kwama Cap |future
+goto 88.99,45.93
+'Find the _Kwama Nest_ |q Giving for the Greater Good/Find the Kwama Nest
+step
+goto 90.60,45.83 |q Giving for the Greater Good/Collect Kwama Cap
 step
 goto 90.30,47.50
 'Use _Kwama Cap_ |q Giving for the Greater Good/Collect Kwama Cap
@@ -30474,7 +29501,7 @@ goto 70.00,52.12
 talk Guildmaster Sees-All-Colors |q Anchors from the Harbour/Return to Sees-All-Colors
 |only Ebonheart Pact
 step
-goto 68.89,68.85 |q Proving Trust |future
+goto 68.89,68.85 |q Proving Trust
 |only Ebonheart Pact
 step
 goto stonefalls_base 84.12,48.31
@@ -30518,8 +29545,11 @@ step
 goto 74.57,53.39
 'Use _Walks-in-Ash's Signal_ |q Proving Trust/Use Walks-in-Ash's Signal
 step
-goto 75.29,53.50
+goto 74.85,53.56
 |tip Watch the dialogue.
+'See _Morvani Safely Off the Island_ |q Proving Trust/See Morvani Safely Off the Island
+step
+goto 75.29,53.50
 talk Spellwright Girvas
 turnin Proving Trust
 step
@@ -30617,7 +29647,6 @@ talk Mavos Siloreth |q Rending Flames/Talk to Mavos
 step
 goto 48.67,13.01
 'Use _Altar of Binding_ |q Rending Flames/Use the Altar
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 77.37,64.42
 talk Mavos Siloreth
@@ -30709,7 +29738,6 @@ talk Mavos Siloreth |q The Death of Balreth/Talk to Mavos Siloreth
 step
 goto 73.15,40.83
 'Use _Portal_ |q The Death of Balreth/Enter Ash Mountain |future
-|tip Manually skip to the next step.
 step
 goto ashmountain_base 48.64,56.96
 |tip Watch the dialogue.
@@ -30728,7 +29756,6 @@ talk Mavos Siloreth |q The Death of Balreth/Talk to Mavos Siloreth
 step
 goto 39.86,51.87
 'Use _Ash Mountain_ |q The Death of Balreth/Leave Ash Mountain
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 72.61,55.05
 talk Walks-in-Ash
@@ -30740,7 +29767,6 @@ step
 goto 72.14,59.14
 'Use _Othrenis_
 'Travel to _Davon's Watch_ |q The Fate of a Friend/Find Stands-In-Still-Water
-|tip Manually skip to the next step.
 step
 goto davonswatch_base 36.52,61.98 |q The Fate of a Friend/Find Stands-In-Still-Water
 step
@@ -30758,7 +29784,6 @@ goto 65.78,37.37
 step
 goto 71.78,39.72
 'Open _Inner Sea Armature_ |q Desperate Souls |future
-|tip Manually skip to the next step.
 step
 goto innerseaarmature_base 80.98,37.58 |q Desperate Souls |future
 step
@@ -30772,7 +29797,6 @@ goto 61.12,24.09
 step
 goto 43.84,27.23
 'Use _Skyshard_ |q Desperate Souls |future
-|tip Manually skip to the next step.
 step
 goto 35.84,24.36 |q Desperate Souls |future
 step
@@ -30790,7 +29814,6 @@ goto 24.84,60.96 |q Desperate Souls |future
 step
 goto 26.14,82.28
 kill Zozuzetharus |q Desperate Souls |future
-|tip Manually skip to the next step.
 step
 goto 27.17,86.26
 'Examine _Summoning Rituals of the Arch-Mage_ |q Long Lost Lore/.*Retrieve the Tomes.* |count 4
@@ -30798,7 +29821,6 @@ goto 27.17,86.26
 step
 'Open _Stonefalls_ Map
 'Travel to _Davon's Watch_ |q Long Lost Lore/Return to the Mages Guild
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto davonswatch_base 48.86,71.11 |q Long Lost Lore/Return to the Mages Guild
@@ -30831,11 +29853,10 @@ talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 step
 goto 48.90,41.16
 'Use _Portal to Cheesemonger's Hollow_ |q Long Lost Lore/Enter the Portal to Sheogorath's Shrine
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto cheesemongershollow_base 13.29,62.58
-talk Haskill |q Long Lost Lore/Talk to Haskill |future
+talk Haskill |q Long Lost Lore/Talk to Haskill
 |only Ebonheart Pact
 step
 goto 13.40,56.50
@@ -30843,18 +29864,26 @@ goto 13.40,56.50
 'Close _The Portal_ |q Long Lost Lore/Close the Portal
 |only Ebonheart Pact
 step
-goto cheesemongershollow_base 13.29,62.58
+goto 13.29,62.58
 talk Haskill |q Long Lost Lore/Talk to Haskill
 |only Ebonheart Pact
 step
-goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow |future
+goto 13.80,67.68
+'Wait for _Haskill to Open the Door_ |q Long Lost Lore/Wait for Haskill to Open the Door
+|only Ebonheart Pact
+step
+goto 13.39,75.12 |q Long Lost Lore/Explore the Hollow
 |only Ebonheart Pact
 step
 goto 28.24,75.45 |q Long Lost Lore/Explore the Hollow
 |only Ebonheart Pact
 step
+goto 69.89,35.54
+'Explore _The Hollow_ |q Long Lost Lore/Explore the Hollow
+|only Ebonheart Pact
+step
 goto 78.72,25.73
-kill Gutsripper |q Long Lost Lore/Kill Gutsripper |future
+kill Gutsripper |q Long Lost Lore/Kill Gutsripper
 |only Ebonheart Pact
 step
 goto 79.59,25.44
@@ -30865,9 +29894,12 @@ goto 76.87,27.16
 talk Sheogorath |q Long Lost Lore/Talk to Sheogorath
 |only Ebonheart Pact
 step
+goto 77.35,27.49
+'Observe _The Conversation_ |q Long Lost Lore/Observe the Conversation
+|only Ebonheart Pact
+step
 goto 77.53,27.97
-|tip Watch the dialogue.
-talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor |future
+talk Arch-Mage Shalidor |q Long Lost Lore/Talk to Arch-Mage Shalidor
 |only Ebonheart Pact
 step
 goto davonswatch_base 48.33,43.67
@@ -30881,12 +29913,10 @@ step
 goto 58.04,77.87
 'Use _Davon's Watch_
 'Travel to _Othrenis_ |q Desperate Souls |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 'Open _Stonefalls_ Map
 'Travel to _Othrenis_ |q Desperate Souls |future
-|tip Manually skip to the next step.
 |only not Ebonheart Pact
 step
 goto stonefalls_base 66.57,56.55
@@ -30921,7 +29951,6 @@ goto 65.58,58.17 |q Suspicious Silence |future
 step
 goto 64.51,59.27
 'Open _Emberflint Mine_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto emberflintmine_base 51.83,19.67 |q Suspicious Silence |future
 step
@@ -30939,7 +29968,6 @@ goto 86.93,32.87 |q Suspicious Silence |future
 step
 goto 72.84,58.64
 'Use _Skyshard_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto 70.59,50.30 |q Suspicious Silence |future |tip Drop down.
 step
@@ -30947,7 +29975,6 @@ goto 73.26,62.89 |q Suspicious Silence |future
 step
 goto 43.50,66.79
 kill Maebomaz |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto 38.79,53.04 |q Suspicious Silence |future
 step
@@ -30955,7 +29982,6 @@ goto 53.61,35.18 |q Suspicious Silence |future
 step
 goto 57.33,16.82
 'Open _Stonefalls_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 65.58,58.17 |q Suspicious Silence |future
 step
@@ -30964,30 +29990,31 @@ step
 goto 63.91,55.33 |q Suspicious Silence |future
 step
 goto 62.97,56.67
-kill Daedra |q Anchors from the Harbour/Help Aelif Defeat Daedra |future
+'Help _Aelif Defeat Daedra_ |q Anchors from the Harbour/Help Aelif Defeat Daedra |future
+|only Ebonheart Pact
+step
+goto 60.38,56.26
+'Find _Merric_ |q Anchors from the Harbour/Find Merric
 |only Ebonheart Pact
 step
 goto 60.32,56.47
-talk Aelif |q Anchors from the Harbour/Speak with Aelif |future
+talk Aelif |q Anchors from the Harbour/Speak with Aelif
 |only Ebonheart Pact
 step
 goto 61.63,59.46 |q Suspicious Silence |future
 step
 goto 61.57,61.18
 'Use _Skyshard_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto 61.18,59.50 |q Suspicious Silence |future
 step
 goto 58.51,59.39
 'Open _Mephala's Nest_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto mephalasnest_base 76.69,55.12 |q Suspicious Silence |future
 step
 goto 56.40,34.86
 'Use _Skyshard_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto 56.40,29.21
 'Examine _Boethiah's Proving_ |lorebook Boethiah's Proving/1/8/2
@@ -30996,11 +30023,9 @@ goto 45.36,37.05 |q Suspicious Silence |future
 step
 goto 10.82,49.41
 kill Gozzak |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 'Open _Stonefalls_ Map
 'Travel to _Othrenis_ |q Suspicious Silence |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 64.51,62.54
 wayshrine Fort Arand
@@ -31020,8 +30045,11 @@ step
 goto 59.32,60.74
 'Use _Daggerfall Covenant Orders_ |q Suspicious Silence/.*Collect General Serien's Orders.* |count 3
 step
+goto 61.63,65.33
+'Return to _Captain Hjolm_ |q Suspicious Silence/Return to Captain Hjolm
+step
 goto 61.75,65.55
-talk Sergeant Eila |q Suspicious Silence/Talk to Sergeant Eila |future
+talk Sergeant Eila |q Suspicious Silence/Talk to Sergeant Eila
 step
 goto 63.23,69.19
 |tip Inside the building.
@@ -31056,7 +30084,6 @@ goto 65.27,66.29
 step
 goto 65.47,65.95
 'Open _Fort Arand Dungeon_ |q The Venom of Ahknara/Talk to Strikes-from-Shadows
-|tip Manually skip to the next step.
 step
 goto fortarand_base 31.53,19.33
 talk Strikes-from-Shadows |q The Venom of Ahknara/Talk to Strikes-from-Shadows
@@ -31079,7 +30106,6 @@ talk Strikes-from-Shadows |q The Venom of Ahknara/Talk to Strikes-from-Shadows
 step
 goto 47.03,87.37
 'Open _Fort Arand_ |q The Venom of Ahknara/Kill Ahknara
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 66.50,68.40
 kill Ahknara |q The Venom of Ahknara/Kill Ahknara
@@ -31094,7 +30120,6 @@ turnin The Venom of Ahknara
 step
 goto 61.99,66.07
 'Open _Stonefalls_ |q Window on the Past |future
-|tip Manually skip to the next step.
 step
 goto 53.72,61.02
 wayshrine Brothers of Strife
@@ -31186,7 +30211,6 @@ step
 goto 47.15,75.85
 'Use _Keg of Black-Briar Mead_
 'Use the _Mug of Mead_ |q A Bit of Sport/Defeat a Wagon Escort
-|tip Manually skip to the next step.
 step
 goto 47.38,77.42
 talk Wagon Escort |q A Bit of Sport/Defeat a Wagon Escort
@@ -31215,20 +30239,16 @@ accept Taking the Tower
 step
 goto 65.26,60.43
 talk Bameli the Pure |q Taking the Tower/Steal the Bottle of White-Gold Tower
-|tip Manually skip to the next step.
 step
 goto 65.59,59.82
 talk Amil the Deft |q Taking the Tower/Steal the Bottle of White-Gold Tower
-|tip Manually skip to the next step.
 step
 goto 61.67,67.91
 |tip Inside Redoran House.
 'Use _Drawers_ |q Taking the Tower/Steal the Bottle of White-Gold Tower
-|tip Manually skip to the next step.
 step
 goto 63.78,59.71
 'Use the _Flash Powder_ |q Taking the Tower/Steal the Bottle of White-Gold Tower
-|tip Manually skip to the next step.
 step
 goto 63.62,58.32
 'Use _White-Gold Tower_ |q Taking the Tower/Steal the Bottle of White-Gold Tower
@@ -31239,7 +30259,6 @@ turnin Taking the Tower
 step
 goto 51.86,52.63
 talk Drathus Othral |q Restoring Order/Convince the Argonians
-|tip Manually skip to the next step.
 step
 goto 51.21,60.26 |q The Sapling |future
 step
@@ -31274,7 +30293,6 @@ turnin The Sapling
 step
 goto 54.74,13.38
 'Examine _Pile of Offal_ |q Night of the Soul/Seek Sotha Sil's Blessing
-|tip Manually skip to the next step.
 step
 goto 54.32,11.65
 'Pray _Shrine of Sotha Sil_
@@ -31284,7 +30302,7 @@ goto stonefalls_base 54.12,37.76
 'Find the _Island Tower_ |q Anchors from the Harbour/Find the Island Tower
 |only Ebonheart Pact
 step
-goto 54.14,37.79
+goto 53.83,38.00
 talk Jofnir Iceblade |q Anchors from the Harbour/Speak with the Ghost
 |only Ebonheart Pact
 step
@@ -31294,7 +30312,6 @@ goto 52.78,36.24
 step
 goto 52.88,36.28
 'Open _Stonefang Cavern_ |q Anchors from the Harbour/Enter Doshia's Lair |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefang_base 46.98,16.31
@@ -31314,7 +30331,6 @@ goto 29.57,36.78 |q Anchors from the Harbour/Report to Sees-All-Colors
 step
 goto 61.79,88.99
 'Climb _Stonefalls_ |q Anchors from the Harbour/Report to Sees-All-Colors
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 53.14,36.32
@@ -31324,11 +30340,10 @@ turnin Anchors from the Harbour
 step
 'Open _Stonefalls_ Map
 'Travel to _Ebonheart_ |q The Coral Heart |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto ebonheart_base 59.24,59.57
-|tip Fighters Guild has to be at Rank 2 if not Grind Dolmen's until Rank 2
+goto ebonheart_base 56.88,60.27
+|tip She runs up to you.
 talk Bera Moorsmith
 accept The Dangerous Past
 |only Ebonheart Pact
@@ -31337,7 +30352,6 @@ goto 52.08,69.36 |q Night of the Soul/Seek Almalexia's Blessing
 step
 goto stonefalls_base 60.26,54.53
 'Examine _Pile of Offal_ |q Night of the Soul/Seek Almalexia's Blessing
-|tip Manually skip to the next step.
 step
 goto 60.28,54.25
 'Pray _Shrine of Almalexia_
@@ -31356,7 +30370,6 @@ goto 50.05,58.34
 step
 goto 50.71,53.85
 'Examine _Pile of Offal_ |q Night of the Soul/Seek Vivec's Blessing
-|tip Manually skip to the next step.
 step
 goto 50.62,54.12
 'Pray _Shrine of Vivec_
@@ -31368,7 +30381,6 @@ step
 goto 46.91,56.18
 'Use _Vivec's Antlers_
 'Travel to _Ebonheart_ |q Restoring Order/Convince the Dark Elves
-|tip Manually skip to the next step.
 step
 goto ebonheart_base 35.46,58.92
 talk Disciple Sildras
@@ -31377,8 +30389,11 @@ step
 goto 51.86,52.66
 talk Drathus Othral |q Restoring Order/Talk to Drathus Othral
 step
+goto 45.97,61.89
+'Go to _Rhavil's House_ |q Restoring Order/Go to Rhavil's House
+step
 goto 43.66,65.26
-'Follow _Rhavil Urano from a Distance_ |q Restoring Order/Follow Rhavil Urano From a Distance |future
+'Follow _Rhavil Urano from a Distance_ |q Restoring Order/Follow Rhavil Urano From a Distance
 step
 goto 36.61,47.20
 'Wait for _Rhavil to Leave_ |q Restoring Order/Wait for Rhavil to Leave
@@ -31396,11 +30411,9 @@ step
 goto 45.80,63.01
 'Use _Ebonheart_
 'Travel to _Vivec's Antlers_ |q The Coral Heart |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 46.83,60.39
 'Use _Skyshard_ |q The Coral Heart |future
-|tip Manually skip to the next step.
 step
 goto 47.57,54.45
 talk Sergeant Larthas
@@ -31415,7 +30428,6 @@ talk Captain Noris |q The Coral Heart/Talk to Captain Noris
 step
 goto 47.03,52.01
 talk Sings-with-Reed |q The Coral Heart/.*Search Mud Mounds for Survivors.* |count 1
-|tip Manually skip to the next step.
 step
 goto 43.60,51.53
 'Search _Mud Piles_ |q The Coral Heart/.*Search Mud Mounds for Survivors.*
@@ -31456,20 +30468,23 @@ goto 43.77,54.81
 step
 goto 42.32,53.64
 'Open _Coral Heart Chamber_ |q The Coral Heart/Enter Coral Heart Chamber |future
-|tip Manually skip to the next step.
 step
 goto coralheartchamber_base 75.40,12.53 |q The Coral Heart/Find the Coral Heart |future
 step
+goto 42.15,34.88
+'Find _Coral Heart_ |q The Coral Heart/Find the Coral Heart
+step
+goto 42.06,48.79
+'Wait for _Sings-With-Reed_ |q The Coral Heart/Wait for Sings-With-Reed
+step
 goto 42.40,51.31
-|tip Watch the dialogue.
-kill Alexandra Conele |q The Coral Heart/Kill Alexandra Conele |future
+kill Alexandra Conele |q The Coral Heart/Kill Alexandra Conele
 step
 goto 42.40,51.31
 'Take _The Coral Heart_ |q The Coral Heart/Collect Coral Heart
 step
 'Open _Stonefalls_ Map
 'Travel to _Vivec's Antlers_ |q The Coral Heart/Give Coral Heart to Holgunn
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 46.54,53.68
 talk Holgunn
@@ -31490,12 +30505,10 @@ step
 goto 35.08,52.91
 'Use _Sulfur Pools_
 'Travel to _The Harborage_ |q Daughter of Giants/Go to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 77.42,36.60
 'Open _The Harborage_ |q Daughter of Giants/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -31504,33 +30517,35 @@ talk The Prophet |q Daughter of Giants/Talk to the Prophet |future
 step
 goto 65.28,33.82
 'Use _Portal to Coldharbour_ |q Daughter of Giants/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto foundryofwoe_base 7.68,32.73
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn |future
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris |future
 |only Ebonheart Pact
 step
 goto 9.68,43.50
 'Open _Cliffside Graveyard_ |q Daughter of Giants/Enter the Foundry
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto 14.03,48.54 |q Daughter of Giants/Enter the Foundry
+goto 14.03,48.54
+'Enter _The Foundry_ |q Daughter of Giants/Enter the Foundry
 |only Ebonheart Pact
 step
 goto 20.40,55.40
 |tip Watch the dialogue.
-talk Gjalder |q Daughter of Giants/Settle Lyris's Regret |future
+talk Gjalder |q Daughter of Giants/Settle Lyris's Regret
 |only Ebonheart Pact
 step
 goto 24.63,51.71
-'Open _Imperial Encampment_ |q Daughter of Giants/Advance into the Foundry |future
-|tip Manually skip to the next step.
+'Open _Imperial Encampment_ |q Daughter of Giants/Advance into the Foundry
+|only Ebonheart Pact
+step
+goto 26.71,50.58
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
 |only Ebonheart Pact
 step
 goto 29.79,48.33
-'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Greaves |future
+'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Greaves
 |only Ebonheart Pact
 step
 goto 31.67,48.17
@@ -31539,61 +30554,59 @@ goto 31.67,48.17
 step
 goto 29.89,53.28
 'Open _Imperial Footlocker_ |q Daughter of Giants/Find Lyris's Armor |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-'Next to you:
-talk Lyris Titanborn |q Daughter of Giants/Assuage Lyris's Solitude
+goto 26.87,49.95
+talk Lyris Titanborn |q Daughter of Giants/Assuage Lyris's Solitude |future
 |only Ebonheart Pact
 step
 goto 33.37,50.17
 'Open _Paths of Toil_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 36.03,61.61
 'Open _Clannfear Roost_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
+|only Ebonheart Pact
+step
+goto 35.19,65.10
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
+|only Ebonheart Pact
+step
+goto 36.61,67.19 |q Daughter of Giants/Resolve Lyris's Uncertainty
 |only Ebonheart Pact
 step
 goto 39.68,69.44
 |tip Watch dialogue between Lyris Titanborn and Abnur Tharn.
-'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty |future
+'Examine _Lyris' Axe_ |q Daughter of Giants/Resolve Lyris's Uncertainty
 |only Ebonheart Pact
 step
 goto 39.68,69.44
-talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Daughter of Giants/Talk to Lyris
 |only Ebonheart Pact
 step
 goto 42.35,65.35
 'Go To the _Rock Wall_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 40.88,47.99
 'Open _Prison of Echoes_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto 41.34,44.51 |q Daughter of Giants/Advance into the Foundry
+goto 41.34,44.51
+'Advance _Into the Foundry_ |q Daughter of Giants/Advance into the Foundry
 |only Ebonheart Pact
 step
 goto 46.72,42.03
 |tip Watch the dialogue.
-talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber |future
+talk Lyris Titanborn |q Daughter of Giants/Investigate the Chamber
 |only Ebonheart Pact
 step
 goto 47.61,39.33
 'Use _Door Lever_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 47.67,36.50 |q Daughter of Giants/Advance into the Foundry
 |only Ebonheart Pact
 step
 goto 65.36,36.07
 'Open _Crucible of Terror_ |q Daughter of Giants/Advance into the Foundry
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 76.70,40.91
@@ -31602,18 +30615,19 @@ kill Manifestation of Terror |q Daughter of Giants/Vanquish Lyris's Terror |futu
 step
 goto 78.87,42.42
 'Use _Portal to the Harborage_ |q Daughter of Giants/Escape the Foundry of Woe |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto the_ebonheart_harborage_base 65.93,37.22
-|tip Watch the dialogue.
+goto the_ebonheart_harborage_base 65.17,36.73
+'Watch the _Exchange_ |q Daughter of Giants/Watch the Exchange |future
+|only Ebonheart Pact
+step
+goto 65.93,37.22
 talk The Prophet
 turnin Daughter of Giants
 |only Ebonheart Pact
 step
 'Open _Stonefalls_ Map
 'Travel to _Sulfur Pools_ |q To Fort Virak/Talk to Sergeant Gjorring
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 35.52,51.22
@@ -31626,7 +30640,6 @@ accept Peril at the Pools
 step
 goto 39.28,46.80
 'Use _Skyshard_ |q Peril at the Pools/Rescue Mevis Othrys
-|tip Manually skip to the next step.
 step
 goto 32.99,47.87 |q Peril at the Pools/Rescue Mevis Othrys
 step
@@ -31648,8 +30661,7 @@ step
 goto 27.51,45.77 |q Peril at the Pools/Enter the Cave
 step
 goto 26.90,45.91
-|tip Inside the cave.
-talk Drathyra Othrys |q Peril at the Pools/Talk to Drathyra Othrys |future
+talk Drathyra Othrys |q Peril at the Pools/Talk to Drathyra Othrys
 step
 goto 29.19,48.98
 'Use _Barrel of Brandy_
@@ -31679,7 +30691,6 @@ accept The Truth about Spiders
 step
 goto 35.77,44.89
 'Open _Hightide Hollow_ |q The Truth about Spiders/Search the Hollow
-|tip Manually skip to the next step.
 step
 goto hightidehollow_base 55.03,34.34 |q The Truth about Spiders/Search the Hollow
 step
@@ -31687,7 +30698,6 @@ goto 66.02,34.44 |q The Truth about Spiders/Search the Hollow
 step
 goto 67.17,66.63
 'Use _Skyshard_ |q The Truth about Spiders/Search the Hollow
-|tip Manually skip to the next step.
 step
 goto 73.25,51.34 |q The Truth about Spiders/Search the Hollow
 step
@@ -31697,7 +30707,6 @@ goto 47.26,77.01 |q The Truth about Spiders/Search the Hollow
 step
 goto 49.27,28.75
 kill Oodegu |q The Truth about Spiders/Search the Hollow |future
-|tip Manually skip to the next step.
 step
 goto 36.84,33.05
 'Examine _Non-Standard Techniques_ |q The Truth about Spiders/Search the Hollow
@@ -31705,7 +30714,6 @@ step
 goto 8.81,33.69
 |tip Drop down.
 'Open _Stonefalls_ |q The Truth about Spiders/Return to Hjagir
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 35.98,44.67
 talk Hjagir
@@ -31713,7 +30721,6 @@ turnin The Truth about Spiders
 step
 'Open _Stonefalls_ Map
 'Travel to _Hrogar's Hold_ |q Protecting the Hall |future
-|tip Manually skip to the next step.
 step
 goto 28.97,41.82
 talk Uggonn
@@ -31744,17 +30751,18 @@ step
 goto 31.90,35.36
 |tip Go downstairs.
 'Open _Hold Cellar_ |q Protecting the Hall/Defend the Hall
-|tip Manually skip to the next step.
 step
 goto 31.41,34.20
 kill the enemies |q Protecting the Hall/Defend the Hall
 step
 goto 32.66,35.34
 'Climb _Hrogar's Hold_ |q Protecting the Hall/Find Gar
-|tip Manually skip to the next step.
 step
 goto 31.95,36.48
 |tip Go outside.
+'Find _Gar_ |q Protecting the Hall/Find Gar
+step
+goto 31.95,36.48
 talk Fafnyr
 turnin Protecting the Hall
 accept Kinsman's Revenge
@@ -31769,7 +30777,6 @@ goto 36.51,37.11
 step
 goto 35.51,35.71
 'Open _Goblin Cave_ |q Kinsman's Revenge/Talk to Gar Deeper in the Cave
-|tip Manually skip to the next step.
 step
 goto 34.84,34.78
 talk Gar |q Kinsman's Revenge/Talk to Gar Deeper in the Cave
@@ -31777,14 +30784,12 @@ step
 goto 34.59,34.62
 |tip Do this until you see the "Destroy Spider Eggs" goal text scroll on your screen.
 'Use _Spider Eggs_ |q Kinsman's Revenge/Kill Shadowsilk Warlord
-|tip Manually skip to the next step.
 step
 goto 34.95,33.71
 kill Shadowsilk Warlord |q Kinsman's Revenge/Kill Shadowsilk Warlord
 step
 goto 35.32,35.75
 'Open _Hrogar's Hold_ |q Savages of Stonefalls/Collect Bleiger's Tentacle
-|tip Manually skip to the next step.
 step
 goto 36.08,37.58 |q Savages of Stonefalls/Collect Bleiger's Tentacle
 step
@@ -31808,13 +30813,11 @@ turnin Kinsman's Revenge
 step
 'Open _Stonefalls_ Map
 'Travel to _Hrogar's Hold_ |q Hunting Invaders |future
-|tip Manually skip to the next step.
 step
 goto 27.11,41.02 |q Hunting Invaders |future
 step
 goto 25.53,41.12
 'Use _Skyshard_ |q Hunting Invaders |future
-|tip Manually skip to the next step.
 step
 goto 24.96,41.63
 |tip Drop down.
@@ -31872,7 +30875,6 @@ goto 22.94,49.80
 step
 goto 23.20,49.69
 'Open _Reliquary_ |q What Was Done Must Be Undone/Enter the Reliquary |future
-|tip Manually skip to the next step.
 step
 goto heimlynkeepreliquary_base 32.10,58.32
 talk Keeper Vildras |q What Was Done Must Be Undone/Talk to the Reliquary Keeper |future
@@ -31901,14 +30903,12 @@ kill Mendicant Sulinor |q What Was Done Must Be Undone/Confront the Power Behind
 step
 goto 63.72,74.62
 'Use _Portal to Main Chamber_ |q What Was Done Must Be Undone/Talk to Keeper Vildras
-|tip Manually skip to the next step.
 step
 goto 32.04,57.87
 talk Keeper Vildras |q What Was Done Must Be Undone/Talk to Keeper Vildras
 step
 goto 32.01,9.41
 'Open _Heimlyn Keep_ |q What Was Done Must Be Undone/Exit Reliquary |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 23.23,49.39
 talk Beron Telvanni
@@ -32010,7 +31010,6 @@ turnin A Storm Broken
 step
 'Open _Stonefalls_ Map
 'Travel to _Fort Virak_ |q Breaking Fort Virak |future
-|tip Manually skip to the next step.
 step
 goto 23.95,26.06
 talk Sergeant Gjorring
@@ -32041,7 +31040,6 @@ talk Garyn Indoril |q Breaking Fort Virak/Talk to Garyn Indoril
 step
 goto 17.99,26.91
 'Open _Fort Virak Ruin_ |q Breaking Fort Virak/Enter the Ruins |future
-|tip Manually skip to the next step.
 step
 goto fortvirakruin_base 63.90,80.44
 talk Walks-in-Ash |q Breaking Fort Virak/Talk to Walks-in-Ash |future
@@ -32050,13 +31048,15 @@ goto 63.54,80.88
 'Use _Transformation Potion_ |q Breaking Fort Virak/Use a Transformation Potion
 step
 goto 63.29,78.36
-'Use _Hole in the Wall_ |q Breaking Fort Virak/Pass through the Wall |future
+'Use _Hole in the Wall_ |q Breaking Fort Virak/Pass through the Wall
 step
 goto 53.00,41.09 |q Breaking Fort Virak/Sneak through Ruined Corridors
 step
-goto 29.70,39.09 |q Breaking Fort Virak/Sneak through Ruined Corridors
+goto
+|tip Add new coords here. 
 step
 goto 32.40,75.69
+|tip Don't let the ghosts detect you, or you'll have to start over.
 'Use _Hole in the Wall_ |q Breaking Fort Virak/Sneak through Ruined Corridors
 step
 goto 47.58,89.41
@@ -32069,14 +31069,12 @@ accept Evening the Odds
 step
 goto 16.25,69.69
 'Open _Fort Virak_ |q Evening the Odds/Enter Fort Virak from the Ruins |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 19.86,23.74
 'Use _South Gate Bar_ |q Evening the Odds/Unbar the South Gate |future
 step
-goto 18.21,21.04
-'Examine _Triumphs of a Monarch, Ch. 10_ |lorebook Triumphs of a Monarch, Ch. 10/1/9/7
-|only Ebonheart Pact
+goto 18.17,21.02
+'Eamine _Triumphs of a Monarch, Ch. 10_ |lorebook Triumphs of a Monarch, Ch. 10/1/9/7
 step
 goto 17.29,20.15
 'Use _North Gate Bar_ |q Evening the Odds/Unbar the North Gate
@@ -32085,25 +31083,19 @@ goto 20.24,20.88
 |tip He is inside the Fort Virak Tower.
 talk Gugnar |q Evening the Odds/Find General Serien
 step
-goto 20.23,20.73
-'Take _Candle_ |q Evening the Odds/Collect a Candle |future
-|tip Manually skip to the next step.
-step
-goto 20.13,20.91
-'Use _Serien's Journals_ |q Evening the Odds/Burn Serien's Journals |future
-|tip Manually skip to the next step.
-step
 goto 18.17,24.87
 talk Tanval Indoril
 turnin Evening the Odds
 accept The General's Demise
 step
+goto 17.57,24.82
+'Wait for _Indorils to Dispel the Ward_ |q The General's Demise/Wait for the Indorils to Dispel the Ward
+step
 goto 17.50,24.78
-'Open _Inner Courtyard_ |q The General's Demise/Enter the Manor Gate |future
+'Open _Inner Courtyard_ |q The General's Demise/Enter the Manor Gate
 step
 goto 15.33,23.55
 'Open _Virak Keep_ |q The General's Demise/Enter the Keep |future
-|tip Manually skip to the next step.
 step
 goto 14.60,23.91
 |tip Clear the room.
@@ -32111,7 +31103,6 @@ kill General Serien |q The General's Demise/Kill General Serien |future
 step
 goto 14.60,24.03
 'Open _Fort Virak_ |q The General's Demise/Meet Holgunn outside Keep |future
-|tip Manually skip to the next step.
 step
 goto 15.67,23.48
 talk Holgunn
@@ -32119,7 +31110,6 @@ turnin The General's Demise
 step
 'Open _Stonefalls_ Map
 'Travel to _Fort Virak_ |q From the Wastes |future
-|tip Manually skip to the next step.
 step
 goto 21.09,35.54 |q From the Wastes |future
 step
@@ -32142,7 +31132,6 @@ goto 12.44,45.33
 step
 goto 8.86,44.55
 'Use _Skyshard_ |q From the Wastes/Collect Pouch of Aloe Extract
-|tip Manually skip to the next step.
 step
 goto 14.82,45.80
 |tip Kill Ziddak's enemies and collect Alchemical Draught as you walk.
@@ -32229,7 +31218,6 @@ goto 11.68,51.68
 step
 goto 10.74,51.77
 'Open _Iliath Temple Mines_ |q Undermined/Enter the Ashlander's Tunnel |future
-|tip Manually skip to the next step.
 step
 goto iliathtempletunnels_base 88.72,66.92
 |tip You can use Hedranna's Artifact on enemies to avoid combat.
@@ -32253,7 +31241,6 @@ goto 15.97,29.93
 step
 goto 12.24,30.27
 'Open _Stonefalls_ |q Undermined/Talk to Hedranna Kaliki
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 15.94,52.95
 talk Hedranna Kaliki
@@ -32268,13 +31255,11 @@ accept Darkvale Brews
 step
 goto 21.38,54.12
 'Open _Sheogorath's Tongue_ |q Darkvale Brews/Retrieve Caalorne's Potions
-|tip Manually skip to the next step.
 step
 goto sheogorathstongue_base 71.00,42.81 |q Darkvale Brews/Retrieve Caalorne's Potions
 step
 goto 58.18,26.19
 'Use _Skyshard_ |q Darkvale Brews/Retrieve Caalorne's Potions
-|tip Manually skip to the next step.
 step
 goto 50.37,25.56
 'Examine _Stolen Potion Barrels_ |q Darkvale Brews/Retrieve Caalorne's Potions
@@ -32286,13 +31271,11 @@ step
 goto 21.97,62.48
 kill Calls-to-Nature
 kill Dezanu |q Darkvale Brews/Return to Caalorne
-|tip Manually skip to the next step.
 step
 goto 74.64,49.61 |q Darkvale Brews/Return to Caalorne
 step
 goto 92.90,49.51
 'Open _Stonefalls_ |q Darkvale Brews/Return to Caalorne
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 23.05,52.32 |lorebook The Illusion of Death/1/9/3
 step
@@ -32324,7 +31307,6 @@ goto 13.58,60.594
 step
 goto 13.17,61.06
 'Use _Skyshard_ |q A Story Told in Footprints/Follow the Rioters' Plan
-|tip Manually skip to the next step.
 step
 goto 15.00,60.29
 |tip Inside the building.
@@ -32348,7 +31330,6 @@ talk Ruvali Manothrel |q An Unwanted Twin/Talk to Ruvali
 step
 goto 17.34,56.95
 talk Ulov Stormwall |q An Unwanted Twin/Collect the Idol from Ruvali's Bedroom
-|tip Manually skip to the next step.
 step
 goto 15.47,57.91 |q An Unwanted Twin/Collect the Idol from Ruvali's Bedroom
 step
@@ -32358,7 +31339,10 @@ goto 13.85,57.13
 step
 goto 14.65,57.59
 |tip Go outside.
-talk Ruvali Manothrel |q An Unwanted Twin/Talk to Ruvali |future
+'Return to _Ruvali Manothrel_ |q An Unwanted Twin/Return to Ruvali
+step
+goto 14.65,57.59
+talk Ruvali Manothrel |q An Unwanted Twin/Talk to Ruvali
 step
 goto 14.88,57.86
 'Use _Idol of the Hollow Moon_ |q An Unwanted Twin/Use the Idol on Tiril's Double
@@ -32450,7 +31434,7 @@ goto 53.62,65.39
 talk Ral Savani
 turnin A Gathering of Guar
 step
-goto 63.88,52.54 |q Aggressive Negotiations/Talk to Grandmaster Omin Dres
+goto 64.16,47.32 |q Aggressive Negotiations/Talk to Grandmaster Omin Dres
 step
 goto 61.84,56.51
 talk Arch-Mage Shalidor
@@ -32465,7 +31449,6 @@ goto 51.69,36.62
 'Examine _History of the Fighters Guild Pt. 2_ |lorebook History of the Fighters Guild Pt. 2/1/19/4
 step
 goto 53.19,39.75
-|tip Go upstairs.
 talk Denu Faren |q Aggressive Negotiations/Talk to Denu Faren
 step
 goto 50.13,38.37
@@ -32475,7 +31458,6 @@ talk Nadras Hlor |q Aggressive Negotiations/Talk to Nadras Hlor
 step
 goto 50.65,43.41
 'Open _Kragenmoor_ |q Aggressive Negotiations/Search the Vanguard Camp for Information
-|tip Manually skip to the next step.
 step
 goto 66.79,54.37 |q Aggressive Negotiations/Search the Vanguard Camp for Information
 step
@@ -32501,7 +31483,6 @@ step
 goto 32.89,61.00
 'Use _Ashen Road_
 'Travel to _Kragenmoor_ |q Aggressive Negotiations/Talk to Denu Faren
-|tip Manually skip to the next step.
 step
 goto kragenmoor_base 46.56,44.96
 talk Laughs-at-All
@@ -32523,7 +31504,6 @@ step
 goto 21.21,53.28
 |tip Go Uptairs.
 'Open _House Dres Crypts_ |q Saving the Son/Find and Free Sen Dres
-|tip Manually skip to the next step.
 step
 goto housedrescrypts_base 31.31,71.03 |q This One's a Classic/Find Clue to Opening Performance
 step
@@ -32547,7 +31527,6 @@ talk Sen Dres |q Saving the Son/Find and Free Sen Dres
 step
 goto 67.32,62.74
 'Open _Kragenmoor_ |q Saving the Son/Meet Sen Dres Outside the Daedric Tombs
-|tip Manually skip to the next step.
 step
 goto kragenmoor_base 33.85,47.63
 talk Sen Dres |q Saving the Son/Meet Sen Dres Outside the Daedric Tombs
@@ -32576,7 +31555,6 @@ step
 goto 32.90,61.04
 'Use _Ashen Road_
 'Travel to _Kragenmoor_ |q Vengeance for House Dres/Talk to Grandmaster Omin Dres
-|tip Manually skip to the next step.
 step
 goto kragenmoor_base 50.75,35.24
 |tip Inside the building.
@@ -32601,19 +31579,15 @@ accept The Fetish
 step
 goto 29.49,55.34
 talk Zahshur |q The Fetish/Find Someone to Identify the Statue
-|tip Manually skip to the next step.
 step
 goto 29.26,55.89
 'Open _Softloam Cavern_ |q Stem the Tide/Close the Portal
-|tip Manually skip to the next step.
 step
 goto softloamcavern_base 68.76,66.79
 kill Dugrul |q Stem the Tide/Close the Portal
-|tip Manually skip to the next step.
 step
 goto 71.57,68.00
 'Destroy _Crystal_ |q Stem the Tide/Close the Portal
-|tip Manually skip to the next step.
 step
 goto 70.45,69.39
 'Destroy _Crystal_ |q Stem the Tide/Close the Portal
@@ -32622,7 +31596,6 @@ goto 56.69,64.61 |q Stem the Tide/Talk to Dathlyn
 step
 goto 42.00,70.51
 'Use _Skyshard_ |q Stem the Tide/Talk to Dathlyn
-|tip Manually skip to the next step.
 step
 goto 65.87,64.20 |q Stem the Tide/Talk to Dathlyn
 step
@@ -32630,7 +31603,6 @@ goto 68.41,38.01 |q Stem the Tide/Talk to Dathlyn
 step
 goto 86.07,19.55
 'Open _Stonefalls_ |q Stem the Tide/Talk to Dathlyn
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 27.42,56.15
 talk Dathlyn
@@ -32661,29 +31633,27 @@ step
 goto 32.78,60.93
 'Use _Ashen Road_
 'Travel to _Kragenmoor_ |q The Fetish/Find Someone to Identify the Statue
-|tip Manually skip to the next step.
 step
 goto kragenmoor_base 50.71,40.05
 talk Acolyte Raloro |q The Fetish/Find Someone to Identify the Statue
-|tip Manually skip to the next step.
 step
 goto 50.80,51.55
 'Use _Kragenmoor_
 'Travel to _Sathram Plantation_ |q The Fetish/Find Someone to Identify the Statue
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 25.59,50.84
 talk Haldyn Omavel |q The Fetish/Find Someone to Identify the Statue
 step
 goto 25.61,50.74
-|tip Watch the dialogue.
+'Observe _Haldyn's Ritual_ |q The Fetish/Observe Haldyn's Ritual
+step
+goto 25.61,50.74
 talk Haldyn's Bag
 turnin The Fetish
 step
 goto 19.09,52.94
 'Use _Sathram Plantation_
 'Travel _Ashen Road_ |q Savages of Stonefalls/Collect Gurlisk's Head
-|tip Manually skip to the next step.
 step
 goto 30.42,66.64 |q Savages of Stonefalls/Collect Gurlisk's Head
 step
@@ -32706,7 +31676,6 @@ goto 36.54,61.55
 step
 goto 36.81,61.29
 'Open _Tormented Spire_ |q Climbing the Spire/Enter Tormented Spire |future
-|tip Manually skip to the next step.
 step
 goto tormented_spire_base 75.73,67.21
 talk Walks-in-Ash |q Climbing the Spire/Talk to Walks-in-Ash |future
@@ -32719,22 +31688,26 @@ goto 83.12,54.88
 step
 goto 79.07,51.89
 'Open _Tormented Spire_ |q Climbing the Spire/Find the Northern Ruins
-|tip Manually skip to the next step.
 step
 goto 53.71,15.14
-'Open _Northern Ruins_ |q Climbing the Spire/Enter the Northern Ruins |future
+'Find _Northern Ruins_ |q Climbing the Spire/Find the Northern Ruins
+step
+goto 53.71,15.14
+'Open _Northern Ruins_ |q Climbing the Spire/Enter the Northern Ruins
 step
 goto 57.60,08.81
 'Use _Lady Ward Stone_ |q Climbing the Spire/Lower the Northern Ruins Ward
 step
 goto 52.90,13.26
 'Open _Tormented Spire_ |q Climbing the Spire/Find the Pact Commanders
-|tip Manually skip to the next step.
 step
 goto 53.80,24.04 |q Climbing the Spire/Find the Pact Commanders
 step
+goto 47.47,36.78
+'Find _Pact Commanders_ |q Climbing the Spire/Find the Pact Commanders
+step
 goto 49.26,39.60
-talk Tanval Indoril |q Climbing the Spire/Talk to Tanval Indoril |future
+talk Tanval Indoril |q Climbing the Spire/Talk to Tanval Indoril
 step
 goto 28.96,44.09 |q Climbing the Spire/Kill the Daedra and Collect Her Key
 step
@@ -32754,7 +31727,6 @@ goto 23.90,38.17 |q Climbing the Spire/Talk to Tanval Indoril
 step
 goto 24.08,42.42
 'Open _Tormented Spire_ |q Climbing the Spire/Talk to Tanval Indoril
-|tip Manually skip to the next step.
 step
 goto 28.25,43.69
 talk Tanval Indoril
@@ -32803,6 +31775,9 @@ step
 goto 38.91,53.99
 'Use _Daedric Panel_ |q Opening the Portal/Place Focus Stone of Binding
 step
+goto 39.10,52.48
+'Wait for _Spirits_ |q Opening the Portal/Wait for the Spirits
+step
 goto 37.38,51.26
 talk Tanval Indoril
 turnin Opening the Portal
@@ -32810,12 +31785,10 @@ accept Sadal's Final Defeat
 step
 goto 39.24,52.29
 'Use _Sadal's Prison_ |q Sadal's Final Defeat/Enter Sadal's Prison |future
-|tip Manually skip to the next step.
 step
 goto tormentedspireinstance_base 76.15,65.26
 |tip Watch the dialogue.
 'Destroy _Warding Stone_ |q Sadal's Final Defeat/Defeat Sadal |future
-|tip Manually skip to the next step.
 step
 goto 38.59,49.83
 kill Sadal |q Sadal's Final Defeat/Defeat Sadal
@@ -32823,10 +31796,12 @@ step
 goto 39.11,49.42
 'Use _Sadal's Spirit_ |q Sadal's Final Defeat/Channel Sadal to Summon Guardians
 step
-goto 34.36,52.85
+goto 39.11,49.48
 |tip Watch the dialogue.
+'Await _Guardian Justice_ |q Sadal's Final Defeat/Await Guardian Justice
+step
+goto 34.36,52.85
 'Use _Portal to Stonefalls_ |q Sadal's Final Defeat/Leave Sadal's Prison |future
-|tip Manually skip to the next step.
 step
 goto stonefalls_base 36.22,61.46
 talk Walks-in-Ash |q Sadal's Final Defeat/Talk to Walks-in-Ash |future
@@ -32850,14 +31825,12 @@ goto 34.10,69.24 |q Savages of Stonefalls/Talk to Shaali Kulun
 step
 goto 33.82,68.20
 'Use _Skyshard_ |q Savages of Stonefalls/Talk to Shaali Kulun
-|tip Manually skip to the next step.
 step
 goto 33.90,67.51
 'Examine _Ancient Scrolls of the Dwemer III_ |lorebook Ancient Scrolls of the Dwemer III/1/12/3
 step
 'Open _Stonefalls_ Map
 'Travel to _Ebonheart_ |q Savages of Stonefalls/Talk to Shaali Kulun
-|tip Manually skip to the next step.
 step
 goto ebonheart_base 52.06,69.36 |q Savages of Stonefalls/Talk to Shaali Kulun
 step
@@ -32874,12 +31847,10 @@ step
 goto 46.16,63.14
 'Use _Ebonheart_
 'Travel to _The Harborage_ |q Chasing Shadows/Go to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.43,36.57
 'Open _The Harborage_ |q Chasing Shadows/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -32888,7 +31859,6 @@ talk The Prophet |q Chasing Shadows/Talk to the Prophet |future
 step
 'Open _Stonefalls_ Map
 'Travel to _Davon's Watch_ |q Chasing Shadows/Talk to Okeeh
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto davonswatch_base 68.79,68.70 |q Chasing Shadows/Talk to Okeeh
@@ -32906,32 +31876,28 @@ talk Okeeh |q Chasing Shadows/Talk to Okeeh
 step
 goto 43.35,61.18
 talk Feduria Llaren |q Chasing Shadows/Investigate Davon's Watch
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 76.88,59.64
 'Open _Abandoned Cellar_ |q Chasing Shadows/Enter the Cellar |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto thewormsretreat_base 52.08,87.16
+goto thewormsretreat_base 52.02,87.23
 kill Aldimion
 'Take _Orb of Discourse_ |q Chasing Shadows/Search the Underground Chamber |future
 |only Ebonheart Pact
 step
-goto 52.27,87.10
+goto 52.02,87.23
 talk Abnur Tharn |q Chasing Shadows/Talk to Abnur Tharn
 |tip Persuade him.
 |only Ebonheart Pact
 step
 'Open _Stonefalls_ Map
 'Travel to _Harborage_ |q Chasing Shadows/Return to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.42,36.60
 'Open _The Harborage_ |q Chasing Shadows/Return to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -32943,22 +31909,25 @@ talk Lyris Titanborn
 turnin Chasing Shadows
 |only Ebonheart Pact
 step
+|tip You need Fighters Guild Rank 5 to complete the entire Fighters Guild Questline might as well do it now rather than do each level individually later.
+'_Grind the 3 Domens in this zone till Fighters Guild Rank 5_ |q A Letter for Deshaan/Find Dandrii Dran
+|tip They look like saw blades on your map.
+|only Ebonheart Pact
+step
 'Open _Stonefalls_ Map
 'Travel to _Ashen Road_ |q A Letter for Deshaan/Find Dandrii Dran
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto ebonheart_base 46.16,63.14
 'Use _Ebonheart_
 'Travel to _Ashen Road_ |q A Letter for Deshaan/Find Dandrii Dran
-|tip Manually skip to the next step.
 |only not Ebonheart Pact
 step
 goto stonefalls_base 33.18,69.64 |q A Letter for Deshaan/Find Dandrii Dran
 step
 goto 40.72,75.15 |q A Letter for Deshaan/Find Dandrii Dran
 step
-goto deshaan_base 15.50,40.81
+goto 15.50,40.81
 talk Dandrii Dran
 turnin A Letter for Deshaan |next Ebonheart Pact Leveling Guides\\Deshaan
 ]])
@@ -32975,13 +31944,11 @@ step
 goto 16.34,43.62
 |tip Inside the building.
 talk Bili Hlan |q Bad Medicine/Talk to Serk Townsfolk
-|tip Manually skip to the next step.
 step
 goto 14.62,43.43
 |tip Inside the building.
 |tip Watch the dialogue.
 talk Ornis Verobar |q Bad Medicine/Talk to Serk Townsfolk
-|tip Manually skip to the next step.
 step
 goto 15.42,44.88
 |tip Inside the building.
@@ -32993,10 +31960,6 @@ kill Grell Flan |q Bad Medicine/Talk to Serk Townsfolk
 step
 goto 13.24,44.41
 talk Aerona Berendas |q Bad Medicine/Talk to Aerona
-step
-goto 13.57,41.39
-|tip Go outside.
-wayshrine Quarantine Serk
 step
 goto 14.02,45.59
 |tip Go outside.
@@ -33013,22 +31976,19 @@ goto 9.48,46.69
 step
 goto 9.02,47.43
 'Use _Skyshard_ |q Bad Medicine/Enter the Maulborn Quarantine
-|tip Manually skip to the next step.
 step
 goto 9.49,46.62
 'Open _Maulborn Quarantine_ |q Bad Medicine/Enter the Maulborn Quarantine
-|tip Manually skip to the next step.
 step
 goto 9.16,43.91
 talk Nilyne Hlor
 accept Proprietary Formula
 step
-goto 8.61,43.91
-'Open _The Serk Catacombs_ |q Bad Medicine/Enter the Maulborn Quarantine |future
-|tip Manually skip to the next step.
+goto 8.61,43.90
+'Open _The Serk Catacombs_ |q Bad Medicine/Enter the Maulborn Quarantine
 step
 goto quarantineserk_base 19.36,35.81
-'Take _Maulborn Curative_ |q Proprietary Formula/.*Collect Maulborn Curative.* |count 1 |future
+'Take _Maulborn Curative_ |q Proprietary Formula/.*Collect Maulborn Curative.* |count 1
 step
 goto 19.68,47.78
 'Take _Maulborn Curative_ |q Proprietary Formula/.*Collect Maulborn Curative.* |count 2
@@ -33053,13 +32013,11 @@ goto 35.55,43.86
 talk Dethisam Berendas |q Bad Medicine/Investigate the Maulborn Quarantine
 step
 goto 35.55,43.86
-|tip Skip this step if you chose to save Dethisam.
+|tip Skip this step if you chose to save him.
 talk Aerona |q Bad Medicine/Talk to Aerona |future
-|tip Manually skip to the next step.
 step
 goto 61.17,46.24
 'Take _Plague Husk Scent_ |q Bad Medicine/Enter the Plague Production Chamber
-|tip Manually skip to the next step.
 step
 goto 72.35,56.03 |q Bad Medicine/Enter the Plague Production Chamber
 step
@@ -33080,8 +32038,7 @@ goto 43.33,71.32
 'Destroy _Maulborn Research_ |q Bad Medicine/Destroy Maulborn Research
 step
 goto 41.58,68.62
-'Open _The Serk_ |q Bad Medicine/Exit the Maulborn Quarantine
-|tip Manually skip to the next step.
+'Open _The Serk_ |q Bad Medicine/Exit the Maulborn Quarantine |future
 step
 goto deshaan_base 13.09,42.93
 talk Nilyne Hlor
@@ -33121,8 +32078,10 @@ step
 goto 14.60,43.46
 talk Nilyne Hlor |q Quest for the Cure/Talk to Nilyne
 step
+goto 14.60,43.46
+'Observe _Nilyne's Treatment_ |q Quest for the Cure/Observe Nilyne's Treatment
+step
 goto 14.91,43.79
-|tip Watch the dialogue.
 talk Aerona Berendas
 turnin Quest for the Cure
 step
@@ -33264,7 +32223,6 @@ step
 goto 54.62,38.44
 |tip Outside behind the building.
 'Use _Skyshard_ |q Unwanted Guests/Investigate the Maulborn Camp
-|tip Manually skip to the next step.
 step
 goto deshaan_base 15.41,49.71
 kill Commander Thandon
@@ -33302,11 +32260,16 @@ goto 28.55,62.33
 |tip Go downstairs.
 talk Slips-Through-Fingers |q Fighting Back/Talk to Slips-Through-Fingers
 step
-goto 30.70,62.39
-|tip Watch the dialogue.
-talk Madras Tedas
+goto 30.70,62.35
+talk Madras Tedas |q Fighting Back/Talk to Madras
 'Tell him _I'll help you._
+step
+goto 30.70,62.35
+talk Madras Tedas
 turnin Fighting Back
+step
+goto 30.70,62.35
+talk Madras Tedas
 accept A Timely Matter
 step
 goto 70.94,54.87
@@ -33342,7 +32305,6 @@ goto deshaan_base 13.82,54.08
 step
 goto 13.05,53.66
 'Open _Narsis Ruins_ |q Hiding in Plain Sight/Enter the Ruins |future
-|tip Manually skip to the next step.
 step
 goto narsisruins_base 52.06,58.37 |q Hiding in Plain Sight/Stop Giron Sadri |future
 step
@@ -33353,7 +32315,6 @@ goto 67.21,50.62 |q Hiding in Plain Sight/Find Survivors
 step
 goto 94.81,45.76
 'Open _Deshaan_ |q Hiding in Plain Sight/Find Survivors
-|tip Manually skip to the next step.
 step
 goto narsis_base 45.57,34.98
 |tip Inside the building.
@@ -33401,7 +32362,6 @@ turnin The Naked Nord
 step
 goto 23.87,46.40
 'Open _Lady Llarel's Shelter_ |q You Have to Break a Few |future
-|tip Manually skip to the next step.
 step
 goto kwamacolony_base 56.04,46.30
 'Examine _Dark Elf_
@@ -33417,15 +32377,13 @@ goto 48.73,76.71
 step
 goto 53.04,77.56
 kill Lady Llarel |q You Have to Break a Few/Exit Lady Llarel's Shelter
-|tip Manually skip to the next step.
 step
 goto 52.73,70.28
 'Use _Skyshard_ |q You Have to Break a Few/Exit Lady Llarel's Shelter
-|tip Manually skip to the next step.
 step
 goto 92.30,34.57
+|tip Follow the path through the door.
 'Open _Deshaan_ |q Death Trap |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 28.39,45.60
 talk Captain Diiril
@@ -33478,8 +32436,10 @@ goto 30.39,46.12
 talk Scout Mamyne |q Death Trap/Talk to Scout Mamyne
 step
 goto 32.20,42.13
-'Open _Obsidian Gorge Cave_ |q Death Trap/Find the Captured Scouting Party |future
-|tip Manually skip to the next step.
+'Find the _Cave Entrance_ |q Death Trap/Find the Cave Entrance
+step
+goto 32.20,42.13
+'Open _Obsidian Gorge Cave_ |q Death Trap/Find the Captured Scouting Party
 step
 goto obsidiangorge_base 45.34,35.40
 talk Scout Kanat
@@ -33502,7 +32462,6 @@ goto 94.80,49.39 |q Payback/Defend the Archers While They Destroy the Crates
 step
 goto deshaan_base 36.06,44.33
 talk Naryu Virian |q Payback/Defend the Archers While They Destroy the Crates
-|tip Manually skip to the next step.
 step
 goto 36.55,43.57
 kill the enemies that attack |q Payback/Defend the Archers While They Destroy the Crates
@@ -33519,7 +32478,6 @@ accept Plague Bringer
 step
 goto 45.65,44.63
 'Open _Obsidian Gorge_ |q Plague Bringer/Find Captain Diiril
-|tip Manually skip to the next step.
 step
 goto deshaan_base 34.47,46.33|q Plague Bringer/Find Captain Diiril
 step
@@ -33531,7 +32489,6 @@ talk Captain Diiril |q Plague Bringer/Talk to Diiril
 step
 goto 32.36,48.33
 'Open _Apothecarium_ |q Plague Bringer/Enter the Alchemist's Lair |future
-|tip Manually skip to the next step.
 step
 goto apothacarium_base 48.54,32.25
 |tip Watch the dialogue
@@ -33542,7 +32499,6 @@ kill Merdyndril |q Plague Bringer/Kill Merdyndril
 step
 goto 45.18,93.86
 'Open _Obsidian Gorge_ |q Plague Bringer/Find a Hlaalu Officer
-|tip Manually skip to the next step.
 step
 goto deshaan_base 32.25,47.67
 talk Scout Mamyne
@@ -33590,14 +32546,12 @@ turnin That Which Matters Most
 step
 goto 47.41,39.73
 'Use _Skyshard_ |q Mechanical Murder/Talk to Defender Maera
-|tip Manually skip to the next step.
 step
 goto 47.70,39.56
 talk Defender Maera |q Mechanical Murder/Talk to Defender Maera
 step
 goto 48.00,39.53
 'Open _Mzithumz_ |q Mechanical Murder/Enter Mzithumz and Find Ithis Omalor
-|tip Manually skip to the next step.
 step
 goto mzithumz_base 34.23,89.08
 talk Bedyni the Artificer
@@ -33610,13 +32564,18 @@ goto 41.04,49.37
 'Destroy _Dwarven Repair Station_ |q Dissonant Commands/.*Destroy Repair Stations.* |count 2
 step
 goto 23.19,33.60
-kill Dwarven constructs
-|tip All around this area.
-'Collect _Resonators_ |q Dissonant Commands/.*Collect Resonators.*
 'Destroy _Dwarven Repair Station_ |q Dissonant Commands/.*Destroy Repair Stations.* |count 3
 step
+goto 23.19,33.60
+|tip All around this area.
+kill Dwarven constructs
+'Collect _Resonators_ |q Dissonant Commands/.*Collect Resonators.*
+step
+goto 75.37,24.70
+'Find _Ithis Omalor_ |q Mechanical Murder/Enter Mzithumz and Find Ithis Omalor
+step
 goto 77.76,22.96
-talk Ithis Omalor |q Mechanical Murder/Talk to Ithis Omalor |future
+talk Ithis Omalor |q Mechanical Murder/Talk to Ithis Omalor
 step
 goto 84.30,24.56
 'Destroy _Dwarven Repair Station_ |q Dissonant Commands/.*Destroy Repair Stations.* |count 4
@@ -33633,7 +32592,6 @@ turnin Dissonant Commands
 step
 goto 25.59,88.61
 'Open _Deshaan_ |q Mechanical Murder/Talk to Defender Maera |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 47.72,39.58
 talk Defender Maera
@@ -33648,7 +32606,6 @@ step
 goto 37.69,34.04
 |tip Drop down.
 'Use _Skyshard_ |q A Favor Returned |future
-|tip Manually skip to the next step.
 step
 goto 33.04,39.88
 |tip Go up on the Bridge.
@@ -33667,13 +32624,12 @@ goto 32.45,60.49
 |only Ebonheart Pact
 step
 goto 31.53,56.68
-|tip Watch the dialogue.
-talk Arch-Mage Shalidor |q Simply Misplaced/Talk to Shalidor
+talk Arch-Mage Shalidor
+'Wait for _Shalidor to Open the Portal_ |q Simply Misplaced/Wait for Shalidor to Open the Portal
 |only Ebonheart Pact
 step
 goto 32.54,56.82
 'Use _Portal to the Shivering Isles_ |q Simply Misplaced/Enter Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto gladeofthedivineshivering_base 50.15,56.46
@@ -33684,27 +32640,25 @@ goto 49.48,57.57
 'Enter _Portal to Vuldngrav_ |q Simply Misplaced/Enter the Portal
 |only Ebonheart Pact
 step
-goto gladeofthedivinevuldngrav_base 49.54,70.34
-'Open _Vuldngrav Catacombs_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
+goto gladeofthedivinevuldngrav_base 58.94,64.02
+'Explore _Vuldngrav_ |q Simply Misplaced/Explore Vuldngrav
 |only Ebonheart Pact
 step
 goto 60.97,64.09
-'Search _Chest_ |q Simply Misplaced/Examine the Chest |future
+'Search _Chest_ |q Simply Misplaced/Examine the Chest
 |only Ebonheart Pact
 step
 goto 53.75,64.08
-kill Draugr |q Simply Misplaced/Defeat the Draugr
+'Defeat _Draugr_ |q Simply Misplaced/Defeat the Draugr
 |only Ebonheart Pact
 step
-goto 49.34,58.87
-'Use _Gate_ |q Simply Misplaced/Explore Vuldngrav
-|tip Manually skip to the next step.
+goto 49.65,31.47
+'Explore _Vuldngrav_ |q Simply Misplaced/Explore Vuldngrav
 |only Ebonheart Pact
 step
 goto 50.06,25.32
 kill Korthor
-'Collect _Fork_ |q Simply Misplaced/Retrieve the Fork |future
+'Collect _Fork_ |q Simply Misplaced/Retrieve the Fork
 |only Ebonheart Pact
 step
 goto 49.46,15.54
@@ -33743,34 +32697,28 @@ goto 54.73,40.20 |q Simply Misplaced/Activate the Spider Seal
 |only Ebonheart Pact
 step
 goto 63.38,38.27
-kill Rashomta the Spider |q Simply Misplaced/Kill Rashomta the Spider |opt
-|only Aldmeri Dominion
-step
-goto 63.38,38.27
-'Collect _Rashomta's Essence_ |q Simply Misplaced/Collect Rashomta's Essence |opt
-|only Aldmeri Dominion
+kill Rashomta the Spider
+'Collect _Rashomta's Essence_ |q Simply Misplaced/Activate the Spider Seal
+|only Ebonheart Pact
 step
 goto 51.14,45.94
 'Activate _Spider Seal_ |q Simply Misplaced/Activate the Spider Seal
-|only Aldmeri Dominion
+|only Ebonheart Pact
 step
 goto 38.67,44.49 |q Simply Misplaced/Activate Scorpion Seal
-|only Aldmeri Dominion
+|only Ebonheart Pact
 step
 goto 30.23,46.39
-kill Sahdina the Scorpion |q Simply Misplaced/Kill Sahdina the Scorpion |opt
-|only Aldmeri Dominion
-step
-goto 30.23,46.39
-'Collect _The Scorpion's Essence_ |q Simply Misplaced/Collect Sahdina's Essence
-|only Aldmeri Dominion
+kill Sahdina the Scorpion
+'Collect _Sahdina's Essence_ |q Simply Misplaced/Activate Scorpion Seal
+|only Ebonheart Pact
 step
 goto 44.05,47.80
 'Activate _Scorpion Seal_ |q Simply Misplaced/Activate Scorpion Seal
-|only Aldmeri Dominion
+|only Ebonheart Pact
 step
 goto 46.25,39.10
-'Use _Key Ritual Orb_ |q Simply Misplaced/Use the Key Ritual Orb
+'Use _Key Ritual Orb_ |q Simply Misplaced/Use the Key Ritual Orb |future
 |only Ebonheart Pact
 step
 goto 51.46,84.71
@@ -33843,7 +32791,6 @@ talk Naryu Virian |q A Favor Returned/Talk to Naryu Virian
 step
 goto 56.44,33.04
 'Open _Tribunal Temple_ |q A Favor Returned/Enter the Tribunal Temple |future
-|tip Manually skip to the next step.
 step
 goto 57.51,31.85
 talk Almalexia |q A Favor Returned/Talk to Almalexia |future
@@ -33860,14 +32807,16 @@ goto 51.97,71.31
 talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-All-Colors
 |only Ebonheart Pact
 step
+goto 51.68,71.54
+'Wait for _Guildmaster Sees-All-Colors to Open the Portal_ |q The Dangerous Past/Wait for Guildmaster Sees-All-Colors
+|only Ebonheart Pact
+step
 goto 51.45,71.53
 'Use _Portal to Mzeneldt_ |q The Dangerous Past/Enter the Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 'Next to you:
 talk Guildmaster Sees-All-Colors |q The Dangerous Past/Explore Mzeneldt |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto mzendeldt_base 18.24,50.22 |q The Dangerous Past/Explore Mzeneldt
@@ -33879,17 +32828,14 @@ goto 18.15,26.67
 step
 goto 28.06,20.19
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 42.56,20.20
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 63.82,20.15
 'Open _Heavy Door_ |q The Dangerous Past/Explore Mzeneldt
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 83.98,43.62
@@ -33910,7 +32856,6 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 step
 goto 83.86,64.71
 'Open _Heavy Door_ |q The Dangerous Past/Search Mzeneldt
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 62.30,71.94
@@ -33924,12 +32869,10 @@ step
 goto 44.87,65.55
 kill Dwarven Spiders
 'Collect _Red Crystal_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 44.87,65.55
 'Use _Crystal Stand_ |q The Dangerous Past/Find a Way Through the Doors
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 44.74,71.65
@@ -33945,7 +32888,6 @@ goto 39.13,92.08
 step
 goto 37.06,62.85
 'Open _Heavy Door_ |q The Dangerous Past/Retrieve the Crystal and the Tome
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 37.34,48.42
@@ -33965,12 +32907,15 @@ talk Guildmaster Sees-All-Colors |q The Dangerous Past/Talk to Guildmaster Sees-
 |only Ebonheart Pact
 step
 goto 36.28,45.64
-talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade |future
+'Wait for _Sees-All-Colors_ |q The Dangerous Past/Wait for Sees-All-Colors
+|only Ebonheart Pact
+step
+goto 36.28,45.64
+talk Jofnir Iceblade |q The Dangerous Past/Talk to Jofnir Iceblade
 |only Ebonheart Pact
 step
 goto 37.04,45.50
 'Use _Portal to the Guildhall_ |q The Dangerous Past/Meet Merric in the Guildhall |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto mournhold_base 52.11,71.31
@@ -33979,7 +32924,6 @@ turnin The Dangerous Past
 |only Ebonheart Pact
 step
 goto 49.21,68.92
-|tip Fighters Guild has to be at Rank 3 if not Grind Dolmen's until Rank 3
 |tip She runs up to you.
 talk Bera Moorsmith
 accept The Prismatic Core
@@ -34002,10 +32946,12 @@ goto 77.04,56.80
 |tip Go upstairs.
 talk Naryu Virian |q A Favor Returned/Talk to Naryu Virian
 step
-goto 76.28,57.65
-|tip Follow Naryu upstairs.
+goto 76.15,57.73
 |tip Watch the dialogue.
-'Search _Thauravil Dres_ |q A Favor Returned/Steal the House Dres Key |future
+'Wait for _Naryu's Signal_ |q A Favor Returned/Wait for Naryu's Signal
+step
+goto 76.28,57.65
+'Search _Thauravil Dres_ |q A Favor Returned/Steal the House Dres Key
 step
 goto 66.87,50.10
 talk Betina Volek |q Vengeance of the Oppressed/Meet Betina at Her Family Home
@@ -34024,11 +32970,12 @@ goto 66.81,50.34
 talk Betina Volek or Sar-Keer
 turnin Vengeance of the Oppressed
 step
-goto 59.70,59.59 |q A Favor Returned/Investigate the Dres Farmhouses |future
+goto 59.70,59.59 |q A Favor Returned/Go to the House Dres Farm
 step
-goto 40.30,69.54 |q A Favor Returned/Investigate the Dres Farmhouses |future
+goto 40.30,69.54 |q A Favor Returned/Go to the House Dres Farm
 step
-goto deshaan_base 41.36,57.65 |q A Favor Returned/Investigate the Dres Farmhouses |future
+goto deshaan_base 41.36,57.65
+'Go to _House Dres Farm_ |q A Favor Returned/Go to the House Dres Farm
 step
 goto mournhold_base 45.89,86.14
 |tip It is upstairs in the barn.
@@ -34045,7 +32992,6 @@ accept The Mournhold Underground
 step
 goto 36.83,91.38
 'Open _Mournhold Underground_ |q The Mournhold Underground/Enter the Trap Door |future
-|tip Manually skip to the next step.
 step
 goto mournholdsewers_base 29.15,86.90 |q The Mournhold Underground/Follow Naryu |future
 step
@@ -34060,19 +33006,16 @@ goto 30.57,58.91
 kill Alit
 'Collect _Alit Grease_
 'Use _Stone Lever_ |q The Mournhold Underground/Open the Hidden Door
-|tip Manually skip to the next step.
 step
 goto 27.91,63.00
 'Climb _Ladder_
 'Use _Stone Lever_ |q The Mournhold Underground/Open the Hidden Door
-|tip Manually skip to the next step.
 step
 goto 36.03,62.27
 'Examine _Stone Lever_ |q The Mournhold Underground/Open the Hidden Door
 step
 goto 36.41,61.61
 'Open _Mournhold Sewer_ |q The Mournhold Underground/Talk to Naryu
-|tip Manually skip to the next step.
 step
 goto 39.89,57.33
 talk Naryu Virian |q The Mournhold Underground/Talk to Naryu
@@ -34082,14 +33025,16 @@ step
 goto 61.06,27.96 |q The Mournhold Underground/Find Whoever Activated the Wards
 step
 goto 48.13,37.72
+'Find _Whoever Activated the Wards_ |q The Mournhold Underground/Find Whoever Activated the Wards
+step
+goto 48.13,37.72
 |tip Watch the dialogue.
-kill the enemies that attack in waves |q The Mournhold Underground/Defeat the Maulborn Assault |future
+kill the enemies that attack in waves |q The Mournhold Underground/Defeat the Maulborn Assault
 step
 goto 48.04,30.60 |q The Mournhold Underground/Go to the Mages Guild
 step
 goto 70.06,27.17
 'Open _Deshaan_ |q The Mournhold Underground/Go to the Mages Guild
-|tip Manually skip to the next step.
 step
 goto deshaan_base 53.62,47.02 |q A Service for the Dead |future
 step
@@ -34099,7 +33044,6 @@ step
 goto 58.13,45.95
 |tip Drop down.
 'Open _Triple Circle Mine_ |q A Service for the Dead |future
-|tip Manually skip to the next step.
 step
 goto triplecirclemine_base 51.16,63.76 |q A Service for the Dead |future
 step
@@ -34121,7 +33065,6 @@ accept A Service for the Dead
 step
 'Open _Deshaan Map_
 'Travel to _Mournhold_ |q The Mournhold Underground/Go to the Mages Guild
-|tip Manually skip to the next step.
 step
 goto mournhold_base 36.77,60.47
 talk Farona Telvanni |q The Mournhold Underground/Go to the Mages Guild
@@ -34136,7 +33079,6 @@ talk Almalexia |q The Seal of Three/Talk to Almalexia
 step
 goto 56.45,32.95
 'Open _Tribunal Temple_ |q The Seal of Three/Enter the Tribunal Temple |future
-|tip Manually skip to the next step.
 step
 goto tribunaltemple_base 34.75,67.47
 'Close _Daedric Portal_ |q The Seal of Three/.*Close the Daedric Portals.* |count 1 |future
@@ -34158,27 +33100,26 @@ goto 48.82,21.57
 step
 goto 50.29,27.64
 talk Almalexia |q The Seal of Three/Pass Sotha Sil's Trial
-|tip Manually skip to the next step.
 step
 goto 48.33,39.05
 'Use _Dwarven Mechanism_
 kill Dwarven Spider
 'Collect 3 _Spinning Gears_ |q The Seal of Three/Pass Sotha Sil's Trial
-|tip Manually skip to the next step.
 step
 goto 52.43,39.26
 'Use _Dwarven Mechanism_
 kill Dwarven Sphere
 'Collect 5 _Dyamo Cores_ |q The Seal of Three/Pass Sotha Sil's Trial
-|tip Manually skip to the next step.
 step
 goto 50.33,43.58
-'Examine _Arbiter of Perfection_
-'Choose _<Take a closer look at the pegs.>_ 3 Times
+'Examine _Arbiter of Perfection_ |q The Seal of Three/Pass Sotha Sil's Trial
+|tip Do this three times.
+'Choose _<Take a closer look at the pegs.>_
 'Choose _<Add a gear.>_
-'Choose _<Take a closer look at the sockets.>_ 5 Times
+|tip Do this Five times.
+'Choose _<Take a closer look at the sockets.>_
 'Choose _<Add a dynamo core.>_
-kill Arbiter of Perfection |q The Seal of Three/Pass Sotha Sil's Trial
+kill Arbiter of Perfection
 step
 goto 50.37,38.88
 talk Enigma of Sotha Sil  |q The Seal of Three/Receive Sotha Sil's Blessing
@@ -34188,34 +33129,27 @@ goto 81.99,75.32
 step
 goto 76.75,73.37
 talk Almalexia |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 70.77,69.00
 talk Vamen |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 70.79,69.74
 'Examine _Belronen Telvanni_ |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 71.21,66.04
 |tip She walks around.
 talk Galdsa Dres |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 64.59,67.60
 |tip He walks around.
 talk Talnus Indoril |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 65.30,68.36
 |tip She walks around.
 talk Morami Hlaalu |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 66.13,70.17
 talk Fenila Redoran |q The Seal of Three/Pass Vivec's Trial
-|tip Manually skip to the next step.
 step
 goto 69.12,69.95
 talk Morami Hlaalu |q The Seal of Three/Pass Vivec's Trial
@@ -34233,11 +33167,9 @@ kill Sathram |q The Seal of Three/Defeat Maulborn Priest Sathram
 step
 goto 60.38,52.17
 'Open _Tribunal Temple_ |q The Seal of Three/Exit the Tribunal Temple
-|tip Manually skip to the next step.
 step
 goto 50.37,80.95
 'Open _Mournhold_ |q The Seal of Three/Exit the Tribunal Temple
-|tip Manually skip to the next step.
 step
 goto mournhold_base 56.13,34.64
 talk Almalexia
@@ -34255,7 +33187,6 @@ accept The Dungeon Delvers
 step
 goto 33.30,55.45
 'Open _Bthanual_ |q The Dungeon Delvers/Enter Bthanual |future
-|tip Manually skip to the next step.
 step
 goto bthanual_base 37.00,63.46
 talk Kireth Vanos |q The Dungeon Delvers/Find Kireth Vanos |future
@@ -34283,19 +33214,15 @@ accept The Light Fantastic
 step
 goto 61.58,14.03
 'Use _Dwarven Prism once_ |q The Light Fantastic/Adjust the Prisms
-|tip Manually skip to the next step.
 step
 goto 52.08,13.56
 'Use _Dwarven Prism twice_ |q The Light Fantastic/Adjust the Prisms
-|tip Manually skip to the next step.
 step
 goto 51.34,23.13
 'Use _Dwarven Prism twice_ |q The Light Fantastic/Adjust the Prisms
-|tip Manually skip to the next step.
 step
 goto 69.12,23.15
 'Use _Dwarven Prism once_ |q The Light Fantastic/Adjust the Prisms
-|tip Manually skip to the next step.
 step
 goto 69.69,31.67
 |tip Make the beam face West.
@@ -34322,7 +33249,6 @@ goto 37.56,60.20 |q Honor Bound |future
 step
 goto 47.40,94.84
 'Open _Deshaan_ |q Honor Bound |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 34.00,63.60
 'Examine _Kwama Mining for Fun and Profit_ |lorebook Kwama Mining for Fun and Profit/1/23/3
@@ -34332,7 +33258,6 @@ step
 goto 33.34,64.07
 |tip Go back up hill.
 'Use _Skyshard_ |q Honor Bound |future
-|tip Manually skip to the next step.
 step
 goto 32.45,62.42
 talk Acolyte Krem
@@ -34343,7 +33268,6 @@ goto 30.36,57.16
 step
 goto 30.71,56.95
 'Open _Lower Bthanual_ |q Honor Bound/Talk to Healer Senar
-|tip Manually skip to the next step.
 step
 goto lowerbthanuel_base 79.89,79.44 |q Honor Bound/Talk to Healer Senar
 step
@@ -34351,17 +33275,14 @@ goto 77.08,40.94 |q Honor Bound/Talk to Healer Senar
 step
 goto 51.26,18.50
 'Use _Skyshard_ |q Honor Bound/Talk to Healer Senar
-|tip Manually skip to the next step.
 step
 goto 53.36,41.82
 kill Bthanual Centurion |q Honor Bound/Talk to Healer Senar
-|tip Manually skip to the next step.
 step
 goto 36.06,40.24 |q Honor Bound/Talk to Healer Senar
 step
 goto 10.34,70.07
 'Open _Deshaan_ |q Honor Bound/Talk to Healer Senar
-|tip Manually skip to the next step.
 step
 goto deshaan_base 27.10,54.99
 wayshrine Muth Gnaar Hills
@@ -34436,7 +33357,6 @@ step
 goto 27.18,55.13
 'Use _Muth Gnaar Hills_
 'Travel to _Mournhold_ |q Cultural Exchange/Trade for a Dunmer Book
-|tip Manually skip to the next step.
 step
 goto mournhold_base 72.13,71.45 |q You Have to Break a Few/Talk to Mamma Aralosi
 step
@@ -34458,7 +33378,6 @@ talk Edrasa Drelas |q Search and Rescue/Deliver the Plants
 step
 goto 45.34,64.67
 'Open _Deepcrag Den_ |q Search and Rescue/Find Boril Drelas in Deepcrag Den
-|tip Manually skip to the next step.
 step
 goto deepcragden_base 21.36,70.25
 talk Orona
@@ -34518,7 +33437,6 @@ kill the Hive Guardian |q Search and Rescue/Kill the Hive Guardian
 step
 goto 74.08,73.17
 'Open _Upper Deepcrag Den_ |q Search and Rescue/Talk to Renvis
-|tip Manually skip to the next step.
 step
 goto 47.05,78.13
 talk Renvis |q Search and Rescue/Talk to Renvis
@@ -34527,7 +33445,6 @@ goto 35.14,66.05 |q Search and Rescue/Confront Edrasa Drelas
 step
 goto 9.78,73.29
 'Open _Deshaan_ |q Search and Rescue/Confront Edrasa Drelas
-|tip Manually skip to the next step.
 step
 goto deshaan_base 44.72,64.47
 talk Orona
@@ -34545,7 +33462,6 @@ turnin Search and Rescue
 step
 'Open _Deshaan_ Map
 'Travel to _Mournhold_ |q Cultural Exchange/Trade for a Dunmer Book
-|tip Manually skip to the next step.
 step
 goto mournhold_base 76.77,44.58
 talk Nosaleeth
@@ -34573,7 +33489,6 @@ step
 goto 58.36,38.73
 'Use _Shad Astula_
 'Travel to _Mournhould_ |q Cultural Exchange/Talk to Rigurt the Brash
-|tip Manually skip to the next step.
 step
 goto mournhold_base 54.16,49.31
 talk Rigurt the Brash
@@ -34582,7 +33497,6 @@ step
 goto 67.00,65.28
 'Use _Mournhold_
 'Travel to _Shad Astula_ |q By Invitation Only/Find Arch-Mage Valeyn
-|tip Manually skip to the next step.
 step
 goto deshaan_base 59.94,33.06
 talk Arch-Mage Valeyn |q By Invitation Only/Find Arch-Mage Valeyn
@@ -34601,33 +33515,27 @@ accept School Daze
 step
 goto 55.74,35.43
 talk Hadmar the Thin-Boned |q School Daze/Assist Hadmar the Thin-Boned
-|tip Manually skip to the next step.
 step
 goto 55.80,35.61
 'Use _Hadmar's Totem_ |q School Daze/Assist Hadmar the Thin-Boned
-|tip Manually skip to the next step.
 step
 goto 54.95,35.78
 |tip Climb up the rock to reach the top.
 'Rescue _Student_ |q School Daze/Assist Hadmar the Thin-Boned
-|tip Manually skip to the next step.
 step
 goto 55.74,35.43
 talk Hadmar the Thin-Boned |q School Daze/Assist Hadmar the Thin-Boned
 step
 goto 60.43,36.54
 talk Tedras Relvi |q School Daze/Assist Tedras Relvi
-|tip Manually skip to the next step.
 step
 goto 60.46,36.59
 |tip Use this sphere until the Blue Star shape is shown.
 'Use _Eastern Sphere_ |q School Daze/Assist Tedras Relvi
-|tip Manually skip to the next step.
 step
 goto 60.08,36.92
 |tip Use this sphere until the Blue "C" shape is shown
 'Use _Southern Sphere_ |q School Daze/Assist Tedras Relvi
-|tip Manually skip to the next step.
 step
 goto 59.62,36.48
 'Use _Western Sphere_
@@ -34638,13 +33546,11 @@ goto 61.06,35.30 |q School Daze/Assist Lena Dalvel
 step
 goto 61.43,36.67
 talk Lena Dalvel |q School Daze/Assist Lena Dalvel
-|tip Manually skip to the next step.
 step
 goto 61.77,38.05
 |tip It appears in place of a Shadow Cluck eventually.
 'Use the _Wand of Finding on Shadow Clucks_
 'Take _Lost Amulet_ |q School Daze/Assist Lena Dalvel
-|tip Manually skip to the next step.
 step
 goto 61.43,36.74
 talk Lena Dalvel |q School Daze/Assist Lena Dalvel
@@ -34657,11 +33563,9 @@ accept Vision Quest
 step
 goto 60.03,32.67
 'Open _Library Vault_ |q Vision Quest/Enter the Library |future
-|tip Manually skip to the next step.
 step
 goto shadastula_base 70.08,25.88
 'Investigate _Library_ |q Vision Quest/Investigate the Library |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 62.55,37.40
 talk Lena Dalvel |q Vision Quest/Talk to Lena Dalvel |future
@@ -34678,18 +33582,15 @@ talk Valeyn's Familiar |q Vision Quest/Talk to Valeyn's Familiar |future
 step
 goto 62.55,37.29
 'Use _Portal to Instruction Halls_ |q Vision Quest/Find Hadmar the Thin-Boned
-|tip Manually skip to the next step.
 step
 goto 61.97,37.19
 'Open _Shad Astula_ |q Vision Quest/Find Hadmar the Thin-Boned
-|tip Manually skip to the next step.
 step
 goto 63.03,36.16
 talk Hadmar the Thin-Boned |q Vision Quest/Find Hadmar the Thin-Boned
 step
 goto 61.95,33.40
 'Use _Hadmar's Totem_ |q Vision Quest/Find Lena's Lockbox
-|tip Manually skip to the next step.
 step
 goto 61.64,32.70
 'Use _Lena's Lockbox_ |q Vision Quest/Find Lena's Lockbox
@@ -34709,11 +33610,13 @@ kill Kagoutis
 step
 goto 60.03,32.66
 |tip Inside the building.
-talk Tedras Relvi |q Vision Quest/Talk to Tedras Relvi |future
+'Go to _Library Trap Door_ |q Vision Quest/Go to Library Trap Door
+step
+goto 60.04,32.59
+talk Tedras Relvi |q Vision Quest/Talk to Tedras Relvi
 step
 goto 60.03,32.66
 'Open _Library Vault_ |q Vision Quest/Find the Maulborn General
-|tip Manually skip to the next step.
 step
 goto shadastula_base 67.17,30.04 |q Vision Quest/Find the Maulborn General
 step
@@ -34729,11 +33632,9 @@ kill Maulborn General Darvasen |q Vision Quest/Defeat Maulborn General Darvasen
 step
 goto 28.08,42.65
 'Destroy _Jagged Lens of Compulsion_ |q Vision Quest/Destroy the Jagged Lens of Compulsion |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 55.39,34.66
 talk Lena Dalvel |q Vision Quest/Talk to Arch-Mage Valeyn |future
-|tip Manually skip to the next step.
 step
 goto 57.33,35.92
 talk Arch-Mage Valeyn |q Vision Quest/Talk to Arch-Mage Valeyn
@@ -34757,7 +33658,6 @@ step
 goto 58.36,38.72
 'Use _Shad Astula_
 'Travel to _Mournhold_ |q Trade Negotiations |future
-|tip Manually skip to the next step.
 step
 goto 50.73,56.59
 'Examine _Monomyth: "Shezarr's Song"_ |lorebook Monomyth: "Shezarr's Song"/1/10/5
@@ -34780,6 +33680,9 @@ talk Iru-Ahan |q Trade Negotiations/Talk to Iru-Ahan
 step
 goto 61.87,56.09
 |tip Watch the dialogue.
+'Look for _Ghosts_ |q Trade Negotiations/Look for the Ghosts
+step
+goto 61.87,56.09
 talk Farseer Bodani |q Trade Negotiations/Talk to the Farseer
 step
 goto 61.96,56.13
@@ -34800,7 +33703,7 @@ accept Remembering Risa
 step
 goto 68.33,57.04
 kill Giant Snakes
-'Collect _Amulet_ |q Remembering Risa/Search Giant Snakes for an Amulet
+'Search _Constrictors for an Amulet_ |q Remembering Risa/Search Giant Snakes for an Amulet
 step
 goto 66.75,56.66
 'Gather _Rats in the Bog_ |q The Trial of the Ghost Snake/.*Gather Bog Rats.*
@@ -34810,17 +33713,14 @@ goto 63.15,61.18
 step
 goto 62.68,61.36
 'Open _Taleon's Crag_ |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
-|tip Manually skip to the next step.
 step
 goto unexploredcrag_base 76.79,58.59 |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
 step
 goto 38.86,36.65
 'Use _Skyshard_ |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
-|tip Manually skip to the next step.
 step
 goto 46.38,54.61
 kill Egg-Eater |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
-|tip Manually skip to the next step.
 step
 goto 59.71,44.47 |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
 step
@@ -34828,13 +33728,11 @@ goto 76.79,58.59 |q The Trial of the Ghost Snake/Place the Offering at the Fang 
 step
 goto 50.77,88.26
 'Open _Deshaan_ |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
-|tip Manually skip to the next step.
 step
 goto deshaan_base 67.05,61.12 |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
 step
 goto 67.54,65.49
 'Use _Skyshard_ |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
-|tip Manually skip to the next step.
 step
 goto 72.95,63.00 |q The Trial of the Ghost Snake/Place the Offering at the Fang Spires
 step
@@ -34846,21 +33744,18 @@ talk Ghost Snake |q The Trial of the Ghost Snake/Talk to the Ghost Snake
 step
 goto 73.76,62.16
 'Open _Shadow Snake Shrine_ |q The Trial of the Ghost Snake/Defeat the Shadow Snake
-|tip Manually skip to the next step.
 step
 goto valeoftheghostsnake_base 43.80,53.60
 kill Shadow Snake |q The Trial of the Ghost Snake/Defeat the Shadow Snake
 step
 goto 93.03,52.75
 'Climb _Deshaan_ |q The Trial of the Ghost Snake/Seek the Ghost Snake's Advice
-|tip Manually skip to the next step.
 step
 goto deshaan_base 73.24,61.99
 talk Ghost Snake |q The Trial of the Ghost Snake/Seek the Ghost Snake's Advice
 step
 goto 73.24,61.99
 talk Ghost Snake |q The Trial of the Ghost Snake/Talk to the Farseer
-|tip Manually skip to the next step.
 step
 goto 61.46,55.89
 talk Farseer Bodani |q The Trial of the Ghost Snake/Talk to the Farseer
@@ -34902,18 +33797,21 @@ goto 70.78,47.95
 step
 goto 70.99,48.05
 |tip Watch the dialogue.
-talk Elynisi Arthalen |q Restless Spirits/Talk to Elynisi |future
+'Listen to _Elynisi and Meldras_ |q Restless Spirits/Listen to Elynisi and Meldras
+step
+goto 70.99,48.05
+talk Elynisi Arthalen |q Restless Spirits/Talk to Elynisi
 step
 goto 71.43,47.85
 |tip Go upstairs.
 talk Aamela Rethandus
 accept Supply Run
 step
-goto 68.39,50.00
-|tip Supplies all around this area.
-'Take _Healing Supplies_ |q Supply Run/.*Collect Healing Supplies.*
+goto 68.39,50.00 |q Restless Spirits/Enter the Temple |tip Healing Supplies all around this area.
 step
 goto 65.80,47.99
+|tip Supplies all around this area.
+'Take _Healing Supplies_ |q Supply Run/.*Collect Healing Supplies.*
 'Open _Selfora Temple_ |q Restless Spirits/Enter the Temple
 step
 goto 65.78,48.05
@@ -34933,22 +33831,22 @@ goto 65.67,47.91
 |tip Go upstairs.
 talk Forlorn One |q Restless Spirits/Talk to the Forlorn One
 step
+goto 65.67,47.91
+'Observe the _Vision of the Past_ |q Restless Spirits/Observe the Vision of the Past
+step
 goto 65.79,48.11
-|tip Watch the dialogue.
 talk Forlorn One
 turnin Restless Spirits
 accept Rescue and Revenge
 step
 goto 67.38,48.00
 'Use _Fire_ |q Rescue and Revenge/Rescue the Man
-|tip Manually skip to the next step.
 step
 goto 67.10,47.88
 talk Rilen Arthalen |q Rescue and Revenge/Rescue the Man
 step
 goto 70.14,49.31
 'Use _Fire_ |q Rescue and Revenge/Rescue the Woman
-|tip Manually skip to the next step.
 step
 goto 70.51,49.23
 talk Orara Arthalen |q Rescue and Revenge/Rescue the Woman
@@ -34998,7 +33896,6 @@ goto 77.93,55.01 |q The Ravaged Village |future
 step
 goto 78.15,58.98
 'Use _Skyshard_ |q The Ravaged Village |future
-|tip Manually skip to the next step.
 step
 goto 81.65,56.19
 'Examine _Reality and Other Falsehoods_ |lorebook Reality and Other Falsehoods/1/15/7
@@ -35046,7 +33943,6 @@ goto 86.41,49.40 |q The Saving of Silent Mire/.*Free Argonian Captives.* |count 
 step
 goto 86.11,48.92
 'Use _Skyshard_ |q The Saving of Silent Mire/.*Free Argonian Captives.* |count 6
-|tip Manually skip to the next step.
 step
 goto 84.89,46.13
 wayshrine Tal'Deic Grounds
@@ -35075,7 +33971,6 @@ step
 goto 90.75,50.44
 |tip Go upstairs on the ship.
 'Use _Storm Warning Bell_ |q Cold-Blooded Vengeance/Kill Captain Sa'dir
-|tip Manually skip to the next step.
 step
 goto 90.86,49.79
 kill Captain Sa'dir |q Cold-Blooded Vengeance/Kill Captain Sa'dir
@@ -35134,7 +34029,6 @@ step
 goto 82.36,54.85
 'Use _Silent Mire_
 'Travel to _Tal'Deic Grounds_ |q Rules and Regulations |future
-|tip Manually skip to the next step.
 step
 goto 80.00,46.63
 talk Sergeant Hadril
@@ -35144,7 +34038,6 @@ goto 78.99,47.21 |q Rules and Regulations/Talk to General Gavryn Redoran
 step
 goto 80.60,47.49
 'Use _Skyshard_ |q Rules and Regulations/Talk to General Gavryn Redoran
-|tip Manually skip to the next step.
 step
 goto 78.33,48.15
 talk Aneyda Uvaril
@@ -35218,7 +34111,6 @@ step
 goto 75.59,45.37
 |tip Go outside.
 'Open _Tal'Deic Crypts_ |q What Lies Beneath/Enter the Ruins |future
-|tip Manually skip to the next step.
 step
 goto taldeiccrypts_base 19.72,37.38
 talk Saryvn
@@ -35255,7 +34147,6 @@ talk Saryvn |q The Soldier's Alibi/Talk to Saryvn
 step
 goto 25.54,10.21
 'Open _Deshaan_ |q The Soldier's Alibi/Talk to Sergeant Maril
-|tip Manually skip to the next step.
 step
 goto deshaan_base 77.09,44.77
 talk Sergeant Maril
@@ -35320,7 +34211,6 @@ talk Acolyte Hlen |q A Saint Asunder/Locate Acolyte Hlen
 step
 goto 75.74,37.94
 'Open _Crypt_ |q A Saint Asunder/Recover Saint Veloth's Skull
-|tip Manually skip to the next step.
 step
 goto theshrineofstveloth_base 25.57,45.13
 'Take _Saint Veloth's Skull_ |q A Saint Asunder/Recover Saint Veloth's Skull
@@ -35330,7 +34220,6 @@ talk Vestige of Saint Veloth |q A Saint Asunder/Talk to the Vestige of Saint Vel
 step
 goto 80.08,75.80
 'Open _Shrine of Saint Veloth_ |q A Saint Asunder/Restore the Reliquary
-|tip Manually skip to the next step.
 step
 goto deshaan_base 77.10,36.42
 'Place _Reliquary Pieces_ |q A Saint Asunder/Restore the Reliquary
@@ -35348,23 +34237,19 @@ goto 67.61,42.69
 step
 goto 73.16,39.00
 'Open _The Corpse Garden_ |q Into the Mouth of Madness |future
-|tip Manually skip to the next step.
 step
 goto corpsegarden_base 81.52,48.21 |q Into the Mouth of Madness |future
 step
 goto 57.62,80.77
 'Use _Skyshard_ |q Into the Mouth of Madness |future
-|tip Manually skip to the next step.
 step
 goto 54.79,64.53 |q Into the Mouth of Madness |future
 step
 goto 25.65,41.97
 kill General Celdien |q Into the Mouth of Madness |future
-|tip Manually skip to the next step.
 step
 'Open _Deshaan_ Map
 'Travel to _Eidolon's Hollow_ |q Into the Mouth of Madness |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 83.81,40.46
 'Examine _Ancient Scrolls of the Dwemer VI_ |lorebook Ancient Scrolls of the Dwemer VI/1/12/5
@@ -35419,7 +34304,6 @@ step
 goto  91.46,44.02
 |tip Drop down carefully.
 'Open _Knife Ear Grotto_ |q A Fair Warning |future
-|tip Manually skip to the next step.
 step
 goto desolatecave_base 33.19,82.90
 'Read _A Fair Warning_
@@ -35433,7 +34317,6 @@ goto 70.68,21.98 |q A Fair Warning/Search for an Artifact
 step
 goto 78.95,37.45
 kill Drulshasa |q A Fair Warning/Search for an Artifact |future
-|tip Manually skip to the next step.
 step
 goto 81.36,37.63
 'Take _Daedric Artifact_ |q A Fair Warning/Search for an Artifact
@@ -35442,11 +34325,9 @@ goto 64.75,45.98 |q Into the Mouth of Madness/Find the Entrance to Vox's Lair
 step
 goto 50.07,64.18
 'Use _Skyshard_ |q Into the Mouth of Madness/Find the Entrance to Vox's Lair
-|tip Manually skip to the next step.
 step
 'Open _Deshaan Map_
 'Travel to _Eidolon's Hollow_ |q Into the Mouth of Madness/Find the Entrance to Vox's Lair
-|tip Manually skip to the next step.
 step
 goto deshaan_base 86.20,39.84
 talk Ordinator Gorili
@@ -35456,7 +34337,6 @@ goto 86.87,36.70 |q Into the Mouth of Madness/Find the Entrance to Vox's Lair
 step
 goto 90.43,36.20
 'Open _The Hollow Cave_ |q Into the Mouth of Madness/Enter the Hollow Cave |future
-|tip Manually skip to the next step.
 step
 goto eidolonshollow2_base 53.29,77.76
 talk Aspera the Forgotten
@@ -35496,7 +34376,6 @@ accept The Judgment of Veloth
 step
 goto 49.52,6.26
 'Open _Vox's Hollow_ |q The Judgment of Veloth/Enter the Hollow
-|tip Manually skip to the next step.
 step
 goto deshaan_base 90.35,26.38 |q The Judgment of Veloth/Enter the Hollow
 step
@@ -35508,7 +34387,6 @@ talk Meram Vox |q The Judgment of Veloth/Talk to Meram Vox
 step
 goto 90.60,24.84
 talk Priest Malvari |q The Judgment of Veloth/Free the Spirit of Priest Malvari
-|tip Manually skip to the next step.
 step
 goto 91.51,25.19
 |tip There are 2 markers on the ground. You need to have the orbs hover over the 2 markers at the same time.
@@ -35517,7 +34395,6 @@ goto 91.51,25.19
 step
 goto 90.41,24.85
 talk Ordinator Da'ravis |q The Judgment of Veloth/Free the Spirit of Ordinator Da'ravis
-|tip Manually skip to the next step.
 step
 goto 89.37,24.87
 kill The Keeper |q The Judgment of Veloth/Free the Spirit of Ordinator Da'ravis
@@ -35527,15 +34404,12 @@ talk Meram Vox |q The Judgment of Veloth/Convince Meram to Join You
 step
 goto 90.47,25.05
 'Use _Portal to the Reservoir of Souls_ |q The Judgment of Veloth/Enter the Reservoir of Souls |future
-|tip Manually skip to the next step.
 step
 goto welloflostsouls_base 59.94,38.81
 'Destroy _Soul Well_ |q The Judgment of Veloth/Release the Captured Souls |future
-|tip Manually skip to the next step.
 step
 goto 61.23,50.98
 'Destroy _Soul Well_ |q The Judgment of Veloth/Release the Captured Souls
-|tip Manually skip to the next step.
 step
 goto 80.31,46.25
 'Destroy _Soul Well_ |q The Judgment of Veloth/Release the Captured Souls
@@ -35549,7 +34423,6 @@ turnin The Judgment of Veloth
 step
 goto 60.69,45.62
 'Use _Portal to Mournhold_ |q Onward to Shadowfen |future
-|tip Manually skip to the next step.
 step
 goto deshaan_base 40.19,48.92
 talk Ganthis
@@ -35558,12 +34431,10 @@ step
 goto mournhold_base 67.11,64.98
 'Use _Mournhold_
 'Travel to _The Harborage_ in Stonefalls |q Castle of the Worm/Go to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.41,36.59
 'Open _The Harborage_ |q Castle of the Worm/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -35576,7 +34447,6 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 step
 goto 65.01,34.34
 'Use _Portal to Coldharbour_ |q Castle of the Worm/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto castleoftheworm1_base 44.32,76.82
@@ -35584,12 +34454,17 @@ talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
 |only Ebonheart Pact
 step
 goto 45.03,75.02
-talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris Titanborn
+talk Lyris Titanborn |q Castle of the Worm/Talk to Lyris
+|only Ebonheart Pact
+step
+goto 55.67,45.06
+|tip Inside the building.
+'Find a _Way into the Castle_ |q Castle of the Worm/Find a Way into the Castle
 |only Ebonheart Pact
 step
 goto 59.24,41.20
 kill Warden Cornexius
-talk Cadwell |q Castle of the Worm/Talk to Cadwell |future
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Ebonheart Pact
 step
 goto 23.44,19.59
@@ -35597,21 +34472,19 @@ goto 23.44,19.59
 |only Ebonheart Pact
 step
 goto castleoftheworm2_base 40.93,84.94
-talk Cadwell |q Castle of the Worm/Talk to Cadwell 
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Ebonheart Pact
 step
 goto 36.35,62.27 |q Castle of the Worm/Follow Cadwell
 |only Ebonheart Pact
 step
 goto 33.92,54.93 |q Castle of the Worm/Follow Cadwell
-|only Ebonheart Pact
 step
 goto 55.51,26.09 |q Castle of the Worm/Follow Cadwell
 |only Ebonheart Pact
 step
 goto 55.51,26.09
 talk Cadwell |q Castle of the Worm/Enter the Keep |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 64.51,25.00
@@ -35656,14 +34529,20 @@ goto 66.77,41.98
 'Use _Ritual of Atronach Binding_ |q Castle of the Worm/Read from the Ritual Book
 |only Ebonheart Pact
 step
+goto 63.47,42.82
+'Wait for the _Flesh Atronach_ |q Castle of the Worm/Wait for the Flesh Atronach
+|only Ebonheart Pact
+step
 goto 59.67,37.34
-|tip Watch the dialogue.
-'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn |future
-|tip Manually skip to the next step.
+'Open _Tower Summit_ |q Castle of the Worm/Find Abnur Tharn
+|only Ebonheart Pact
+step
+goto 37.31,50.36
+'Find _Abnur Tharn_ |q Castle of the Worm/Find Abnur Tharn
 |only Ebonheart Pact
 step
 goto 33.13,51.23
-talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
+talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Ebonheart Pact
 step
 goto 32.59,50.71
@@ -35675,21 +34554,32 @@ goto 34.72,50.89
 talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn
 |only Ebonheart Pact
 step
+goto 19.29,63.42
+'Flee _Tower Summit_ |q Castle of the Worm/Flee the Tower Summit
+|only Ebonheart Pact
+step
 goto 19.10,63.88
-talk Cadwell |q Castle of the Worm/Talk to Cadwell |future
+talk Cadwell |q Castle of the Worm/Talk to Cadwell
 |only Ebonheart Pact
 step
 goto 11.57,66.59
 'Open _Path of the Scorned_ |q Castle of the Worm/Flee the Tower Summit
 |only Ebonheart Pact
 step
+goto 14.13,75.24
+'Traverse _Path of the Scorned_ |q Castle of the Worm/Traverse the Path of the Scorned
+|only Ebonheart Pact
+step
 goto 15.41,77.99
-'Use _Portal to the Harborage_ |q Castle of the Worm/Talk to Abnur Tharn |future
-|tip Manually skip to the next step.
+'Use _Portal to the Harborage_ |q Castle of the Worm/Return to the Harborage |future
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.32,35.54
 talk Abnur Tharn |q Castle of the Worm/Talk to Abnur Tharn |future
+|only Ebonheart Pact
+step
+goto 67.46,36.76
+'Observe the _Scene_ |q Castle of the Worm/Observe the Scene
 |only Ebonheart Pact
 step
 goto 67.26,37.50
@@ -35699,13 +34589,11 @@ turnin Castle of the Worm
 step
 'Open _Deshaan_ Map
 'Travel to _Muth Gnaar Hills_ |q A Fair Warning/Talk to Aralyon the Scholar
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto mournhold_base 66.72,65.27
 'Use _Mournhold_
 'Travel to _Muth Gnaar Hills_ |q A Fair Warning/Talk to Aralyon the Scholar
-|tip Manually skip to the next step.
 |only not Ebonheart Pact
 step
 goto deshaan_base 24.08,52.58
@@ -35715,7 +34603,6 @@ step
 goto 27.19,55.08
 'Use _Muth Gnaar Hills_
 'Travel to _Mournhold_ |q Onward to Shadowfen/Find the Shadowfen Border
-|tip Manually skip to the next step.
 step
 goto mournhold_base 40.33,69.45 |q Onward to Shadowfen/Find the Shadowfen Border
 step
@@ -35739,7 +34626,6 @@ description On the border with Morrowind, the Shadowfen region has had more cont
 step
 goto stormhold_base 54.11,53.77
 'Open _Fighters Guild_ |q Onward to Shadowfen/Talk to Vicecanon Hrondar in Stormhold
-|tip Manually skip to the next step.
 step
 goto stormholdguildhall_map 71.64,63.30
 talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-All-Colors
@@ -35747,7 +34633,6 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 step
 goto 71.57,66.36
 'Use _Portal to Abagarlas_ |q The Prismatic Core/Enter Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto abagarlas_base 51.20,11.08
@@ -35785,7 +34670,6 @@ talk Guildmaster Sees-All-Colors |q The Prismatic Core/Talk to Guildmaster Sees-
 step
 goto 38.95,81.21
 'Enter _Portal to the Earth Forge_ |q The Prismatic Core/Go to The Earth Forge |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto theearthforge_base 69.88,63.48
@@ -35874,12 +34758,10 @@ talk Valaste |q Circus of Cheerful Slaughter/Talk to Valaste
 |only Ebonheart Pact
 step
 goto 30.61,68.00
-'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Talk to Sheogorath |future
-|tip Manually skip to the next step.
+'Examine _Circus of Cheerful Slaughter_ |q Circus of Cheerful Slaughter/Read "Circus of Cheerful Slaughter"
 |only Ebonheart Pact
 step
 goto circusofcheerfulslaughter_base 57.93,71.95
-|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Talk to Sheogorath |future
 |only Ebonheart Pact
 step
@@ -35896,7 +34778,6 @@ kill the Ebonheart Pact Lead Roles |q Circus of Cheerful Slaughter/Kill Pact Lea
 |only Ebonheart Pact
 step
 goto 51.54,29.92
-|tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Find Sheogorath in Skyroot Hearth
 |only Ebonheart Pact
 step
@@ -35905,8 +34786,7 @@ goto 45.89,27.90
 |only Ebonheart Pact
 step
 goto 45.24,27.17
-|tip Watch the dialogue.
-kill the Aldmeri Dominion Actors |q Circus of Cheerful Slaughter/Kill Aldmeri Dominion Actors |future
+kill the Aldmeri Dominion Actors |q Circus of Cheerful Slaughter/Kill Aldmeri Dominion Actors
 |only Ebonheart Pact
 step
 goto 45.83,29.85
@@ -35914,19 +34794,17 @@ kill Queen Ayrenn |q Circus of Cheerful Slaughter/Kill Queen Ayrenn
 |only Ebonheart Pact
 step
 goto 26.07,60.23
+|tip Follow the path.
 |tip Watch the dialogue.
 talk Sheogorath |q Circus of Cheerful Slaughter/Find Sheogorath in Daggerwaymore
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 22.87,65.45
 'Save _Vanus Galerion_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 28.99,60.03
-'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members |future
-|tip Manually skip to the next step.
+'Save _Arch-Mage Shalidor_ |q Circus of Cheerful Slaughter/Save the Guild Members
 |only Ebonheart Pact
 step
 goto 28.32,67.71
@@ -35957,7 +34835,6 @@ accept Chateau of the Ravenous Rodent
 step
 goto 30.59,13.57
 'Open _Stormhold_ |q Three Tender Souls/Talk to Gethis Omobar
-|tip Manually skip to the next step.
 step
 goto stormhold_base 60.43,61.65 |q Unwelcome Guests |future
 step
@@ -35967,7 +34844,6 @@ goto 44.28,50.69 |q Unwelcome Guests |future
 step
 goto 44.70,49.43
 'Use _Skyshard_ |q Unwelcome Guests |future
-|tip Manually skip to the next step.
 step
 goto 44.38,40.70
 'Examine _Vivec and Mephala_ |lorebook Vivec and Mephala/1/10/10
@@ -35990,7 +34866,6 @@ talk Veenaza |q Shadowfen Smorgasbord/Talk to Veenaza
 step
 goto 60.19,65.48
 'Open _Mortuary_ |q Three Tender Souls/Examine Eroni Omobar
-|tip Manually skip to the next step.
 step
 goto stormholdmortuary_map 62.93,81.71
 'Examine _Eroni Omobar_ |q Three Tender Souls/Examine Eroni Omobar
@@ -36006,7 +34881,6 @@ talk Smith Halva |q Three Tender Souls/Talk to Smith Halva
 step
 goto 62.73,9.14
 'Open _Stormhold_ |q Three Tender Souls/Meet Gethis Omobar at His Home
-|tip Manually skip to the next step.
 step
 goto stormhold_base 74.32,48.67
 talk Gethis Omobar |q Three Tender Souls/Meet Gethis Omobar at His Home
@@ -36020,7 +34894,6 @@ goto 76.90,49.04
 step
 goto 53.99,53.79
 'Open _Fighters Guild_ |q Three Tender Souls/Talk to Vicecanon Hrondar
-|tip Manually skip to the next step.
 step
 goto stormholdguildhall_map 81.77,37.37
 talk Vicecanon Heita-Meen
@@ -36029,7 +34902,6 @@ accept Getting to the Truth
 step
 goto 59.81,13.57
 'Open _Stormhold_ |q Unwelcome Guests/.*Convince Mercenaries to Leave.*
-|tip Manually skip to the next step.
 step
 goto stormhold_base 31.60,41.99
 |tip All around this area.
@@ -36043,7 +34915,6 @@ goto 18.23,45.09
 step
 goto 35.00,50.71
 'Open _Silyanorn Ruins_ |q Getting to the Truth/Enter Silyanorn Ruins |future
-|tip Manually skip to the next step.
 step
 goto stormholdayleidruin_base 43.32,28.88 |q Getting to the Truth/Investigate Silyanorn Ruins |future
 step
@@ -36077,11 +34948,9 @@ goto 55.53,78.61 |q Getting to the Truth/Find Vicecanon Hrondar
 step
 goto 67.35,72.39
 'Open _Stormhold Mortuary_ |q Getting to the Truth/Find Vicecanon Hrondar
-|tip Manually skip to the next step.
 step
 goto stormholdmortuary_map 62.62,9.14
 'Open _Stormhold_ |q Getting to the Truth/Find Vicecanon Hrondar |future
-|tip Manually skip to the next step.
 step
 goto stormhold_base 64.07,62.94
 talk Vicecanon Hrondar
@@ -36111,7 +34980,6 @@ goto 33.47,19.01 |q The Thin Ones |future
 step
 goto 28.94,16.93
 'Open _Shrine of the Black Maw_ |q The Thin Ones |future
-|tip Manually skip to the next step.
 step
 goto shrineofblackworm_base 15.86,32.86 |q The Thin Ones |future
 step
@@ -36119,19 +34987,15 @@ goto 16.22,79.89 |q The Thin Ones |future
 step
 goto 64.08,70.84
 kill Peers-Through-Glass |q The Thin Ones |future
-|tip Manually skip to the next step.
 step
 goto 85.97,69.01
 'Use _Skyshard_ |q The Thin Ones |future
-|tip Manually skip to the next step.
 step
 goto 63.16,40.36
 'Open _Shrine of the Black Maw_ |q The Thin Ones |future
-|tip Manually skip to the next step.
 step
 goto 88.85,10.28
 'Open _Shadowfen_ |q The Thin Ones |future
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 33.66,19.40 |q The Thin Ones |future
 step
@@ -36154,38 +35018,32 @@ step
 goto 24.84,37.30
 |tip Inside the hut.
 'Open _Storage_ |q The Thin Ones/Confront Felra
-|tip Manually skip to the next step.
 step
 goto 25.51,37.10
 kill Felra |q The Thin Ones/Confront Felra
 step
 goto 25.00,37.38
 'Climb _Stillrise Village_ |q The Thin Ones/Confront Draguar
-|tip Manually skip to the next step.
 step
 goto 25.69,34.62
 |tip Inside the hut.
 'Open _Storage_ |q The Thin Ones/Confront Draguar
-|tip Manually skip to the next step.
 step
 goto 25.65,35.34
 kill Draguar |q The Thin Ones/Confront Draguar
 step
 goto 25.54,34.73
 'Climb _Stillrise Village_ |q The Thin Ones/Confront Gorag
-|tip Manually skip to the next step.
 step
 goto 23.94,33.93
 |tip Inside the hut.
 'Open _Storage_ |q The Thin Ones/Confront Gorag
-|tip Manually skip to the next step.
 step
 goto 24.05,34.80
 kill Gorag |q The Thin Ones/Confront Gorag
 step
 goto 24.10,34.12
 'Climb _Stillrise Village_ |q The Thin Ones/Talk to Chieftain Suhlak
-|tip Manually skip to the next step.
 step
 goto 24.47,35.19
 |tip Inside the hut.
@@ -36193,7 +35051,6 @@ talk Chieftain Suhlak |q The Thin Ones/Talk to Chieftain Suhlak
 step
 goto 24.47,35.19
 talk Chieftain Suhlak |q The Thin Ones/Talk to Shaman Chirah |future
-|tip Manually skip to the next step.
 step
 goto 25.57,36.21
 |tip Inside the hut.
@@ -36208,14 +35065,12 @@ goto 20.75,35.63
 step
 goto 20.64,35.52
 'Open _Odious Chapel _|q The Thin Ones/Enter the Odious Chapel |future
-|tip Manually skip to the next step.
 step
 goto stillrisevillage_base 47.62,42.30
 'Use _Blood Fountain_ |q The Thin Ones/Offer the Vacant Daedric Soul Totem to Clavicus Vile |future
 step
 goto 29.64,33.52
 'Open _Stillrise Village_ |q The Thin Ones/Talk to Acolyte Morag in Stillrise Village
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 23.53,34.13
 talk Acolyte Morag |q The Thin Ones/Talk to Acolyte Morag in Stillrise Village
@@ -36226,7 +35081,6 @@ accept Captive Souls
 step
 goto 23.04,28.54
 'Use _Skyshard_ |q Captive Souls/Talk to Daeril
-|tip Manually skip to the next step.
 step
 goto 26.26,29.96
 talk Daeril |q Captive Souls/Talk to Daeril
@@ -36266,11 +35120,9 @@ talk War Chief Helushk |q The Bargain's End/Follow War Chief Helushk's Advice |o
 step
 goto 20.64,35.53
 'Open _Odious Chapel_ |q The Bargain's End/Enter the Odious Chapel |future
-|tip Manually skip to the next step.
 step
 goto stillrisevillage_base 64.72,42.44
 'Open _Alimentary Passage_ |q The Bargain's End/Enter the Vile Terminus |future
-|tip Manually skip to the next step.
 step
 goto 78.77,16.69 |q The Bargain's End/Enter the Vile Terminus
 step
@@ -36286,7 +35138,6 @@ goto 37.35,85.51
 step
 goto 36.14,91.89
 'Open _Stillrise Village_ |q The Bargain's End/Return to Stillrise Village |future
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 24.94,35.67
 talk Chieftain Suhlak
@@ -36386,7 +35237,6 @@ goto 50.70,54.10 |q Schism/Talk to Miharil's brothers in Mud Tree Village |futur
 step
 goto 41.43,28.39
 'Open _Mud Tree Village_ |q Schism/Talk to Miharil's brothers in Mud Tree Village |future
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 45.29,39.38
 |tip Inside the building.
@@ -36438,7 +35288,6 @@ goto 57.79,41.02
 step
 goto 56.72,41.58
 'Use _Skyshard_ |q Saving the Relics/Collect Tsith Relic
-|tip Manually skip to the next step.
 step
 goto 53.68,38.25
 'Examine _Tsith Reliquary_ |q Saving the Relics/Collect Tsith Relic
@@ -36457,11 +35306,9 @@ goto 55.40,29.82
 step
 goto 55.53,29.84
 'Search _Dreugh Mud Piles_ |q Saving the Relics/Find the Tree-Minders
-|tip Manually skip to the next step.
 step
 goto 59.00,31.75
 'Search _Dreugh Mud Pile_ |q Saving the Relics/Find the Tree-Minders
-|tip Manually skip to the next step.
 step
 goto 58.46,35.94
 'Search _Dreugh Mud Pile_ |q Saving the Relics/Find the Tree-Minders
@@ -36491,7 +35338,6 @@ talk Tree-Minder Raleetal |q Saving the Relics/Talk to Tree-Minder Raleetal
 step
 goto 54.92,41.70
 'Open _Mudshallow Cave_ |q Saving the Relics/Kill Saervild
-|tip Manually skip to the next step.
 step
 goto mudshallowcave_base 67.24,78.04 |q Saving the Relics/Kill Saervild
 step
@@ -36505,7 +35351,6 @@ goto 67.24,78.04 |q Saving the Relics/Talk to Tree-Minder Raleetal
 step
 goto 72.07,17.80
 'Open _Shadowfen_ |q Saving the Relics/Talk to Tree-Minder Raleetal
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 55.00,41.48
 talk Tree-Minder Raleetal
@@ -36558,7 +35403,6 @@ goto 64.89,44.43
 step
 goto 64.89,44.43
 'Use _Ruins of Ten-Maur-Wolk_ |q The Skin-Stealer's Lair/Explore the Temple Complex
-|tip Manually skip to the next step.
 step
 goto skinstealerlair_base 42.06,59.48
 'Explore the _Temple Complex_ |q The Skin-Stealer's Lair/Explore the Temple Complex
@@ -36596,26 +35440,21 @@ talk Lyranth |q The Skin-Stealer's Lair/Talk to Lyranth
 step
 goto 92.07,75.63
 'Open _Lair of the Skin Stealer_ |q The Skin-Stealer's Lair/Enter the Vault |future
-|tip Manually skip to the next step.
 step
 goto tenmaurwolk_base 56.15,37.17
 'Destroy _Hist Vat_ |q The Skin-Stealer's Lair/Destroy the Hist Vats |future
-|tip Manually skip to the next step.
 step
 goto 56.27,39.71
 'Destroy _Hist Vat_ |q The Skin-Stealer's Lair/Destroy the Hist Vats
-|tip Manually skip to the next step.
 step
 goto 43.77,37.22
 'Destroy _Hist Vat_ |q The Skin-Stealer's Lair/Destroy the Hist Vats
-|tip Manually skip to the next step.
 step
 goto 43.96,39.90
 'Destroy _Hist Vat_ |q The Skin-Stealer's Lair/Destroy the Hist Vats
 step
 goto 49.95,56.90
 talk Bijot |q The Skin-Stealer's Lair/Kill Vicecanon Hrondar's Imposter
-|tip Manually skip to the next step.
 step
 goto 49.96,68.88
 kill Vicecanon Hrondar |q The Skin-Stealer's Lair/Kill Vicecanon Hrondar's Imposter
@@ -36625,7 +35464,6 @@ talk Bijot |q The Skin-Stealer's Lair/Talk to Bijot
 step
 goto 50.07,91.42
 'Use _Portal to Ten-Maur-Wolk_ |q The Skin-Stealer's Lair/Talk to Vicecanon Servyna outside of Ten-Maur-Wolk
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 62.53,44.88
 talk Vicecanon Servyna
@@ -36650,7 +35488,6 @@ goto 49.09,52.07
 |tip Go downstairs in the ship.
 talk Rowdy Pirate
 kill Rowdy Pirate |q Warm Welcome/Get an Audience with Alten Corimont's Leader
-|tip Manually skip to the next step.
 step
 goto 49.09,52.07
 talk Rowdy Pirate |q Warm Welcome/Get an Audience with Alten Corimont's Leader
@@ -36666,7 +35503,6 @@ goto 44.34,52.77 |q Warm Welcome/Eavesdrop on the Meeting in the Warehouse
 step
 goto 36.28,52.63
 'Use _Skyshard_ |q Warm Welcome/Eavesdrop on the Meeting in the Warehouse
-|tip Manually skip to the next step.
 step
 goto 31.48,60.44
 wayshrine Alten Corimont
@@ -36700,7 +35536,6 @@ goto 55.97,55.02
 step
 goto 56.54,53.17
 'Open _Tsanji's Hideout_ |q Last One Standing/Kill Tsanji and Take the Dominion's Treasure
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 66.09,66.09
 kill Tsanji |q Last One Standing/Kill Tsanji and Take the Dominion's Treasure
@@ -36711,7 +35546,6 @@ talk S'jash |q Last One Standing/Talk to S'jash
 step
 goto 65.36,66.62
 'Climb _Shadowfen_ |q Last One Standing/Talk to S'jash Outside Tsanji's Hideout
-|tip Manually skip to the next step.
 step
 goto 78.42,61.86
 talk S'jash
@@ -36723,7 +35557,6 @@ goto 79.38,59.68
 step
 goto 79.65,57.92
 'Open _Graceful Dominator_ |q A Pirate Parley/Find the Pirate Treasure on the Dominion Ship
-|tip Manually skip to the next step.
 step
 goto 81.03,57.78
 |tip Go downstairs in the ship.
@@ -36732,7 +35565,6 @@ step
 goto 79.60,57.94
 |tip Go upstairs.
 'Open _Alten Corimont_ |q Strength of the Father |future
-|tip Manually skip to the next step.
 step
 goto 83.38,57.07 |q Strength of the Father |future
 step
@@ -36743,19 +35575,16 @@ goto 85.10,59.47
 step
 goto 84.96,59.56
 'Open _Atanaz Ruins_ |q Strength of the Father |future
-|tip Manually skip to the next step.
 step
 goto atanazruins_base 37.54,37.54 |q Strength of the Father |future
 step
 goto 35.97,73.18
 'Use _Skyshard_ |q Strength of the Father |future
-|tip Manually skip to the next step.
 step
 goto 84.04,65.31 |q Strength of the Father |future
 step
 goto 56.92,45.99
 kill Stormscale |q Strength of the Father |future
-|tip Manually skip to the next step.
 step
 goto 50.77,45.95
 talk Gordag
@@ -36772,11 +35601,9 @@ goto 60.42,46.21
 step
 goto 11.55,30.69
 'Open _Shadowfen_ |q Strength of the Father/Use Seriweed Elixir on Mozgosh |future
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 77.01,61.41
 'Use _Boat_ |q A Pirate Parley/Talk to One-Eye
-|tip Manually skip to the next step.
 step
 goto altencorimont_base 55.35,67.27
 talk One-Eye |q A Pirate Parley/Talk to One-Eye
@@ -36877,7 +35704,6 @@ turnin Cold-Blooded Revenge
 step
 goto 82.64,37.71
 'Open _Broken Tusk_ |q Will of the Broken |future
-|tip Manually skip to the next step.
 step
 goto brokentuskcave_base 45.78,67.75 |q Will of the Broken |future
 step
@@ -36894,15 +35720,12 @@ goto 12.49,31.17 |q The Tree-Minder's Fate/Talk to Tree-Minder Deyapa
 step
 goto 33.24,27.33
 kill Naeraizozan |q The Tree-Minder's Fate/Talk to Tree-Minder Deyapa
-|tip Manually skip to the next step.
 step
 goto 35.23,34.64
 'Use _Skyshard_ |q The Tree-Minder's Fate/Talk to Tree-Minder Deyapa
-|tip Manually skip to the next step.
 step
 'Open _Shadowfen_ Map
 'Travel to _Forsaken Hamlet_ |q The Tree-Minder's Fate/Talk to Tree-Minder Deyapa
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 73.08,48.06 |q The Tree-Minder's Fate/Talk to Tree-Minder Deyapa
 step
@@ -36918,7 +35741,6 @@ turnin The Tree-Minder's Fate
 step
 'Open _Shadowfen_ Map
 'Travel to _Alten Corimont_ |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto altencorimont_base 33.02,48.23 |q Lost to the Mire/Find Luteema in the Percolating Mire
 step
@@ -36937,7 +35759,6 @@ goto 68.50,77.67 |q Lost to the Mire/Find Luteema in the Percolating Mire
 step
 goto 66.78,76.92
 'Open _Onkobra Kwama Mine_ |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto onkobrakwamamine_base 33.89,49.23 |q Lost to the Mire/Find Luteema in the Percolating Mire
 step
@@ -36948,21 +35769,17 @@ step
 goto 73.68,52.20
 |tip Go upon the wooden platform.
 'Use _Skyshard_ |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto 64.34,55.24
 kill Kwama Overseer |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto 52.00,46.80
 'Open _Onkobra Kwama Mine_ |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto 33.02,42.96 |q Lost to the Mire/Find Luteema in the Percolating Mire
 step
 goto 11.31,21.91
 'Open _Shadowfen_ |q Lost to the Mire/Find Luteema in the Percolating Mire
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 68.50,77.67 |q Lost to the Mire/Find Luteema in the Percolating Mire
 step
@@ -36988,7 +35805,6 @@ goto 77.82,70.78 |q Into the Mire/Talk to Feyne
 step
 goto 79.14,71.21
 'Use _Skyshard_ |q Into the Mire/Talk to Feyne
-|tip Manually skip to the next step.
 step
 goto 79.31,71.43
 'Examine _Spirit of the Daedra_ |lorebook Spirit of the Daedra/1/17/6
@@ -37004,7 +35820,6 @@ talk Tree-Minder Fal-Xoc |q Clarity/Talk to Tree-Minder Fal-Xoc
 step
 goto 80.27,73.18
 'Open _Mushroom Cave_ |q Clarity/Collect Lanceata Pholiota
-|tip Manually skip to the next step.
 step
 goto sf_percolatingmire_map 78.86,46.06 |q Clarity/Collect Lanceata Pholiota
 step
@@ -37015,7 +35830,6 @@ goto 72.16,51.13 |q Clarity/Talk to Tree-Minder Fal-Xoc
 step
 goto 9.04,50.88
 'Open _Percolating Mire_ |q Clarity/Talk to Tree-Minder Fal-Xoc
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 77.47,74.63
 |tip Inside the mud house.
@@ -37137,19 +35951,15 @@ talk Looks-Under-Rocks |q The Fangs of Sithis/Talk to Looks-Under-Rocks
 step
 goto 78.04,83.82
 'Open _Sunscale Ruins_ |q The Fangs of Sithis/Use Ancient Door to Enter Ruins |future
-|tip Manually skip to the next step.
 step
 goto sunscaleenclave_base 86.06,32.26
 'Use _Nature's Balm_ |q The Fangs of Sithis/Stop Barvyn |future
-|tip Manually skip to the next step.
 step
 goto 80.76,73.51
 'Use _Fireheart Salve_ |q The Fangs of Sithis/Stop Barvyn
-|tip Manually skip to the next step.
 step
 goto 41.75,73.67
 'Use _Coolmist Salve_ |q The Fangs of Sithis/Stop Barvyn
-|tip Manually skip to the next step.
 step
 goto 37.72,31.81
 kill Barvyn
@@ -37157,7 +35967,6 @@ talk Barvyn |q The Fangs of Sithis/Stop Barvyn
 step
 goto 16.91,32.87
 'Open _Sunscale Strand_ |q The Fangs of Sithis/Exit Sunscale Ruins
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 81.51,84.57
 talk Looks-Under-Rocks
@@ -37199,7 +36008,6 @@ goto 85.46,77.74
 step
 'Open _Shadowfen_ Map
 'Travel to _Percolating Mire_ |q Whispers of the Wisps |future
-|tip Manually skip to the next step.
 step
 goto 67.50,70.64 |q Whispers of the Wisps |future
 step
@@ -37234,7 +36042,6 @@ goto 56.40,79.30 |q A Stranger Uninvited/Find the High Elf's Camp
 step
 goto 57.46,79.91
 'Use _Skyshard_ |q A Stranger Uninvited/Find the High Elf's Camp
-|tip Manually skip to the next step.
 step
 goto 58.11,81.26
 'Find the _High Elf's Camp_ |q A Stranger Uninvited/Find the High Elf's Camp
@@ -37257,7 +36064,6 @@ talk Valrendil |q A Stranger Uninvited/Talk to Valrendil
 step
 goto 57.18,81.19
 'Open _Valrendil's Cave_ |q A Stranger Uninvited/Talk to Valrendil's Wife
-|tip Manually skip to the next step.
 step
 goto 58.06,81.20
 talk Alanya |q A Stranger Uninvited/Talk to Valrendil's Wife
@@ -37293,7 +36099,6 @@ talk Valrendil |q Broken Apart/Convince Valrendil of the Wispmother's Treachery
 step
 goto 57.18,81.20
 'Open _Valrendil's Cave_ |q Broken Apart/Defeat the Wispmother
-|tip Manually skip to the next step.
 step
 goto 55.86,83.05
 kill Wispmother
@@ -37301,7 +36106,6 @@ kill Wispmother
 step
 goto 56.77,81.40
 'Open _Deep Graves_ |q Broken Apart |future
-|tip Manually skip to the next step.
 step
 goto 57.38,81.04
 talk Valrendil or Xijai-Teel
@@ -37318,7 +36122,6 @@ goto 55.30,70.59
 step
 goto 55.90,65.45
 'Walk into the _Strange Cloud_ |q A Poisoned Heart |future
-|tip Manually skip to the next step.
 step
 goto 56.17,63.99
 talk Marius
@@ -37326,7 +36129,6 @@ accept A Poisoned Heart
 step
 goto 56.15,63.99
 talk Rhea |q A Poisoned Heart/Collect a Wasp Husk
-|tip Manually skip to the next step.
 step
 goto 55.84,62.37
 wayshrine Hatching Pools
@@ -37382,7 +36184,6 @@ goto 53.31,49.48
 'Search _Ceremonial Chest_
 '_In your Inventory:_
 'Use the _Keeper's Garb_ |q Keepers of the Shell/Light the Eastern Xanmeer
-|tip Manually skip to the next step.
 step
 goto 56.13,50.27 |q Keepers of the Shell/Light the Eastern Xanmeer
 step
@@ -37421,7 +36222,6 @@ talk Assistant Telixith |q Keepers of the Shell/Talk to Assistant Telixith
 step
 'Open _Shadowfen_ Map
 'Travel to _Hatching Pools_ |q Keepers of the Shell/Escape the Hatching Pools
-|tip Manually skip to the next step.
 step
 goto 53.64,62.10
 talk Vicecanon Servyna
@@ -37469,7 +36269,6 @@ talk Pale-Heart |q Scales of Retribution/Rendezvous with the Shadowscales
 step
 goto 40.18,80.64
 talk Pale-Heart |q Scales of Retribution/.*Signal Shadowscales to Save Townsfolk.* |count 1
-|tip Manually skip to the next step.
 step
 goto 43.24,80.61
 'Use _Shadowscale's Whistle_ |q Scales of Retribution/.*Signal Shadowscales to Save Townsfolk.* |count 1
@@ -37485,15 +36284,12 @@ talk Haj-Tulm |q Scales of Retribution/Locate Haj-Tulm
 step
 goto 50.53,83.11
 'Search _Ayleid Chest_ |q Scales of Retribution/Find the Relleis Lor Keystone
-|tip Manually skip to the next step.
 step
 goto 48.71,82.41
 'Search _Ayleid Chest_ |q Scales of Retribution/Find the Relleis Lor Keystone
-|tip Manually skip to the next step.
 step
 goto 48.99,81.60
 'Search _Ayleid Chest_ |q Scales of Retribution/Find the Relleis Lor Keystone
-|tip Manually skip to the next step.
 step
 goto 51.21,81.77
 'Search _Ayleid Chest_ |q Scales of Retribution/Find the Relleis Lor Keystone
@@ -37547,7 +36343,6 @@ goto 41.94,68.51
 step
 goto 44.84,62.16
 'Open _Gandranen Ruins_ |q Riches Beyond Measure |future
-|tip Manually skip to the next step.
 step
 goto gandranen_base 73.14,26.55
 talk Zahra
@@ -37555,7 +36350,6 @@ accept Riches Beyond Measure
 step
 goto 77.25,31.60
 'Use _Skyshard_ |q Riches Beyond Measure/Find the Crown of Ascension
-|tip Manually skip to the next step.
 step
 goto 61.28,32.86 |q Riches Beyond Measure/Find the Crown of Ascension
 step
@@ -37573,7 +36367,6 @@ goto 54.39,74.53 |q Riches Beyond Measure/Find the Crown of Ascension
 step
 goto 76.03,60.66
 kill Fenlord |q Riches Beyond Measure/Find the Crown of Ascension
-|tip Manually skip to the next step.
 step
 goto 87.83,69.48
 'Find the _Crown of Ascension_ |q Riches Beyond Measure/Find the Crown of Ascension
@@ -37586,11 +36379,9 @@ goto 86.40,50.83 |q Trials of the Burnished Scales |future
 step
 goto 74.19,38.15
 'Open _Gandranen Ruins_ |q Trials of the Burnished Scales |future
-|tip Manually skip to the next step.
 step
 goto 86.27,13.56
 'Open _Shadowfen_ |q Trials of the Burnished Scales |future
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 42.54,62.56
 'Use _Enchanted Container on Poison Gas_
@@ -37631,15 +36422,12 @@ goto 36.58,70.53
 step
 goto 36.49,72.05
 'Take _Vial of Hist Sap_ |q Trials of the Burnished Scales/Complete the Trial of the Mind
-|tip Manually skip to the next step.
 step
 goto 36.65,72.21
 'Take _Zaht Stone_ |q Trials of the Burnished Scales/Complete the Trial of the Mind
-|tip Manually skip to the next step.
 step
 goto 36.78,72.08
 'Take _Kothringi Axe_ |q Trials of the Burnished Scales/Complete the Trial of the Mind
-|tip Manually skip to the next step.
 step
 goto 36.95,72.07
 'Open _Jaraleet's Chest_ |q Trials of the Burnished Scales/Place Vial of Hist Sap in Chest
@@ -37648,7 +36436,6 @@ step
 goto 36.64,72.36
 'Open _Betzi's Chest_ |q Trials of the Burnished Scales/Place Zaht Stone Gems in Chest
 'Choose _<Place the Zaht Stone Gems in the chest.>_
-|tip Manually skip to the next step.
 step
 goto 36.39,72.08
 'Open _Awas' Chest_ |q Trials of the Burnished Scales/Complete the Trial of the Mind
@@ -37656,7 +36443,6 @@ goto 36.39,72.08
 step
 goto 36.65,70.02
 'Climb _Hissmir_ |q Trials of the Burnished Scales/Talk to Chimatei
-|tip Manually skip to the next step.
 step
 goto 36.57,70.62
 talk Chimatei |q Trials of the Burnished Scales/Talk to Chimatei
@@ -37674,7 +36460,6 @@ step
 goto 37.38,72.11
 |tip It is at the very top of the tower.
 'Use _Skyshard_ |q Shadowfen Smorgasbord/Talk to Angwe
-|tip Manually skip to the next step.
 step
 goto 36.28,70.82
 talk Angwe
@@ -37699,7 +36484,6 @@ talk Bimee-Kas |q Trials of the Burnished Scales/Talk to Bimee-Kas
 step
 goto 37.18,77.09
 'Use _Root Rot Poison_ |q Trials of the Burnished Scales/Drink the Root Rot Poison |future
-|tip Manually skip to the next step.
 step
 goto 37.34,76.63
 talk Tribal Warrior
@@ -37715,15 +36499,12 @@ goto 37.15,77.10
 step
 goto 34.96,78.07
 talk Jaraleet |q Dreams From the Hist/Witness the Lost Communion |future
-|tip Manually skip to the next step.
 step
 goto 32.54,76.61
 talk Betzi |q Dreams From the Hist/Witness the Fruit and the Stone |future
-|tip Manually skip to the next step.
 step
 goto 32.58,76.50
 'Activate _Zaht Stone_ |q Dreams From the Hist/Witness the Fruit and the Stone |future
-|tip Manually skip to the next step.
 step
 goto 33.28,73.79
 'Activate _Zaht Stone_ |q Dreams From the Hist/Witness the True Balance |future
@@ -37763,7 +36544,6 @@ goto 33.42,66.85 |q Dreams From the Hist/Confront Captain Henaamo
 step
 goto 32.85,66.83
 'Open _Ruined Xanmeer_ |q Dreams From the Hist/Confront Captain Henaamo
-|tip Manually skip to the next step.
 step
 goto hissmirruins_map 51.40,24.82
 kill Captain Henaamo |q Dreams From the Hist/Confront Captain Henaamo
@@ -37773,7 +36553,6 @@ goto 51.43,21.61
 step
 goto 50.10,78.08
 'Climb _Hissmir_ |q Dreams From the Hist/Activate the Northern Zaht Stone
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 37.16,69.58
 'Activate _Northern Zaht Stone_ |q Dreams From the Hist/Activate the Northern Zaht Stone
@@ -37793,7 +36572,6 @@ turnin Dreams From the Hist
 step
 'Open _Stonefalls_ Map
 'Travel to _Davon's Watch_ in Stonefalls |q The Tharn Speaks/Go to the Davon's Watch Mages Guild
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto davonswatch_base 48.82,71.09 |q The Tharn Speaks/Go to the Davon's Watch Mages Guild
@@ -37814,12 +36592,10 @@ step
 goto 58.04,77.87
 'Use _Davon's Watch_
 'Travel to _Eidolon's Hollow_ in Deshaan |q The Tharn Speaks/Search for Information in Knife Ear Grotto
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto deshaan_base 91.27,43.80
 'Open _Knife Ear Grotto_ |q The Tharn Speaks/Search for Information in Knife Ear Grotto
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto desolatecave_base 34.07,48.04 |q The Tharn Speaks/Search for Information in Knife Ear Grotto
@@ -37827,7 +36603,6 @@ goto desolatecave_base 34.07,48.04 |q The Tharn Speaks/Search for Information in
 step
 goto 44.20,37.89
 'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information in Knife Ear Grotto
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 70.68,22.29 |q The Tharn Speaks/Search for Information in Knife Ear Grotto
@@ -37835,7 +36610,6 @@ goto 70.68,22.29 |q The Tharn Speaks/Search for Information in Knife Ear Grotto
 step
 goto 70.53,50.44
 'Examine _Speaking Stone_ |q The Tharn Speaks/Search for Information in Knife Ear Grotto
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 55.60,44.48
@@ -37852,12 +36626,10 @@ talk Abnur Tharn |q The Tharn Speaks/Talk to Abnur Tharn
 step
 'Open _Stonefalls_ Map
 'Travel to _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.44,36.58
 'Open _The Harborage_ |q The Tharn Speaks/Talk to Varen Aquilarios
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -37867,7 +36639,6 @@ turnin The Tharn Speaks
 step
 goto 12.81,84.91
 'Open _Stonefalls_ |q The Mnemic Egg/Travel to Loriasel
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 79.71,39.90 |q A Poisoned Heart/.*Use the Enchanted Container to Collect Poison Gas.*
@@ -37876,7 +36647,6 @@ step
 goto davonswatch_base 57.95,77.98
 'Use _Davon's Watch_
 'Travel to _Hissmir_ |q A Poisoned Heart/.*Use the Enchanted Container to Collect Poison Gas.*
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto shadowfen_base 37.93,59.72
@@ -37931,7 +36701,6 @@ goto 37.22,49.85
 step
 goto 37.22,49.86
 'Open _Temple of Sul_ |q Into the Temple/Enter the Temple of Sul
-|tip Manually skip to the next step.
 step
 goto templeofsul_base 26.43,28.26
 'Examine _The Temple of Sul_
@@ -37962,11 +36731,9 @@ talk Morilye |q Into the Temple/Talk to Morilye
 step
 goto 25.76,77.30
 kill Morilye |q Into the Temple/Return to Drillk
-|tip Manually skip to the next step.
 step
 goto 25.31,11.45
 'Open _Zuuk_ |q Into the Temple/Return to Drillk
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 36.99,47.83
 talk Drillk |q Into the Temple/Return to Drillk
@@ -38018,13 +36785,11 @@ step
 goto 25.14,54.96
 |tip It is up on the second level of the tower.
 'Use _Skyshard_ |q The Keystone/Enter the Dungeon
-|tip Manually skip to the next step.
 step
 goto 25.28,56.23 |q The Keystone/Enter the Dungeon
 step
 goto 24.90,54.75
 'Open _White Rose Prison Dungeon_ |q The Keystone/Enter the Dungeon
-|tip Manually skip to the next step.
 step
 goto whiteroseprison_base 78.55,69.31
 talk Erranza
@@ -38073,7 +36838,6 @@ goto 79.27,61.37 |q The Keystone/Talk to General Raetus
 step
 goto 72.46,68.78
 'Open _White Rose Prison_ |q The Keystone/Talk to General Raetus
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 25.31,56.36 |q The Ones Left Behind/Bury the Remains
 step
@@ -38097,7 +36861,6 @@ turnin A Final Release
 step
 'Open _Shadowfen_ Map
 'Travel to _Hissmir_ |q Captured Time/Talk to Neeja-Meen
-|tip Manually skip to the next step.
 step
 goto 38.09,71.04
 |tip She walks around.
@@ -38154,7 +36917,6 @@ step
 goto 17.53,80.56
 'Watch the _Ritual_
 talk Tree-Minder Nexith |q Missing in the Mire |future
-|tip Manually skip to the next step.
 step
 goto 17.83,80.67
 |tip On the Ledge.
@@ -38193,7 +36955,6 @@ turnin Deep Disturbance
 step
 goto 12.33,78.23
 'Use _Skyshard_ |q Missing in the Mire/Talk to Nimble-Knuckles 
-|tip Manually skip to the next step.
 step
 goto 16.63,80.15
 talk Nimble-Knuckles
@@ -38220,7 +36981,6 @@ step
 goto 25.41,79.59
 |tip At the top of the temple.
 'Open _Chid-Moska Ruins_ |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
-|tip Manually skip to the next step.
 step
 goto chidmoskaruins_base 32.64,32.98 |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
 step
@@ -38228,15 +36988,12 @@ goto 36.82,71.75 |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
 step
 goto 81.68,76.37
 'Use _Skyshard_ |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
-|tip Manually skip to the next step.
 step
 goto 67.81,39.35
 kill Lirlane |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
-|tip Manually skip to the next step.
 step
 'Open _Shadowfen Map_
 'Travel to _Loriasel_ |q The Dominion's Alchemist/Talk to Vicecanon Heita-Meen
-|tip Manually skip to the next step.
 step
 goto shadowfen_base 25.65,69.43
 'Examine _Freedom's Price_ |lorebook Freedom's Price/1/6/7
@@ -38258,11 +37015,9 @@ talk Gerent Kepanuu |q The Dominion's Alchemist/Talk to Gerent Kepanuu
 step
 goto 23.09,67.69
 'Open _Loriasel_ |q The Dominion's Alchemist/Enter the Ruins of Loriasel |future
-|tip Manually skip to the next step.
 step
 goto loriasel_base 39.25,75.81
 'Rescue _Kazdi_ |q The Dominion's Alchemist/Find Ruuvitar |future
-|tip Manually skip to the next step.
 step
 goto 39.53,66.09
 talk Kazdi |q The Dominion's Alchemist/Find Ruuvitar
@@ -38364,7 +37119,6 @@ goto 13.96,61.03
 step
 goto 9.94,61.02
 talk Enchanter |q Vigil's End/Investigate the Tomb
-|tip Manually skip to the next step.
 step
 goto 9.85,61.27
 |tip Watch the dialogue.
@@ -38379,7 +37133,6 @@ turnin Vigil's End
 step
 goto 12.55,61.09
 'Open _Loriasel_ |q The Dominion's Alchemist |future
-|tip Manually skip to the next step.
 step
 goto 18.84,69.68 |q The Dominion's Alchemist |future
 step
@@ -38400,7 +37153,6 @@ accept The Dream of the Hist
 step
 goto 39.68,60.93
 'Open _Loriasel Inner Bailey_ |q The Dream of the Hist/Kill Ruuvitar
-|tip Manually skip to the next step.
 step
 goto 39.25,46.45
 kill Ruuvitar |q The Dream of the Hist/Kill Ruuvitar
@@ -38418,7 +37170,6 @@ talk Gerent Nuleem-Malem |q The Dream of the Hist/Talk to Gerent Nuleem-Malem
 step
 goto 39.15,20.89
 'Examine _Mnemic Egg_ |q The Dream of the Hist/Investigate the Mnemic Egg
-|tip Manually skip to the next step.
 step
 goto visionofthehist_base 47.10,14.65
 'Active _All four Corner Plumes_
@@ -38428,11 +37179,9 @@ goto 54.89,66.39 |q The Dream of the Hist/Talk to the Hist-Brothers |future
 step
 goto 62.11,65.17
 talk Hist-Brother |q The Dream of the Hist/Talk to the Hist-Brothers |future
-|tip Manually skip to the next step.
 step
 goto 49.14,67.27
 talk Hist-Brother |q The Dream of the Hist/Talk to the Hist-Brothers
-|tip Manually skip to the next step.
 step
 goto 59.76,80.32
 talk Hist-Brother |q The Dream of the Hist/Talk to the Hist-Brothers
@@ -38451,12 +37200,10 @@ step
 goto 32.05,60.99
 'Use _Alten Corimont_
 'Travel to _The Harborage_ in Stonefalls |q Halls of Torment/Enter the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.41,36.59
 'Open _The Harborage_ |q Halls of Torment/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -38465,21 +37212,23 @@ talk Varen Aquilarios |q Halls of Torment/Talk to Varen Aquilarios |future
 step
 goto 63.23,37.87
 talk Lyris Titanborn |q Halls of Torment/Choose Your Companion
-'_OR_
 talk Abnur Tharn |q Halls of Torment/Choose Your Companion
 |only Ebonheart Pact
 step
-goto 56.56,32.85
-'Use _Portal to Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
-|tip Manually skip to the next step.
+goto 64.88,37.82
+'Wait for _Varen to Open the Portal_ |q Halls of Torment/Wait for Varen to Open Portal
 |only Ebonheart Pact
 step
-goto hallsoftorment1_base 28.81,14.23 |q Halls of Torment/Defeat Tharn Doppelganger |future
+goto 60.61,37.97
+'Use _Portal to Halls of Torment_ |q Halls of Torment/Enter Halls of Torment |future
+|only Ebonheart Pact
+step
+goto hallsoftorment1_base 32.07,37.40
+'Explore _Halls of Torment_ |q Halls of Torment/Explore the Halls of Torment |future
 |only Ebonheart Pact
 step
 goto 32.07,37.40
-|tip Watch the dialogue.
-kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger |future
+kill Tharn Doppelganger |q Halls of Torment/Defeat Tharn Doppelganger
 |only Ebonheart Pact
 step
 'Next to you:
@@ -38488,30 +37237,26 @@ talk Your Companion |q Halls of Torment/Talk to Your Companion
 step
 goto 32.93,55.27
 'Open _Brimstone Steppes_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 47.57,84.43
 'Open _Chamber of Dark Seduction_ |q Halls of Torment/Continue through Halls of Torment
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto 63.55,85.78 |q Halls of Torment/Continue through Halls of Torment
+goto 63.55,85.78
+'Continue through the _Halls of Torment_ |q Halls of Torment/Continue through Halls of Torment
 |only Ebonheart Pact
 step
 goto 66.97,90.70
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Ebonheart Pact
 step
 goto 77.95,89.90
-'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield |future
-|tip Manually skip to the next step.
+'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
 |only Ebonheart Pact
 step
 goto 78.12,78.99
 'Use _Shielding Stone_ |q Halls of Torment/Find a Way to Destroy Lyris's Shield
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 66.69,79.29
@@ -38519,7 +37264,6 @@ goto 66.69,79.29
 |only Ebonheart Pact
 step
 goto 72.30,83.31
-|tip Watch the dialogue.
 kill Lyris Doppelganger |q Halls of Torment/Defeat the Lyris Doppelganger
 |only Ebonheart Pact
 step
@@ -38551,8 +37295,7 @@ talk Sai Sahan |q Halls of Torment/Talk to Sai Sahan
 |only Ebonheart Pact
 step
 goto 62.41,35.78
-'Use _Portal to the Harborage_ |q Halls of Torment/Talk to Varen Aquilarios |future
-|tip Manually skip to the next step.
+'Use _Portal to the Harborage_ |q Halls of Torment/Return to the Harborage |future
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -38566,7 +37309,6 @@ turnin Halls of Torment
 step
 'Open _Shadowfen Map_
 'Travel to _Alten Corimont_ |q Swamp to Snow/Talk to the Boatmaster
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto altencorimont_base 62.14,68.73
@@ -38622,9 +37364,12 @@ goto 49.59,44.52
 talk Valaste |q Chateau of the Ravenous Rodent/Talk to Valaste
 |only Ebonheart Pact
 step
+goto 49.59,44.52
+'Wait for _Valaste to Open the Portal_ |q Chateau of the Ravenous Rodent/Wait for Valaste to Open the Portal
+|only Ebonheart Pact
+step
 goto 48.80,43.91
 'Use _Portal to the Shivering Isles_ |q Chateau of the Ravenous Rodent/Enter the Shivering Isles |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto chateauravenousrodent_base 23.65,23.61
@@ -38640,6 +37385,7 @@ goto 31.73,38.62
 'Open _Chateau Guesthouse_ |q Chateau of the Ravenous Rodent/Enter the Chateau Guesthouse
 |only Ebonheart Pact
 step
+goto 34.56,41.78
 |tip Random Door.
 'Listen _Door_ |q Chateau of the Ravenous Rodent/Evict the Guest That Doesn't Belong
 |only Ebonheart Pact
@@ -38677,17 +37423,20 @@ goto 47.33,74.87
 'Light _Cold Brazier_ |q Chateau of the Ravenous Rodent/.*Light the Braziers.* |count 4
 |only Ebonheart Pact
 step
-goto 65.90,75.97
-talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath |future
+goto 63.31,71.86
+'Find the _Maze Exit_ |q Chateau of the Ravenous Rodent/Find the Maze Exit
 |only Ebonheart Pact
 step
-goto 69.99,76.54
-'Open _Chateau Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
-|tip Manually skip to the next step.
+goto 65.90,75.97
+talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
+|only Ebonheart Pact
+step
+goto 86.83,70.74
+'Explore _Manse_ |q Chateau of the Ravenous Rodent/Explore the Manse
 |only Ebonheart Pact
 step
 goto 86.87,66.05
-'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms |future
+'Channel _Crystals 1, 4, 2, 3, 1_ |q Chateau of the Ravenous Rodent/Light All the Heirlooms
 |only Ebonheart Pact
 step
 goto 86.03,64.01
@@ -38696,7 +37445,6 @@ talk Sheogorath |q Chateau of the Ravenous Rodent/Talk to Sheogorath
 step
 goto 86.82,63.39
 'Open _The Master Bedroom_ |q Chateau of the Ravenous Rodent/Kill Uncle Leo
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto chateaumasterbedroom_base 68.05,47.83
@@ -38838,11 +37586,9 @@ goto 60.39,26.92 |q Giant Problems/Talk to Skorvild
 step
 goto 61.13,25.39
 'Use _Skyshard_ |q Giant Problems/Talk to Skorvild
-|tip Manually skip to the next step.
 step
 goto 62.31,26.38
 'Open _The Chill Hollow_ |q Giant Problems/Talk to Skorvild
-|tip Manually skip to the next step.
 step
 goto thechillhollow_base 37.40,34.01 |q Giant Problems/Talk to Skorvild
 step
@@ -38852,7 +37598,6 @@ goto 24.20,68.57 |q Giant Problems/Talk to Skorvild
 step
 goto 33.83,88.58
 'Use _Skyshard_ |q Giant Problems/Talk to Skorvild
-|tip Manually skip to the next step.
 step
 goto 49.75,86.66 |q Giant Problems/Talk to Skorvild
 step
@@ -38860,7 +37605,6 @@ goto 84.00,65.09 |q Giant Problems/Talk to Skorvild
 step
 goto 66.04,41.86
 kill Nomeg Chal |q Giant Problems/Talk to Skorvild
-|tip Manually skip to the next step.
 step
 goto 47.03,17.89 |q Giant Problems/Talk to Skorvild
 step
@@ -38872,7 +37616,6 @@ goto 36.65,32.47 |q Giant Problems/Talk to Skorvild
 step
 goto 11.28,18.27
 'Open _Eastmarch_ |q Giant Problems/Talk to Skorvild
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 55.32,34.81
 |tip Inside the building.
@@ -38885,7 +37628,6 @@ goto 55.18,35.45
 step
 goto 58.35,34.58
 'Use _Skyshard_ |q Giant Problems/Kill the Giant Leader
-|tip Manually skip to the next step.
 step
 goto 59.56,31.44
 kill Crush |q Giant Problems/Kill the Giant Leader
@@ -38959,14 +37701,12 @@ goto 50.66,41.56
 step
 goto 51.16,42.13
 'Open _Loose Window_ |q A Cure For Droi/.*Collect Kyne's Breath.* |count 4
-|tip Manually skip to the next step.
 step
 goto 51.03,42.05
 'Search _Alchemical Coffer_ |q A Cure For Droi/.*Collect Kyne's Breath.* |count 4
 step
 goto 47.82,42.70
 'Open _Keeper's Home_ |q Shrine of Corruption/.*Search for Clues to the Keepers' Whereabouts.* |count 3
-|tip Manually skip to the next step.
 step
 goto 47.76,42.83
 'Search _Dresser_
@@ -39001,7 +37741,6 @@ step
 goto 47.63,39.92
 'Use _Kynesgrove_
 'Travel to _Windhelm_ |q For Kyne's Honor/Find Sahun in Windhelm
-|tip Manually skip to the next step.
 step
 goto windhelm_base 50.70,33.21
 talk Thane Mera Stormcloak
@@ -39014,7 +37753,6 @@ talk Sahun |q For Kyne's Honor/Find Sahun in Windhelm
 step
 goto 85.38,24.61
 'Open _Hall of Trials_ |q One Victor, One King/Enter the Hall of Trials |future
-|tip Manually skip to the next step.
 step
 goto halloftrials_base 60.51,36.55 |q One Victor, One King/Enter the Arena |future
 step
@@ -39033,7 +37771,6 @@ goto 67.14,39.59 |q One Victor, One King/Talk to Thane Mera Stormcloak
 step
 goto 67.46,90.53
 'Open _Windhelm_ |q One Victor, One King/Talk to Thane Mera Stormcloak
-|tip Manually skip to the next step.
 step
 goto windhelm_base 70.35,26.05 |q One Victor, One King/Talk to Thane Mera Stormcloak
 step
@@ -39045,7 +37782,6 @@ step
 goto 46.16,38.09
 'Use _Windhelm_
 'Travel to _Kynesgrove_ |q For Kyne's Honor/Confront Ormi at Kynesgrove
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 54.00,42.28
 kill Keeper Ormi |q For Kyne's Honor/Confront Ormi at Kynesgrove
@@ -39061,7 +37797,6 @@ talk Keeper Ormi |q For Kyne's Honor/Talk to Keeper Ormi
 step
 goto 56.34,43.18
 'Open _Icehammer's Vault_ |q Dear Cousins |future
-|tip Manually skip to the next step.
 step
 goto icehammersvault_base 30.96,65.93 |q Dear Cousins |future
 step
@@ -39071,7 +37806,6 @@ goto 18.64,52.81 |q Dear Cousins |future
 step
 goto 13.01,37.53
 'Use _Skyshard_ |q Dear Cousins |future
-|tip Manually skip to the next step.
 step
 goto 13.23,43.46 |q Dear Cousins |future
 step
@@ -39087,11 +37821,9 @@ goto 39.11,35.95 |q Dear Cousins |future
 step
 goto 47.24,48.29
 kill Thane Icehammer |q Dear Cousins |future
-|tip Manually skip to the next step.
 step
 goto 47.24,52.13
 'Open _Icehammer's Vault_ |q Dear Cousins |future
-|tip Manually skip to the next step.
 step
 goto 48.33,79.38 |q Dear Cousins |future
 step
@@ -39105,7 +37837,6 @@ accept Dear Cousins
 step
 'Open _Eastmarch_ Map
 'Travel to _Kynesgrove_ |q For Kyne's Honor/Talk to Captain Alhana
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 47.64,42.74
 talk Captain Alhana
@@ -39185,7 +37916,6 @@ talk Roruld Snowpeak |q A Friend in Mead/Give Giant's Toe to Roruld
 step
 goto 40.05,28.35
 talk Bjoruld Snowpeak |q A Friend in Mead/Collect Appleblossom Honey
-|tip Manually skip to the next step.
 step
 goto 39.97,28.00
 'Take _Appleblossom Honey_ |q A Friend in Mead/Collect Appleblossom Honey
@@ -39204,7 +37934,6 @@ turnin A Friend in Mead
 step
 'Open _Eastmarch_ Map
 'Travel to _Voljar Meadery_ |q Sounds of Alarm/Talk to Captain Hamar
-|tip Manually skip to the next step.
 step
 goto 41.22,35.31 |q Sounds of Alarm/Talk to Captain Hamar
 step
@@ -39246,7 +37975,6 @@ step
 goto 34.15,37.89
 |tip Go through door on your left and follow it around to the ladder.
 'Climb _Second Floor_ |q Blindsided/Defeat Warlord Halskar
-|tip Manually skip to the next step.
 step
 goto 34.01,38.68
 kill Warlord Halskar |q Blindsided/Defeat Warlord Halskar
@@ -39268,7 +37996,6 @@ talk Queen Nurnhilde |q Sleep for the Dead/Talk to Queen Nurnhilde
 step
 goto 32.05,36.69
 'Open _Fort Morvunskar_ |q Sleep for the Dead/Enter the Royal Tombs |future
-|tip Manually skip to the next step.
 step
 goto fortmorvunskar_base 52.91,21.57
 'Find the _First Burial Chamber_ |q Sleep for the Dead/Find the First Burial Chamber |future
@@ -39297,14 +38024,12 @@ goto 47.09,82.90 |q Sleep for the Dead/Exit the Tomb Via the Tunnel
 step
 goto 53.39,71.44
 'Open _Eastmarch_ |q Sleep for the Dead/Exit the Tomb Via the Tunnel |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 33.51,41.08
 kill Shukul gro-Agluk |q Sleep for the Dead/Defeat Shukul gro-Agluk |future
 step
 goto 33.38,40.81
 'Use _Skyshard_ |q Sleep for the Dead/Talk to Captain Hamar
-|tip Manually skip to the next step.
 step
 goto 34.38,42.13
 |tip It is inside the small tent.
@@ -39329,7 +38054,6 @@ step
 goto 36.91,42.45
 'Use _Fort Morvunskar_
 'Travel to _Windhelm_ |q Party Planning/Bring Party Items to Rigurt
-|tip Manually skip to the next step.
 step
 goto windhelm_base 46.36,59.42
 talk Rigurt the Brash |q Party Planning/Bring Party Items to Rigurt
@@ -39351,7 +38075,6 @@ step
 goto 46.25,38.05
 'Use _Windhelm_
 'Travel to _Fort Morvunskar_ |q Strange Allies |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 36.05,44.55 |q Strange Allies |future
 step
@@ -39439,7 +38162,6 @@ talk Aspera Giant-Friend |q The Siege of Cradlecrush/Talk to Aspera Giant-Friend
 step
 goto 28.97,48.07
 'Open _Cradlecrush Arena_ |q The Siege of Cradlecrush/Enter Cradlecrush Arena |future
-|tip Manually skip to the next step.
 step
 goto giantsrun_base 48.39,57.71
 'Blow the _Horn to Challenge Lob_ |q The Siege of Cradlecrush/Blow the Horn to Challenge Lob |future
@@ -39450,7 +38172,6 @@ kill Lob the Cleaver |q The Siege of Cradlecrush/Survive the Arena Challenge
 step
 goto 48.65,78.49
 'Open _Cradlecrush_ |q The Siege of Cradlecrush/Exit Cradelcrush Arena |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 28.64,48.01
 talk Aspera Giant-Friend
@@ -39462,11 +38183,9 @@ goto 24.13,49.51 |q Labor Dispute |future
 step
 goto 23.75,50.94
 'Open _South Gate_ |q Labor Dispute |future
-|tip Manually skip to the next step.
 step
 'Open _Eastmarch_ Map
 'Travel to _Fort Morvunskar_ |q Victory at Morvunskar/Talk to Thane Oda at Fort Amol
-|tip Manually skip to the next step.
 step
 goto 26.22,55.46
 'Examine _The Battle of Glenumbria Moors_ |lorebook The Battle of Glenumbria Moors/1/18/1
@@ -39496,7 +38215,6 @@ talk Eitaki Snowmead |q Labor Dispute/Talk to Eitaki Snowmead
 step
 goto 16.90,59.89
 'Open _Lost Knife Cave_ |q Labor Dispute/.*Collect Stormfist Weapons.*
-|tip Manually skip to the next step.
 step
 goto lostknifecave_base 55.84,62.29
 |tip As you walk, Collect their weapons from Stormfist enemies.
@@ -39520,7 +38238,6 @@ step
 goto 74.73,24.27
 'Take _Stormfist Crate_
 'Equip the _Stormfist Disguise_ |q Mystery Metal/Find Ore Sample
-|tip Manually skip to the next step.
 step
 goto 39.12,25.68
 'Take _Mysterious Ore_ |q Mystery Metal/Find Ore Sample
@@ -39532,7 +38249,6 @@ goto 27.40,28.80
 step
 goto 32.05,34.18
 'Open _Door_ |q Mystery Metal/Talk to Jomund
-|tip Manually skip to the next step.
 step
 goto 33.24,38.29
 talk Jomund Snowmead |q Mystery Metal/Talk to Jomund
@@ -39547,7 +38263,6 @@ goto 51.21,74.89 |q Mystery Metal/Exit the Mine
 step
 goto 64.74,87.58
 'Open _Lost Knife Camp_ |q Mystery Metal/Exit the Mine |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 18.37,59.44
 talk Jomund Snowmead
@@ -39565,27 +38280,22 @@ goto 16.42,58.09
 step
 goto 14.45,59.29
 'Use _Skyshard_ |q Do Kill the Messenger/Intercept the Courier
-|tip Manually skip to the next step.
 step
 goto 17.59,55.82
 'Open _The Frigid Grotto_ |q Do Kill the Messenger/Intercept the Courier
-|tip Manually skip to the next step.
 step
 goto thefrigidgrotto_base 34.12,54.01 |q Do Kill the Messenger/Intercept the Courier
 step
 goto 53.97,72.04
 'Use _Skyshard_ |q Do Kill the Messenger/Intercept the Courier
-|tip Manually skip to the next step.
 step
 goto 68.56,85.53 |q Do Kill the Messenger/Intercept the Courier
 step
 goto 73.55,29.81
 kill Frostbite Mangler |q Do Kill the Messenger/Intercept the Courier
-|tip Manually skip to the next step.
 step
 'Open _Eastmarch Map_
 'Travel to _Fort Amol_ |q Do Kill the Messenger/Intercept the Courier
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 21.85,59.78 |q Do Kill the Messenger/Intercept the Courier
 step
@@ -39633,7 +38343,6 @@ goto 53.93,6.88
 step
 '_In your Inventory:_
 'Equip the _Hunting Bow_ |q Best of the Best/Equip the Hunting Bow
-|tip Manually skip to the next step.
 step
 goto 52.66,6.41
 talk Steady-Hand |q Best of the Best/Talk to Vurila
@@ -39649,20 +38358,18 @@ turnin Best of the Best
 step
 goto 73.34,10.84
 'Use _Skyshard_ |q Victory at Morvunskar/Talk to Thane Oda at Fort Amol
-|tip Manually skip to the next step.
 step
 goto 72.66,13.87
-|tip Under the bridge.
 talk Sentry Thod |q Sleeping on the Job/Find Sentry Thod
-'Collect the _Guard Uniform_
+'Choose _<Remove the Sleeping Guard's Uniform>_
 step
 goto 70.14,42.63
 talk Thane Oda Wolf-Sister
 turnin Victory at Morvunskar
 step
 goto 65.75,39.15
-|tip Fighters Guild has to be at Rank 4 if not Grind Dolmen's until Rank 4.
-talk Merric at-Aswala |q Proving the Deed/Talk to Merric
+talk Merric at-Aswala
+accept Proving the Deed
 |only Ebonheart Pact
 step
 goto 50.88,34.27
@@ -39689,11 +38396,10 @@ step
 goto 35.52,25.18
 |tip Hide behind the rocks.
 'Hide and _Wait for Yjarnn to Appear_ |q Sleeping on the Job/Follow Commander Yjarnn
-|tip Manually skip to the next step.
 step
 goto 25.05,46.74
 |tip Don't let Commander Yjarnn notice you.
-'Listen to _Commander Yjarnn_ |q Sleeping on the Job/Follow Commander Yjarnn
+'Follow _Commander Yjarnn_ |q Sleeping on the Job/Follow Commander Yjarnn
 step
 goto 27.37,47.35
 'Examine _Tamrielic Artifacts Part Three_ |lorebook Tamrielic Artifacts Part Three/1/13/10
@@ -39742,21 +38448,17 @@ talk Thane Harvald |q The Pride of a Prince/Talk to Thane Harvald
 step
 goto 68.97,28.68
 talk Naryu Virian |q The Pride of a Prince/.*Talk to the Pact Delegates.* |count 1
-|tip Manually skip to the next step.
 step
 goto 54.28,27.75
 |tip Equip the Fort Amol Guard Disguise in your inventory.
 'Take _Cat_ |q The Pride of a Prince/.*Talk to the Pact Delegates.* |count 1
-|tip Manually skip to the next step.
 step
 goto 54.88,25.48
 talk Runs-With-Quickness |q The Pride of a Prince/.*Talk to the Pact Delegates.* |count 1
-|tip Manually skip to the next step.
 step
 goto 24.98,24.78
 |tip Inside the building
 'Use _Cat_ |q The Pride of a Prince/.*Talk to the Pact Delegates.* |count 1
-|tip Manually skip to the next step.
 step
 goto 24.31,23.83
 'Take _Dunmer Wine_ |q The Pride of a Prince/.*Collect Dunmer Wine.* |count 1
@@ -39770,11 +38472,9 @@ goto 23.91,25.61
 step
 goto 24.14,24.42
 'Use _Crate_ |q The Pride of a Prince/.*Collect Dunmer Wine.* |count 4 |future
-|tip Manually skip to the next step.
 step
 goto 25.70,21.92
 'Take _Dunmer Wine_ |q The Pride of a Prince/.*Collect Dunmer Wine.* |count 4 |future
-|tip Manually skip to the next step.
 step
 goto 68.51,27.76
 |tip She walks around.
@@ -39783,7 +38483,6 @@ step
 goto eastmarch_base 35.73,65.75
 kill Death-In-Winter
 'Collect _Death-In-Winter's Head_ |q The Pride of a Prince/.*Talk to the Pact Delegates.* |count 2
-|tip Manually skip to the next step.
 step
 goto 34.30,65.67
 'Examine _The Book of Dawn and Dusk_ |lorebook The Book of Dawn and Dusk/1/18/2
@@ -39808,7 +38507,6 @@ talk Naryu Virian |q The War Council/Talk to Naryu
 step
 goto 45.63,54.70
 'Open _Amol Keep Courtyard_ |q The War Council/Find the Key to the Jarl's Manor
-|tip Manually skip to the next step.
 step
 goto 38.51,70.47
 kill Stormfist enemies
@@ -39860,7 +38558,6 @@ accept Lifeline
 step
 goto 45.61,57.05
 'Open _Fort Amol_ |q Lifeline/Get the Help of the Dreamwalker
-|tip Manually skip to the next step.
 step
 goto 43.24,40.00 |q Lifeline/Get the Help of the Dreamwalker
 step
@@ -39893,7 +38590,6 @@ kill Asmalah the Caller |q Our Poor Town/Confront Asmalah
 step
 goto 33.48,68.75
 'Use _Portal_ |q Our Poor Town/Find Asmalah
-|tip Manually skip to the next step.
 step
 goto fortamol_base 84.16,87.86
 talk Asmalah the Caller |q Our Poor Town/Find Asmalah
@@ -39919,7 +38615,6 @@ turnin Our Poor Town
 step
 goto 38.14,67.72
 talk Stormy-Eyes |q Lifeline/Get the Help of the Dreamwalker |future
-|tip Manually skip to the next step.
 step
 goto 35.86,67.62 |q Dark Deeds |future
 step
@@ -39943,7 +38638,6 @@ goto 41.40,49.12
 step
 goto 40.64,50.34
 'Use _Skyshard_ |q Nature's Accord/Find Imwyn's Sister
-|tip Manually skip to the next step.
 step
 goto 41.81,49.88 |q Nature's Accord/Find Imwyn's Sister
 step
@@ -39955,7 +38649,6 @@ goto 50.66,47.24
 step
 'Open _Eastmarch_ Map
 'Travel to _Fort Morvunskar_ |q Dark Deeds/Find Jakild
-|tip Manually skip to the next step.
 step
 goto 38.45,46.81
 |tip Inside the building.
@@ -39971,7 +38664,6 @@ goto 38.86,51.25
 step
 goto 38.68,51.27
 'Open _Bonestrewn Barrow_ |q Dark Deeds/Enter Bonestrewn Barrow |future
-|tip Manually skip to the next step.
 step
 goto bonestrewncrest_base 36.86,36.64
 'Examine _Henri's Journal_ |lorebook Henri's Journal/3/13/15
@@ -40008,7 +38700,6 @@ goto 27.83,63.34 |q Dark Deeds/Leave Bonestrewn Barrow
 step
 goto 13.07,49.19
 'Open _Bonestrewn Crest_ |q Dark Deeds/Leave Bonestrewn Barrow
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 38.47,46.86
 |tip Inside the building.
@@ -40018,7 +38709,6 @@ step
 goto 36.97,42.50
 'Use _Fort Morvunskar_
 'Travel to _Wittestadr_ |q A Right to Live |future
-|tip Manually skip to the next step.
 step
 goto 44.25,55.70
 'Examine _The Five Far Stars_ |lorebook The Five Far Stars/1/18/4
@@ -40082,13 +38772,11 @@ talk Majorn the Ancient |q The Better of Two Evils/Talk to Majorn the Ancient
 step
 goto 47.24,54.11
 'Open _Wittestadr Crypts_ |q The Better of Two Evils/Kill Valeric
-|tip Manually skip to the next step.
 step
 goto wittestadrcrypts_base 65.88,50.31 |q The Better of Two Evils/Kill Valeric
 step
 goto 56.04,50.11
 'Open _Wittestadr Depths_ |q The Better of Two Evils/Kill Valeric
-|tip Manually skip to the next step.
 step
 goto 23.93,43.03 |q The Better of Two Evils/Kill Valeric
 step
@@ -40099,13 +38787,11 @@ goto 26.57,44.85 |q The Better of Two Evils/Talk to Majorn the Ancient
 step
 goto 55.45,50.09
 'Open _Wittestadr Crypts_ |q The Better of Two Evils/Talk to Majorn the Ancient
-|tip Manually skip to the next step.
 step
 goto 72.73,57.90 |q The Better of Two Evils/Talk to Majorn the Ancient
 step
 goto 65.85,89.55
 'Open _Majorn's Manor_ |q The Better of Two Evils/Talk to Majorn the Ancient
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 46.97,53.88
 talk Majorn the Ancient |q The Better of Two Evils/Talk to Majorn the Ancient
@@ -40119,7 +38805,6 @@ talk Majorn the Ancient |q Lifeline/Get the Blood of the Vampire from Wittestadr
 step
 'Open _Eastmarch_ Map
 'Travel to _Wittestadr_ |q Bath Time |future
-|tip Manually skip to the next step.
 step
 goto 46.68,59.45
 talk Dralof Waterwalker
@@ -40142,7 +38827,6 @@ talk Jadvar |q Eternal Slumber/Talk to Jadvar
 step
 goto 46.54,64.24
 'Use _Portal to Mistwatch_ |q Eternal Slumber/Enter the Ritual Grounds |future
-|tip Manually skip to the next step.
 step
 goto 45.62,67.45
 talk High Priest Esling |q Eternal Slumber/Talk to the High Priest |future
@@ -40152,7 +38836,6 @@ goto 45.61,67.46
 step
 goto 45.63,67.44
 talk High Priest Esling |q Eternal Slumber/.*Pray at the Totems.* |count 1
-|tip Manually skip to the next step.
 step
 goto 46.17,66.68
 'Use _Totem of the Wolf_ |q Eternal Slumber/.*Pray at the Totems.* |count 1
@@ -40173,7 +38856,6 @@ accept Gods Save the King
 step
 goto 45.62,67.41
 talk High Priest Esling |q Gods Save the King/Pray to the Bear
-|tip Manually skip to the next step.
 step
 goto 45.19,66.97
 'Use _Totem of the Bear_ |q Gods Save the King/Pray to the Bear
@@ -40187,7 +38869,6 @@ kill Dream Eater |q Gods Save the King/Free Fractured Spirit of Jorunn
 step
 goto 21.81,9.11
 'Use _Portal to Mistwatch_ |q Gods Save the King/Talk to High Priest Esling
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 45.63,67.38
 talk High Priest Esling |q Gods Save the King/Talk to High Priest Esling
@@ -40217,7 +38898,6 @@ kill Dream Eater |q Gods Save the King/Free Fractured Spirit of Jorunn
 step
 goto 89.07,62.32
 'Use _Portal to Mistwatch_ |q Gods Save the King/Talk to High Priest Esling
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 45.63,67.38
 talk High Priest Esling |q Gods Save the King/Talk to High Priest Esling
@@ -40252,7 +38932,6 @@ wayshrine Mistwatch
 step
 goto 48.14,68.86
 'Use _Portal to Eastmarch_ |q Of Councils and Kings/Go to Jorunn's Stand
-|tip Manually skip to the next step.
 step
 goto 43.77,63.78 |q Bath Time/Find Grida Meadmoon
 step
@@ -40291,7 +38970,6 @@ goto 36.73,61.35
 step
 'Open _Eastmarch_ Map
 'Travel to _Wittestadr_ |q Bath Time/Talk to Dralof Waterwalker
-|tip Manually skip to the next step.
 step
 goto 46.68,59.49
 talk Dralof Waterwalker |q Bath Time/Talk to Dralof Waterwalker
@@ -40302,7 +38980,6 @@ turnin Bath Time
 step
 goto 51.12,61.76
 'Open _Old Sord's Cave_ |q Pilfered Urn |future
-|tip Manually skip to the next step.
 step
 goto oldsordscave_base 43.96,29.49
 'Examine _Burial Urn_
@@ -40310,7 +38987,6 @@ accept Pilfered Urn
 step
 goto 31.64,73.45
 'Use _Skyshard_ |q Pilfered Urn/Talk to Agvar
-|tip Manually skip to the next step.
 step
 goto 43.13,44.39 |q Pilfered Urn/Talk to Agvar
 step
@@ -40318,7 +38994,6 @@ goto 86.54,45.49 |q Pilfered Urn/Talk to Agvar
 step
 goto 85.56,15.33
 kill Eorim the Hammer |q Pilfered Urn/Talk to Agvar
-|tip Manually skip to the next step.
 step
 goto 82.92,47.64 |q Pilfered Urn/Talk to Agvar
 step
@@ -40328,7 +39003,6 @@ goto 32.53,21.46 |q Pilfered Urn/Talk to Agvar
 step
 goto 9.69,18.06
 'Open _Eastmarch_ |q Torn Asunder |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 54.51,61.70
 'Examine _Orcs of Skyrim_ |lorebook Orcs of Skyrim/1/22/4
@@ -40337,7 +39011,6 @@ goto 55.42,61.00 |q Torn Asunder |future
 step
 goto 55.79,64.99
 'Use _Skyshard_ |q Torn Asunder |future
-|tip Manually skip to the next step.
 step
 goto 59.44,57.68
 'Examine _Spirits of Skyrim_ |lorebook Spirits of Skyrim/1/22/6
@@ -40360,7 +39033,6 @@ accept Torn Asunder
 step
 goto 63.72,65.28
 'Open _Stormcrag Crypt_ |q Of Councils and Kings/Go to Jorunn's Stand
-|tip Manually skip to the next step.
 step
 goto stormcragcrypt_base 24.03,67.39 |q Of Councils and Kings/Go to Jorunn's Stand
 step
@@ -40370,17 +39042,14 @@ goto 45.77,52.26 |q Of Councils and Kings/Go to Jorunn's Stand
 step
 goto 32.18,31.78
 'Use _Skyshard_ |q Of Councils and Kings/Go to Jorunn's Stand
-|tip Manually skip to the next step.
 step
 goto 32.97,11.07 |q Of Councils and Kings/Go to Jorunn's Stand |tip Go up the ramp.
 step
 goto 78.73,14.93
 kill Deathknight Stormcrag |q Of Councils and Kings/Go to Jorunn's Stand
-|tip Manually skip to the next step.
 step
 'Open _Eastmarch Map_
 'Travel to _Jorunn's Stand_ |q Of Councils and Kings/Go to Jorunn's Stand
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 66.23,60.51
 talk Hlotild the Fox
@@ -40390,7 +39059,6 @@ step
 goto 63.39,58.58
 |tip Inside the camp.
 'Use _Skyshard_ |q Security Details |future
-|tip Manually skip to the next step.
 step
 goto 65.89,57.20
 talk Ula-Reen
@@ -40470,7 +39138,6 @@ talk Jaema |q A Council of Thanes/Talk to Thane Oda's Housecarl
 step
 goto 65.67,60.35
 'Take _Canis Cup Mushroom_ |q A Council of Thanes/Find Oda Wolf-Sister
-|tip Manually skip to the next step.
 step
 goto 68.09,62.08
 kill Spymaster Ramorgol
@@ -40491,13 +39158,11 @@ kill Shaman Moramat
 step
 goto 72.43,62.40
 'Open _The Bastard's Tomb_ |q Relative Matters |future
-|tip Manually skip to the next step.
 step
 goto thebastardstomb_base 38.92,34.88 |q Relative Matters |future
 step
 goto 54.30,13.32
 'Use _Skyshard_ |q Relative Matters |future
-|tip Manually skip to the next step.
 step
 goto 51.13,37.30 |q Relative Matters |future |tip Go up the wooden ramp.
 step
@@ -40511,11 +39176,9 @@ goto 52.37,79.75 |q A Council of Thanes/Talk to Thane Jeggi
 step
 goto 80.02,74.43
 kill Agnenor the Blade |q A Council of Thanes/Talk to Thane Jeggi
-|tip Manually skip to the next step.
 step
 'Open _Eastmarch_ Map
 'Travel to _Jorunn's Stand_ |q A Council of Thanes/Talk to Thane Jeggi
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 66.23,60.43 |q A Council of Thanes/Talk to Thane Jeggi
 step
@@ -40603,7 +39266,6 @@ goto 82.35,50.55
 step
 goto 84.11,50.48
 'Open _Skuldafn Tombs_ |q Snow and Flame/Enter the Skuldafn Tombs
-|tip Manually skip to the next step.
 step
 goto 84.01,49.26
 talk Queen Nurnhilde
@@ -40612,7 +39274,6 @@ accept Songs of Sovngarde
 step
 goto 83.60,48.88
 'Open _Skuldafn_ |q Songs of Sovngarde/Enter Sovngarde
-|tip Manually skip to the next step.
 step
 goto 83.05,49.37 |q Songs of Sovngarde/Enter Sovngarde
 step
@@ -40636,7 +39297,6 @@ talk Queen Nurnhilde |q Songs of Sovngarde/Talk to Nurnhilde
 step
 goto 83.76,46.55
 'Return to _Skuldafn's Peak_ |q Songs of Sovngarde/Return to Skuldafn's Peak |future
-|tip Manually skip to the next step.
 step
 goto 84.07,47.96
 talk Jorunn the Skald-King |q Songs of Sovngarde/Talk to Jorunn the Skald-King |future
@@ -40646,7 +39306,6 @@ goto 84.00,48.06
 step
 'Open _Eastmarch_ Map
 'Travel to _Jorunn's Stand_ |q Songs of Sovngarde/Talk to Prince Irnskar
-|tip Manually skip to the next step.
 step
 goto 66.27,60.33 |q Songs of Sovngarde/Talk to Prince Irnskar
 step
@@ -40664,13 +39323,11 @@ step
 goto 65.02,61.16
 'Use _Jorunn's Stand_
 'Travel to _Logging Camp_ |q In Search of Kireth Vanos |future
-|tip Manually skip to the next step.
 step
 goto 66.32,51.31 |q In Search of Kireth Vanos |future
 step
 goto 65.23,51.26
 'Use _Skyshard_ |q In Search of Kireth Vanos |future
-|tip Manually skip to the next step.
 step
 goto 64.89,51.29
 |tip Drop down.
@@ -40679,7 +39336,6 @@ accept In Search of Kireth Vanos
 step
 goto 64.97,50.94
 'Open _Mzulft_ |q In Search of Kireth Vanos/Enter Mzulft |future
-|tip Manually skip to the next step.
 step
 goto mzulft_base 19.44,23.09
 'Examine _Kireth's Journal, Page 3_ |lorebook Kireth's Journal, Page 3/3/15/8
@@ -40695,7 +39351,6 @@ goto 23.93,50.55
 step
 goto 26.60,44.36
 'Open _Access Tunnel_ |q In Search of Kireth Vanos/Find Kireth Vanos
-|tip Manually skip to the next step.
 step
 goto 31.56,44.33
 'Examine _Kireth's Journal, Page 19_ |lorebook Kireth's Journal, Page 19/3/15/12
@@ -40731,7 +39386,6 @@ goto 63.93,73.17 |q Kireth's Amazing Plan/Help Kireth Find the Key
 step
 goto 87.96,71.14
 'Wait for _Kireth to Dig_ |q Kireth's Amazing Plan/Help Kireth Find the Key
-|tip Manually skip to the next step.
 step
 goto 81.86,68.61 |q Kireth's Amazing Plan/Help Kireth Find the Key
 step
@@ -40762,7 +39416,6 @@ turnin Kireth's Amazing Plan
 step
 'Open _Eastmarch_ Map
 'Travel to _Logging Camp_ |q Land Dispute/Investigate the Logging Cabin |future
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 58.34,55.45
 talk Thulvald Axe-Head
@@ -40861,7 +39514,6 @@ accept A Dying Wish
 step
 goto 59.03,48.42
 'Examine _Battered Tankard_ |q Merriment and Mystery/Examine the Tankard |future
-|tip Manually skip to the next step.
 step
 goto 59.77,49.53
 'Search _Cragwallow for the Missing Bard_ |q Merriment and Mystery/Search Cragwallow for the Missing Bard
@@ -40871,7 +39523,6 @@ talk Vestrek Raven-Eye |q Merriment and Mystery/Talk to Vestrek Raven-Eye
 step
 goto 60.47,49.46
 'Open _Cragwallow Cave_ |q A Dying Wish/Enter the Cave |future
-|tip Manually skip to the next step.
 step
 goto Cragwallow_base 63.99,64.26 |q A Dying Wish/Find Lothgar's Sword
 step
@@ -40903,7 +39554,6 @@ goto 75.19,40.51
 step
 goto 71.06,42.61
 'Open _Gate_ |q Merriment and Mystery/Lead Valding to the Exit
-|tip Manually skip to the next step.
 step
 goto 69.71,19.71 |q Merriment and Mystery/Lead Valding to the Exit
 step
@@ -40913,7 +39563,6 @@ goto 59.84,50.89 |q Merriment and Mystery/Lead Valding to the Exit
 step
 goto 48.74,92.18
 'Open _Eastmarch_ |q A Dying Wish/Bring Items to Lothgar
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 60.34,49.47
 talk Valding the Bard or Vestrek Raven-Eye
@@ -40925,7 +39574,6 @@ turnin A Dying Wish
 step
 'Open _Eastmarch_ Map
 'Travel to _Windhelm_ |q Pilfered Urn/Talk to Agvar
-|tip Manually skip to the next step.
 step
 goto windhelm_base 77.86,36.20 |q Pilfered Urn/Talk to Agvar
 step
@@ -40948,7 +39596,6 @@ step
 goto 46.28,38.11
 'Use _Windhelm_
 'Travel _Wittestadr_ |q Torn Asunder/Find the Second Daughter
-|tip Manually skip to the next step.
 step
 goto eastmarch_base 42.69,54.80 |q Torn Asunder/Find the Second Daughter
 step
@@ -40962,7 +39609,6 @@ goto 41.63,52.22
 step
 'Open _Eastmarch_ Map
 'Travel to _Logging Camp_ |q Torn Asunder/Find the Third Daughter
-|tip Manually skip to the next step.
 step
 goto 56.07,64.13
 |tip Watch the dialogue.
@@ -40971,7 +39617,6 @@ step
 goto 58.96,56.77
 'Use _Logging Camp_ Wayshine
 'Travel to _Jorunn's Stand_ |q Torn Asunder/Bring the Skulls to Sonya Lastblood
-|tip Manually skip to the next step.
 step
 goto 65.11,62.81
 talk Sonya Lastblood |q Torn Asunder/Bring the Skulls to Sonya Lastblood
@@ -41010,26 +39655,30 @@ step
 goto 65.15,61.16
 'Use _Jorunn's Stand_
 'Travel to _Kynesgrove_ |q Proving the Deed/Meet Aelif to Travel to Ragnthar
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 49.49,34.33
 talk Aelif |q Proving the Deed/Meet Aelif to Travel to Ragnthar
 |only Ebonheart Pact
 step
+goto 52.92,39.01
+'Follow _Aelif to Ragnthar_ |q Proving the Deed/Follow Aelif to Ragnthar
+|only Ebonheart Pact
+step
 goto 52.90,38.95
-|tip Follow Aelif to Ragnthar.
-talk Aelif |q Proving the Deed |future
-|tip Manually skip to the next step.
+talk Aelif |q Proving the Deed/Talk to Aelif
+|only Ebonheart Pact
+step
+goto 52.90,38.95
+'Wait for _Aelif to Bring Down the Barrier_ |q Proving the Deed/Wait for Aelif to Bring down the Barrier
 |only Ebonheart Pact
 step
 goto 52.65,39.11
-|tip Watch the dialogue.
 'Open _Ragnthar_ |q Proving the Deed/Enter Ragnthar |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto ragnthar_base 71.63,50.44 |q Proving the Deed/Search Ragnthar for Clues |future
+goto ragnthar_base 67.12,50.44
+'Search _Ragnthar for Clues_ |q Proving the Deed/Search Ragnthar for Clues |future
 |only Ebonheart Pact
 step
 goto 61.65,50.19
@@ -41057,26 +39706,28 @@ goto 66.48,50.10
 |only Ebonheart Pact
 step
 goto 66.48,50.10
+'Discover _Source of the Noise_ |q Proving the Deed/Discover the Source of the Noise
+|only Ebonheart Pact
+step
+goto 66.48,50.10
 kill Dwarven Forces
-kill Auroran Battlemage |q Proving the Deed/Survive the Trap |future
+kill Auroran Battlemage |q Proving the Deed/Survive the Trap
 |only Ebonheart Pact
 step
 'Next to you:
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Ebonheart Pact
 step
-goto 69.72,50.15
-|tip Watch the dialogue.
-talk Aelif |q Proving the Deed/Witness Jofnir Iceblade's Testimony |future
+goto 71.33,50.12
+'Witness _Jofnir Iceblade's Testimony_ |q Proving the Deed/Witness Jofnir Iceblade's Testimony
 |only Ebonheart Pact
 step
-'Next to you:
+goto 69.72,50.15
 talk Aelif |q Proving the Deed/Talk to Aelif
 |only Ebonheart Pact
 step
 goto 12.48,50.15
 'Open _Tamriel_ |q Proving the Deed/Talk to Merric at-Aswala
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto eastmarch_base 49.80,35.09 |q Proving the Deed/Talk to Merric at-Aswala
@@ -41085,7 +39736,6 @@ step
 goto windhelm_base 45.97,38.25
 'Use _Windhelm_
 'Travel to _Fort Amol_ |q Proving the Deed/Talk to Merric at-Aswala
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto fortamol_base 65.70,39.21
@@ -41094,7 +39744,6 @@ turnin Proving the Deed
 |only Ebonheart Pact
 step
 goto 59.12,29.23
-|tip Fighters Guild has to be at Rank 5 if not Grind Dolmen's until Rank 5.
 |tip She runs up to you.
 talk Bera Moorsmith
 accept Will of the Council
@@ -41103,12 +39752,10 @@ step
 goto 14.16,13.13
 'Use _Fort Amol_
 'Travel to _The Harborage_ in Stonefalls |q Valley of Blades/Enter The Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.43,36.58
 'Open _The Harborage_ |q Valley of Blades/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 65.40,37.20
@@ -41117,12 +39764,10 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan |future
 step
 goto 64.81,34.27
 'Use _Portal to Valley of Blades_ |q Valley of Blades/Travel to the Valley of Blades |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 'Next to you:
 talk Sai Sahan |q Valley of Blades/Enter the Abbey of Blades |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto valleyofblades1_base 26.20,18.90 |q Valley of Blades/Enter the Abbey of Blades
@@ -41132,7 +39777,11 @@ goto 34.82,24.26 |q Valley of Blades/Enter the Abbey of Blades
 |only Ebonheart Pact
 step
 goto 50.91,45.68
-'Listen _Kasura_ |q Valley of Blades/Listen to Kasura |future
+'Find _Kasura_ |q Valley of Blades/Find Kasura |future
+|only Ebonheart Pact
+step
+goto 50.91,45.68
+'Listen _Kasura_ |q Valley of Blades/Listen to Kasura
 |only Ebonheart Pact
 step
 goto 44.57,41.83
@@ -41163,8 +39812,7 @@ goto 74.43,44.86
 |only Ebonheart Pact
 step
 'Next to you:
-talk Sai Sahan |q Valley of Blades/Find the Ring of Stendarr's Mercy
-|tip Manually skip to the next step.
+talk Sai Sahan |q Valley of Blades/Find the Ring of Stendarr's Mercy |future
 |only Ebonheart Pact
 step
 goto valleyofblades2_base 30.10,49.60 |q Valley of Blades/Find the Ring of Stendarr's Mercy
@@ -41188,8 +39836,7 @@ talk Sai Sahan |q Valley of Blades/Talk to Sai Sahan
 |only Ebonheart Pact
 step
 goto 72.65,49.20
-'Use _Portal to The Harborage_ |q Valley of Blades/Return to the Harborage |future
-|tip Manually skip to the next step.
+'Use _Portal to The Harborage_ |q Valley of Blades/Return to the Harborage
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -41199,7 +39846,6 @@ turnin Valley of Blades
 step
 'Open _Eastmarch_ Map
 'Travel to _Jorunn's Stand_ |q Beneath the Stone/Talk to Vigrod Wraithbane
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto eastmarch_base 65.15,61.16 |q Beneath the Stone/Talk to Vigrod Wraithbane
@@ -41244,7 +39890,6 @@ goto 33.82,49.18
 step
 goto 32.79,47.87
 'Open _Shor's Stone Mine_ |q Beneath the Stone/Enter Mine |future
-|tip Manually skip to the next step.
 step
 goto shorsstonemine_base 76.49,43.18
 talk Foreman Gandis
@@ -41295,7 +39940,6 @@ goto 34.95,68.22
 step
 goto 34.34,68.87
 'Open _Tomb of the Companions_ |q Unearthed/Explore the Tomb
-|tip Manually skip to the next step.
 step
 goto 45.15,85.18
 'Open _Sinmur's Tomb_ |q Unearthed/Explore the Tomb
@@ -41305,11 +39949,9 @@ goto 62.70,84.86
 step
 goto 64.80,85.19
 'Open _Tomb of the Companions_ |q Unearthed/Find Vigrod Outside the Mine
-|tip Manually skip to the next step.
 step
 goto 77.53,60.98
 'Open _Shor's Stone Mine_ |q Unearthed/Find Vigrod Outside the Mine
-|tip Manually skip to the next step.
 step
 goto 76.25,43.13
 talk Foreman Gandis
@@ -41319,7 +39961,6 @@ goto 86.24,39.61 |q Unearthed/Find Vigrod Outside the Mine
 step
 goto 92.63,53.32
 'Open _Shor's Stone_ |q Unearthed/Find Vigrod Outside the Mine
-|tip Manually skip to the next step.
 step
 goto shorsstone_base 38.06,51.47
 talk Vigrod Wraithbane
@@ -41372,7 +40013,6 @@ talk Vigrod Wraithbane |q Storming the Hall/Talk to Vigrod Wraithbane
 step
 goto shorsstone_base 29.21,44.56
 'Use _Skyshard_ |q Storming the Hall/Talk to Sage Tirora
-|tip Manually skip to the next step.
 step
 goto therift_base 61.29,29.09
 'Use _Brazier _
@@ -41380,7 +40020,6 @@ talk Sage Tirora |q Storming the Hall/Talk to Sage Tirora
 step
 goto 63.78,27.48
 'Open _Fallowstone Hall_ |q Storming the Hall/Kill Chieftain Frostfang
-|tip Manually skip to the next step.
 step
 goto 64.53,27.54
 |tip Go upstairs.
@@ -41389,14 +40028,12 @@ step
 goto 64.67,26.91
 |tip Go downstairs.
 'Open _Fallowstone Undercroft_ |q Storming the Hall/Kill Chieftain Frostfang
-|tip Manually skip to the next step.
 step
 goto 64.75,27.28
 kill Chieftain Frostfang |q Storming the Hall/Kill Chieftain Frostfang
 step
 goto 64.78,27.25
 'Open _Fallowstone Vault Entry_ |q Storming the Hall/Meet Vigrod Wraithbane at the Vault Entrance
-|tip Manually skip to the next step.
 step
 goto 64.23,27.16
 'Meet _Vigrod Wraithbane at the Vault Entrance_ |q Storming the Hall/Meet Vigrod Wraithbane at the Vault Entrance
@@ -41406,7 +40043,6 @@ talk Vigrod Wraithbane |q Storming the Hall/Talk to Vigrod Wraithbane
 step
 goto 64.42,27.02
 'Open _Fallowstone Vault_ |q Storming the Hall/Search the Hall of Heroes
-|tip Manually skip to the next step.
 step
 goto fallowstonevault_base 60.09,68.15 |q Storming the Hall/Search the Hall of Heroes
 step
@@ -41416,7 +40052,6 @@ goto 25.18,34.37 |q Storming the Hall/Search the Hall of Heroes
 step
 goto 39.46,18.87
 'Open _Hall of Heroes_ |q Storming the Hall/Search the Hall of Heroes
-|tip Manually skip to the next step.
 step
 goto 62.31,18.70
 'Examine _Ysgramor_ |q Storming the Hall/Search the Hall of Heroes
@@ -41425,7 +40060,6 @@ goto 71.52,18.87 |q Storming the Hall/Talk to Vigrod Wraithbane
 step
 goto 80.80,45.99
 'Open _Fallowstone Hall_ |q Storming the Hall/Talk to Vigrod Wraithbane
-|tip Manually skip to the next step.
 step
 goto therift_base 63.26,27.61
 talk Vigrod Wraithbane
@@ -41484,7 +40118,6 @@ talk Centurion Gjakil |q Smoke on the Horizon/Talk to Centurion Gjakil
 step
 goto 59.68,35.81
 talk Centurion Gjakil |q Smoke on the Horizon/.*Save Soldiers from the Reachmen.* |count 1
-|tip Manually skip to the next step.
 step
 goto 60.18,36.55
 |tip All around this area.
@@ -41495,7 +40128,6 @@ goto 56.41,38.54 |q Smoke on the Horizon/Talk to Captain Jardirr
 step
 goto 56.87,39.20
 'Open _Cave_ |q Smoke on the Horizon/Talk to Captain Jardirr
-|tip Manually skip to the next step.
 step
 goto 57.12,39.47
 talk Melril
@@ -41506,7 +40138,6 @@ talk Captain Jardirr |q Smoke on the Horizon/Talk to Captain Jardirr
 step
 goto 57.04,39.44
 'Open _Boulderfall Pass_ |q Raise the Colors/Kill Kevinne Blightheart
-|tip Manually skip to the next step.
 step
 goto 54.64,36.70
 kill Kevinne Blightheart |q Raise the Colors/Kill Kevinne Blightheart
@@ -41574,7 +40205,6 @@ step
 goto 48.99,26.83
 |tip Watch the dialogue.
 'Open _Alona's Sanctum_ |q Scouting the Mine/Infiltrate Alona's Sanctum |future
-|tip Manually skip to the next step.
 step
 goto 48.81,26.53
 kill Heiress Alona
@@ -41592,7 +40222,6 @@ goto 46.61,26.55 |q Scouting the Mine/Enter Mine
 step
 goto 45.67,26.16
 'Open _Northwind Mine_ |q Scouting the Mine/Enter Mine
-|tip Manually skip to the next step.
 step
 goto northwindmine_base 54.47,52.63
 talk Tovisa
@@ -41603,7 +40232,6 @@ goto 60.20,35.00
 |tip In this tunnel.
 kill Stonetalon enemies
 'Collect _Reachmen's Eyes to Lure Dyta Out_ |q Breaking the Coven/.*Use Reachman's Eyes to Lure Dyta Out.* |future
-|tip Manually skip to the next step.
 step
 goto 85.29,21.09
 'Use _Offering Bowl_
@@ -41634,7 +40262,6 @@ step
 goto 24.76,30.85
 'Use _Door Barricade_
 'Open _The Rift_ |q Breaking the Coven/Meet Tovisa Outside |future
-|tip Manually skip to the next step.
 step
 goto therift_base 43.72,26.58
 talk Tovisa
@@ -41642,7 +40269,6 @@ turnin Breaking the Coven
 step
 goto 42.93,27.22
 'Use _Skyshard_ |q To Vernim Woods/Travel to Vernim Woods
-|tip Manually skip to the next step.
 step
 goto 45.00,29.85
 talk Bermund
@@ -41726,14 +40352,12 @@ talk Lieutenant Belron |q Through the Shroud/Talk to Belron
 step
 goto 40.02,34.01
 'Open _Vaults of Vernim_ |q Through the Shroud/Enter the Ruins |future
-|tip Manually skip to the next step.
 step
 goto vernimwood_base 66.88,44.29
 kill Graveborn enemies |q Through the Shroud/Defeat the Graveborn |future
 step
 goto 56.25,33.03
 'Open _Stral's Ritual Site_ |q Through the Shroud/Kill Stral Blackthroat
-|tip Manually skip to the next step.
 step
 goto 30.62,65.67
 kill Stral Blackthroat |q Through the Shroud/Kill Stral Blackthroat
@@ -41742,11 +40366,9 @@ goto 29.48,46.70 |q Through the Shroud/Report in at the Pact Camp
 step
 goto 45.79,32.91
 'Open _Vaults of Vernim_ |q Through the Shroud/Report in at the Pact Camp
-|tip Manually skip to the next step.
 step
 goto 66.34,57.52
 'Open _Vernim Wood_ |q Through the Shroud/Report in at the Pact Camp
-|tip Manually skip to the next step.
 step
 goto therift_base 42.11,32.45 |q Through the Shroud/Report in at the Pact Camp
 step
@@ -41779,7 +40401,6 @@ goto 31.63,24.84 |q To Nimalten/Talk to a Guard in Nimalten
 step
 goto 31.83,23.48
 'Open _Snapleg Cave_ |q To Nimalten/Talk to a Guard in Nimalten
-|tip Manually skip to the next step.
 step
 goto snaplegcave_base 17.48,39.43 |q To Nimalten/Talk to a Guard in Nimalten
 step
@@ -41791,7 +40412,6 @@ goto 73.13,84.56 |q To Nimalten/Talk to a Guard in Nimalten
 step
 goto 79.27,76.28
 'Use _Skyshard_ |q To Nimalten/Talk to a Guard in Nimalten
-|tip Manually skip to the next step.
 step
 goto 71.60,60.47 |q To Nimalten/Talk to a Guard in Nimalten
 step
@@ -41799,15 +40419,12 @@ goto 68.85,41.19 |q To Nimalten/Talk to a Guard in Nimalten
 step
 goto 50.20,38.38
 kill Frostmaiden Apa |q To Nimalten/Talk to a Guard in Nimalten
-|tip Manually skip to the next step.
 step
 goto 36.81,37.36
 'Open _Snapleg Cave_ |q To Nimalten/Talk to a Guard in Nimalten
-|tip Manually skip to the next step.
 step
 goto 14.64,12.96
 'Open _The Rift_ |q To Nimalten/Talk to a Guard in Nimalten
-|tip Manually skip to the next step.
 step
 goto nimalten_base 39.76,22.47 |q To Nimalten/Talk to a Guard in Nimalten
 step
@@ -41828,7 +40445,6 @@ step
 goto 58.77,65.05
 |tip Go upstairs inside the building.
 talk Aera Earth-Turner |q Concealed Weapons/Talk to Thane Fjora
-|tip Manually skip to the next step.
 step
 goto 58.95,65.34
 talk Thane Fjora |q Concealed Weapons/Talk to Thane Fjora
@@ -41868,7 +40484,6 @@ talk Glowing Projection |q Concealed Weapons/Talk to Glowing Projection
 step
 goto 59.38,66.30
 'Open _Crypt_ |q Concealed Weapons/Enter Secret Passage to the Crypt
-|tip Manually skip to the next step.
 step
 goto nimaltenpart1_base 41.30,33.59
 |tip Watch the dialogue.
@@ -41889,11 +40504,9 @@ kill Anchorite Borodin |q Concealed Weapons/Kill Borodin
 step
 goto 41.04,58.19
 'Open _Crypt_ |q Concealed Weapons/Find Thane Fjora
-|tip Manually skip to the next step.
 step
 goto 41.04,27.15
 'Open _Thane's Hall_ |q Concealed Weapons/Find Thane Fjora
-|tip Manually skip to the next step.
 step
 goto nimalten_base 58.82,64.45
 talk Thane Fjora |q Concealed Weapons/Talk to the Thane |future
@@ -41907,11 +40520,9 @@ step
 goto 60.68,55.86
 |tip Drop down.
 'Open _Crypt_ |q Concealed Weapons/Find Aera |future
-|tip Manually skip to the next step.
 step
 goto nimaltenpart1_base 72.77,19.07
 'Open _Nimalten Barrow_ |q Concealed Weapons/Talk to Aera Earth-Turner |future
-|tip Manually skip to the next step.
 step
 goto nimaltenpart2_base 48.07,89.46
 talk Aera Earth-Turner |q Concealed Weapons/Talk to Aera Earth-Turner
@@ -41921,23 +40532,18 @@ talk Aera Earth-Turner |q Concealed Weapons/Exile Aera Earth-Turner
 step
 goto 48.48,87.02
 'Open _Nimalten Crypt_ |q Concealed Weapons/Kill Worm Cultist and Leave the Crypt |future
-|tip Manually skip to the next step.
 step
 goto 49.07,57.93
 kill Morgane or Aera Earth-Turner |q Concealed Weapons/Kill Worm Cultist and Leave the Crypt |future
-|tip Manually skip to the next step.
 step
 goto 48.94,32.30
 'Open _Nimalten Crypt_ |q Concealed Weapons/Talk to Thane in Throne Room
-|tip Manually skip to the next step.
 step
 goto 85.25,11.98
 'Open _Nimalten_ |q Concealed Weapons/Talk to Thane in Throne Room
-|tip Manually skip to the next step.
 step
 goto nimalten_base 56.71,58.87
 'Open _Thane's Hall_ |q Concealed Weapons/Talk to Thane in Throne Room
-|tip Manually skip to the next step.
 step
 goto 58.87,64.97
 talk Thane Fjora
@@ -42093,21 +40699,18 @@ goto 17.03,30.63
 step
 goto 17.18,30.66
 'Use _Drunkard's Buffet_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 6
-|tip Manually skip to the next step.
 step
 goto 17.03,30.63
 'Use _Keg of Mead_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 6
 step
 goto 17.18,30.66
 'Use _Drunkard's Buffet_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 8
-|tip Manually skip to the next step.
 step
 goto 17.03,30.63
 'Use _Keg of Mead_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 8
 step
 goto 17.18,30.66
 'Use _Drunkard's Buffet_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 10
-|tip Manually skip to the next step.
 step
 goto 17.03,30.63
 'Use _Keg of Mead_ |q Geirmund's Oath/.*Win Drinking Contest.* |count 10
@@ -42202,7 +40805,6 @@ turnin Problems Into Profit
 step
 goto 13.36,29.38
 'Open _Shroud Hearth Barrow_ |q Shroud Hearth Barrow/Search for Brendar
-|tip Manually skip to the next step.
 step
 goto shroudhearth_base 35.46,71.32 |q Shroud Hearth Barrow/Search for Brendar
 step
@@ -42210,7 +40812,6 @@ goto 83.95,69.02 |q Shroud Hearth Barrow/Search for Brendar
 step
 goto 77.39,61.08
 'Use _Skyshard_ |q Shroud Hearth Barrow/Search for Brendar
-|tip Manually skip to the next step.
 step
 goto 84.13,70.66 |q Shroud Hearth Barrow/Search for Brendar
 step
@@ -42229,20 +40830,17 @@ goto 32.49,28.37 |q Shroud Hearth Barrow/Kill the Necromancer
 step
 goto 44.64,39.58
 'Open _Shroud Hearth Temple_ |q Shroud Hearth Barrow/Kill the Necromancer
-|tip Manually skip to the next step.
 step
 goto 61.97,51.95
 kill Jakalor |q Shroud Hearth Barrow/Kill the Necromancer
 step
 goto 55.94,62.32
 'Open _Shroud Hearth Catacombs_ |q Shroud Hearth Barrow/Talk to Brendar in Ivarstead
-|tip Manually skip to the next step.
 step
 goto 33.38,73.76 |q Shroud Hearth Barrow/Talk to Brendar in Ivarstead
 step
 goto 44.95,77.26
 'Open _The Rift_ |q Shroud Hearth Barrow/Talk to Brendar in Ivarstead
-|tip Manually skip to the next step.
 step
 goto therift_base 10.66,31.58
 talk Brendar
@@ -42262,7 +40860,7 @@ goto 9.84,29.55
 talk Mizrali |q Where the Frostheart Grows/Deliver the Frostheart Blossom to Mizrali
 step
 goto 9.81,29.20
-|tip Located upstairs, on the exterior balcony.
+|tip Go upstairs, outside on the balcony.
 talk Odvild Wealdwalker
 turnin Where the Frostheart Grows
 step
@@ -42270,7 +40868,6 @@ goto 12.57,24.83 |q Tomb Beneath the Mountain/Use Hakra Shard on Cultist Corpse
 step
 goto 12.21,24.37
 'Open _Pinepeak Caverns_ |q Tomb Beneath the Mountain/Use Hakra Shard on Cultist Corpse
-|tip Manually skip to the next step.
 step
 goto pinepeakcaverns_base 57.02,16.68
 'Use _Worm Slayer_ |q Tomb Beneath the Mountain/Use Hakra Shard on Cultist Corpse
@@ -42309,7 +40906,6 @@ goto 43.09,49.65 |q Tomb Beneath the Mountain/Destroy Urn of Shor
 step
 goto 35.74,51.28
 'Open _Pinepeak Caverns_ |q Tomb Beneath the Mountain/Destroy Urn of Shor
-|tip Manually skip to the next step.
 step
 goto 34.78,60.96 |q Tomb Beneath the Mountain/Destroy Urn of Shor
 step
@@ -42322,7 +40918,6 @@ goto 44.20,51.19 |q Tomb Beneath the Mountain/Defeat Hakra
 step
 goto 33.54,37.80
 'Open _Hakra's Tomb_ |q Tomb Beneath the Mountain/Defeat Hakra
-|tip Manually skip to the next step.
 step
 goto 36.51,28.79
 kill Hakra |q Tomb Beneath the Mountain/Defeat Hakra
@@ -42331,11 +40926,9 @@ goto 43.24,20.00 |q Tomb Beneath the Mountain/Talk to Hakra Outside
 step
 goto 50.65,12.34
 'Open _Pinepeak Caverns_ |q Tomb Beneath the Mountain/Talk to Hakra Outside
-|tip Manually skip to the next step.
 step
 goto 64.90,17.46
 'Open _The Rift_ |q Tomb Beneath the Mountain/Talk to Hakra Outside
-|tip Manually skip to the next step.
 step
 goto therift_base 12.37,25.77
 talk Nila Belavel
@@ -42380,7 +40973,6 @@ turnin To Taarengrav
 step
 goto 12.59,40.73
 talk Narir |q The Shackled Guardian/Talk to Narir |future
-|tip Manually skip to the next step.
 step
 goto 13.03,41.08
 |tip It is inside the tent.
@@ -42394,7 +40986,6 @@ kill Worm Cult enemies
 step
 goto 10.97,45.12
 'Use _Skyshard_ |q The Shackled Guardian/Find Kireth Vanos
-|tip Manually skip to the next step.
 step
 goto 10.47,43.73
 |tip Inside the tent.
@@ -42402,14 +40993,12 @@ talk Kireth Vanos |q The Shackled Guardian/Find Kireth Vanos
 step
 goto 11.32,42.82
 'Open _Taarengrav Barrow_ |q The Shackled Guardian/Investigate the Taarengrav Barrow
-|tip Manually skip to the next step.
 step
 goto taarengrav_base 72.84,18.13
 talk Valdur |q The Shackled Guardian/Investigate the Taarengrav Barrow
 step
 goto 63.09,47.01
 'Open _Taarengrav Barrow_ |q The Shackled Guardian/Find a Way to Go Deeper into the Barrow
-|tip Manually skip to the next step.
 step
 goto 72.81,71.80 |q The Shackled Guardian/Find a Way to Go Deeper into the Barrow
 step
@@ -42420,7 +41009,6 @@ step
 goto 39.08,48.80
 |tip Go upstairs.
 'Open _Taarengrav Barrow_ |q The Shackled Guardian/Find a Way to Go Deeper into the Barrow
-|tip Manually skip to the next step.
 step
 goto 37.24,38.53
 talk Daneras |q The Shackled Guardian/Find a Way to Go Deeper into the Barrow
@@ -42429,11 +41017,9 @@ step
 step
 goto 32.46,38.55
 'Use _Door_ |q The Shackled Guardian/Solve the Door Puzzle
-|tip Manually skip to the next step.
 step
 goto 45.64,38.94
 'Use _Door_ |q The Shackled Guardian/Solve the Door Puzzle
-|tip Manually skip to the next step.
 step
 goto 39.02,32.31
 'Use _Door_ |q The Shackled Guardian/Solve the Door Puzzle
@@ -42444,7 +41030,6 @@ kill Chental Heartwound |q The Shackled Guardian/Stop the Ritual
 step
 goto 44.93,16.65
 'Open _Taarengrav Barrow_ |q The Shackled Guardian/Talk to Valdur
-|tip Manually skip to the next step.
 step
 goto 53.91,23.51
 talk Valdur
@@ -42453,7 +41038,6 @@ accept To Honrich Tower
 step
 'Open _The Rift_ Map
 'Travel to _Nimalten_ |q The Farmer's Champion |future
-|tip Manually skip to the next step.
 step
 goto therift_base 20.94,46.27
 'Examine _Myths of Sheogorath, Vol. 2_ |lorebook Myths of Sheogorath, Vol. 2/1/14/6
@@ -42480,7 +41064,6 @@ talk Centurion Gjakil |q The Farmer's Champion/Find Gjakil
 step
 goto 31.93,37.85
 'Use _Skyshard_ |q Soul Harvest/.*Release Souls from Geodes.* |count 3
-|tip Manually skip to the next step.
 step
 goto 33.08,37.15
 'Use _Animus Geode_ |q Soul Harvest/.*Release Souls from Geodes.* |count 3
@@ -42491,7 +41074,6 @@ talk Fridda |q The Farmer's Champion/Find Fridda
 step
 goto 32.18,39.48
 'Open _Cave_ |q The Farmer's Champion/Find Gretsine
-|tip Manually skip to the next step.
 step
 goto 32.95,41.42
 talk Gretsine |q The Farmer's Champion/Find Gretsine
@@ -42505,7 +41087,6 @@ turnin Soul Harvest
 step
 goto 33.47,41.18
 'Open _The Rift_ |q The Farmer's Champion/Talk to Centurion Gjakil
-|tip Manually skip to the next step.
 step
 goto 33.88,42.04
 talk Centurion Gjakil |q The Farmer's Champion/Talk to Centurion Gjakil
@@ -42529,7 +41110,6 @@ goto 36.50,47.43
 step
 goto 33.02,51.33
 'Use _Skyshard_ |q Shattered Hopes |future
-|tip Manually skip to the next step.
 step
 goto 39.22,51.00
 talk Scout Fenrir
@@ -42615,11 +41195,9 @@ goto 71.01,76.97
 step
 goto 70.93,74.08
 'Open _Arcwind Point Ruins_ |q Shattered Hopes/Find Thallik Wormfather
-|tip Manually skip to the next step.
 step
 '_Follow the path down:_
 'Open _Sinmur's Tomb_ |q Shattered Hopes/Kill Thallik Wormfather |future
-|tip Manually skip to the next step.
 step
 '_In the middle of the room:_
 kill Draugr
@@ -42634,7 +41212,6 @@ step
 step
 '_On the stone stage area:_
 'Use _Portal to Honrich Tower_ |q Shattered Hopes/Enter the Portal to Honrich Tower
-|tip Manually skip to the next step.
 step
 goto therift_base 41.28,52.46
 talk Jorunn the Skald-King
@@ -42664,7 +41241,6 @@ step
 goto 28.60,46.99
 'Use _Ragged Hills_
 'Travel to _Honrich Tower_ |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 goto 42.46,53.54 |q Into the Outside |future
 step
@@ -42674,20 +41250,17 @@ accept Into the Outside
 step
 goto 39.26,56.28
 'Use _Skyshard_ |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 goto 39.26,56.29
 'Examine _Dwemer Inquiries Volume II_ |lorebook Dwemer Inquiries Volume II/1/12/14
 step
 goto 38.36,57.37
 'Open _Avanchnzel_ |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 goto avancheznel_base 09.67,25.56 |q Aiding Sigunn/Find Salvageable Goods
 step
 goto 10.53,63.30
 'Use _Skyshard_ |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 goto 24.23,58.04 |q Aiding Sigunn/Find Salvageable Goods
 step
@@ -42695,11 +41268,9 @@ goto 36.89,72.31 |q Aiding Sigunn/Find Salvageable Goods
 step
 goto 51.83,55.19
 kill Thzallek Eft |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 'Open _The Rift_ Map
 'Travel to _Honrich Tower_ |q Aiding Sigunn/Find Salvageable Goods
-|tip Manually skip to the next step.
 step
 goto therift_base 47.44,55.84
 |tip Under the bridge.
@@ -42810,7 +41381,6 @@ turnin A Ritual in Smokefrost Peaks
 step
 'Open _The Rift_ Map
 'Travel to _Skald's Retreat_ |q Blood Upon the Soil |future
-|tip Manually skip to the next step.
 step
 goto 66.09,57.22
 talk Sergeant Jorald
@@ -42847,7 +41417,6 @@ talk Raerana Frostmoon |q Blood Upon the Soil/Talk to Raerana about the Letter
 step
 goto 66.16,57.28
 talk Raerana Frostmoon |q Blood Upon the Soil/Search Cave Southwest of Farmstead
-|tip Manually skip to the next step.
 step
 goto 62.80,60.66 |q Blood Upon the Soil/Search Cave Southwest of Farmstead
 step
@@ -42884,7 +41453,6 @@ talk Itan-Nur
 step
 goto 41.73,56.68
 'Open _Warehouse_ |q Into the Outside/Confront Giruss
-|tip Manually skip to the next step.
 step
 goto 44.32,51.77
 talk Giruss |q Into the Outside/Confront Giruss
@@ -42892,7 +41460,6 @@ talk Giruss |q Into the Outside/Confront Giruss
 step
 goto 41.70,56.52
 'Open _Riften_ |q Into the Outside/Find Malsia and the Artifacts
-|tip Manually skip to the next step.
 step
 goto 37.87,56.65 |q Into the Outside/Find Malsia and the Artifacts
 step
@@ -42904,7 +41471,6 @@ accept All's Fair
 step
 goto riften_base 54.42,20.99
 'Use _Water Bucket_ |q In His Wake/.*Put Out Fires.*
-|tip Manually skip to the next step.
 step
 goto 35.07,25.15
 'Burn _Corpse_ |q In His Wake/.*Burn Corpses.*
@@ -42955,20 +41521,17 @@ step
 goto 71.17,79.38
 talk Homeless Citizen |q Pulled Under/Uncover the Worm Cult Plot
 kill Zombie and Search
-|tip Manually skip to the next step.
 step
 goto 72.96,83.93 |q Pulled Under/Uncover the Worm Cult Plot
 step
 goto 85.42,64.12
 'Search _Zombie_ |q Pulled Under/Uncover the Worm Cult Plot
-|tip Manually skip to the next step.
 step
 goto 72.96,83.93 |q Pulled Under/Uncover the Worm Cult Plot
 step
 goto 44.36,65.36
 'Use _Rack of Fish_
 kill Zombie and Search |q Pulled Under/Uncover the Worm Cult Plot
-|tip Manually skip to the next step.
 step
 goto 26.44,53.45
 'Uncover the _Worm Cult Plot_ |q Pulled Under/Uncover the Worm Cult Plot
@@ -43003,7 +41566,6 @@ talk Aelif |q Will of the Council/Talk to Aelif
 step
 goto 60.03,85.44
 'Use _Portal to Earth Forge_ |q Will of the Council/Enter Portal to the Earth Forge |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto theearthforge_base 41.72,24.17
@@ -43024,7 +41586,6 @@ goto 39.03,24.29
 step
 goto 39.70,24.47
 'Use _Portal to Halls of Submission_ |q Will of the Council/Enter Portal to Halls of Submission |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto hallsofsubmission_base 10.69,30.51 |q Will of the Council/Explore the Halls |future
@@ -43039,17 +41600,14 @@ goto 19.79,38.78
 step
 goto 19.80,43.17
 'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 18.94,49.00
 'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 37.24,48.56
 'Open _Outer Courtyard_ |q Will of the Council/Confront Sees-All-Colors |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 65.33,50.42
@@ -43059,17 +41617,14 @@ step
 goto 65.33,50.42
 |tip Watch the dialogue.
 talk Sees-All-Colors |q Will of the Council/Decide the Fate of Sees-All-Colors
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 66.57,67.06
 'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 88.49,52.31
 'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 69.28,28.33
@@ -43094,7 +41649,6 @@ talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir |future
 step
 goto 38.85,22.15
 talk Merric at-Aswala |q Will of the Council/Talk to Countess Hakruba
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 39.42,24.98
@@ -43118,118 +41672,6 @@ talk Merric at-Aswala |q Will of the Council/Talk to Merric
 step
 goto 73.44,45.35
 'Use _Portal to the Guildhall_ |q Will of the Council/Return to the Guild Hall |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto theearthforge_base 73.60,40.98 |q Will of the Council/Follow Aelif into the Forge |future
-|only Ebonheart Pact
-step
-goto 38.28,24.15
-|tip Follow Aelif.
-talk Merric at-Aswala |q Will of the Council/Talk to Merric
-|only Ebonheart Pact
-step
-goto 40.61,24.33
-'Wait for _Aelif_ |q Will of the Council/Wait for Aelif
-|only Ebonheart Pact
-step
-goto 39.03,24.29
-'Take _Prismatic Weapon_ |q Will of the Council/Take the Prismatic Weapon
-|only Ebonheart Pact
-step
-goto 39.70,24.47
-'Use _Portal to Halls of Submission_ |q Will of the Council/Enter Portal to Halls of Submission |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto hallsofsubmission_base 10.69,30.51 |q Will of the Council/Explore the Halls |future
-|only Ebonheart Pact
-step
-goto 16.82,24.50 |q Will of the Council/Explore the Halls
-|only Ebonheart Pact
-step
-goto 19.79,38.78
-'Open _Halls of Submission_ |q Will of the Council/Explore the Halls
-|only Ebonheart Pact
-step
-goto 19.80,43.17
-'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 18.94,49.00
-'Use _Crystal_ |q Will of the Council/Follow Aelif's Instructions
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 37.24,48.56
-'Open _Outer Courtyard_ |q Will of the Council/Confront Sees-All-Colors |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 65.33,50.42
-talk Sees-All-Colors |q Will of the Council/Confront Sees-All-Colors
-|only Ebonheart Pact
-step
-goto 65.33,50.42
-|tip Watch the dialogue.
-talk Sees-All-Colors |q Will of the Council/Decide the Fate of Sees-All-Colors
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 66.57,67.06
-'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 88.49,52.31
-'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 69.28,28.33
-'Destroy _Font Pinion_ |q Will of the Council/Shut Down the Blood Fonts
-|only Ebonheart Pact
-step
-goto 67.99,48.11
-kill Aelif |q Will of the Council/Kill Aelif
-|only Ebonheart Pact
-step
-goto 66.27,48.60
-talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir Iceblade
-|only Ebonheart Pact
-step
-goto 66.86,50.04
-'Destroy _Mortuum Vivicus_ |q Will of the Council/Destroy the Mortuum Vivicus
-|only Ebonheart Pact
-step
-goto theearthforge_base 39.03,22.38
-talk Jofnir Iceblade |q Will of the Council/Talk to Jofnir |future
-|only Ebonheart Pact
-step
-goto 38.85,22.15
-talk Merric at-Aswala |q Will of the Council/Talk to Countess Hakruba
-|tip Manually skip to the next step.
-|only Ebonheart Pact
-step
-goto 39.42,24.98
-talk Countess Hakruba |q Will of the Council/Talk to Countess Hakruba
-|only Ebonheart Pact
-step
-goto 39.61,24.38
-'Observe the _Council's Justice_ |q Will of the Council/Observe the Council's Justice
-|only Ebonheart Pact
-step
-goto 72.77,26.21 |q Will of the Council/Follow Merric out of the Earth Forge
-|only Ebonheart Pact
-step
-goto 73.56,44.07
-talk Merric at-Aswala |q Will of the Council/Talk to Merric |future
-|only Ebonheart Pact
-step
-goto 73.44,45.35
-'Use _Portal to the Guildhall_ |q Will of the Council/Return to the Guild Hall |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto riften_base 61.54,85.22
@@ -43240,12 +41682,10 @@ step
 goto 72.39,53.95
 'Use _Riften_
 'Travel to _The Harborage_ in Stonefalls |q Shadow of Sancre Tor/Enter the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.40,36.60
 'Open _The Harborage_ |q Shadow of Sancre Tor/Enter the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -43262,12 +41702,14 @@ goto 62.30,38.95
 step
 goto 61.86,31.86
 'Use _Portal to Sancre Tor_ |q Shadow of Sancre Tor/Enter Portal to Sancre Tor |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto sancretor1_base 44.88,67.60
-|tip Watch the dialogue.
-talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan |future
+goto sancretor1_base 45.16,65.23
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco |future
+|only Ebonheart Pact
+step
+goto 44.88,67.60
+talk Sai Sahan |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Ebonheart Pact
 step
 goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
@@ -43275,17 +41717,22 @@ goto 37.29,84.07 |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
 step
 goto 47.97,91.18
 'Open _Sancre Tor Interior_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto sancretor2_base 59.22,89.65
 'Open _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto sancretor3_base 45.64,54.13
-|tip Watch the dialogue.
-kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions |future
+goto sancretor3_base 40.56,54.36
+'Go to the _Sancre Tor Inner Chamber_ |q Shadow of Sancre Tor/Go to Sancre Tor Inner Chamber
+|only Ebonheart Pact
+step
+goto 40.56,54.36
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Ebonheart Pact
+step
+goto 45.64,54.13
+kill the enemies that appear |q Shadow of Sancre Tor/Defeat Mannimarco's Minions
 |only Ebonheart Pact
 step
 goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
@@ -43293,13 +41740,18 @@ goto 74.92,56.11 |q Shadow of Sancre Tor/Continue to the Inner Courtyard
 step
 goto 86.10,44.71
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
-goto sancretor4_base 52.55,60.97
-|tip Watch the dialogue.
-talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan |future
-|tip Manually skip to the next step.
+goto sancretor4_base 46.41,67.70
+'Continue to the _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Inner Courtyard
+|only Ebonheart Pact
+step
+goto 46.48,63.06
+'Wait for _Sai to Catch His Breath_ |q Shadow of Sancre Tor/Wait for Sai to Catch His Breath
+|only Ebonheart Pact
+step
+goto 52.55,60.97
+talk Lyris Titanborn |q Shadow of Sancre Tor/Talk to Sai Sahan
 |only Ebonheart Pact
 step
 goto 45.85,61.24
@@ -43328,7 +41780,6 @@ goto 54.61,35.96 |q Shadow of Sancre Tor/Go to the Reman Vault
 step
 goto 89.94,51.33
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Go to the Reman Vault
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto sancretor4_base 68.49,49.26 |q Shadow of Sancre Tor/Go to the Reman Vault
@@ -43340,7 +41791,6 @@ goto 80.68,65.81
 step
 goto sancretor5_base 61.32,40.31
 'Use _3, 1, 2_ |q Shadow of Sancre Tor/Consecrate the Shrine in the Reman Vault
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 37.81,68.52
@@ -43352,21 +41802,26 @@ goto 58.23,65.50 |q Shadow of Sancre Tor/Continue to the Vault Antechamber
 step
 goto 49.95,13.37
 'Open _Inner Courtyard_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto sancretor4_base 52.54,11.46
 'Open _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto sancretor7_base 50.37,62.10
-kill the waves of enemies that attack you |q Shadow of Sancre Tor/Defeat the Undead |future
+'Continue to the _Vault Antechamber_ |q Shadow of Sancre Tor/Continue to the Vault Antechamber
+|only Ebonheart Pact
+step
+goto 50.37,62.10
+'Confront _Mannimarco_ |q Shadow of Sancre Tor/Confront Mannimarco
+|only Ebonheart Pact
+step
+goto 50.37,62.10
+'Defeat the _Undead_ |q Shadow of Sancre Tor/Defeat the Undead
 |only Ebonheart Pact
 step
 goto 57.35,43.53
 'Open _Gate_ |q Shadow of Sancre Tor/Enter the Vault of Kings
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 33.07,18.65
@@ -43386,12 +41841,11 @@ kill Mannimarco |q Shadow of Sancre Tor/Defeat Mannimarco
 |only Ebonheart Pact
 step
 goto 23.53,50.60
-'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Take the Amulet of Kings
+'Take _Amulet of Kings_ |q Shadow of Sancre Tor/Collect the Amulet of Kings
 |only Ebonheart Pact
 step
 goto 18.72,50.49
 'Use _Portal to Harborage_ |q Shadow of Sancre Tor/Return to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -43401,13 +41855,11 @@ turnin Shadow of Sancre Tor
 step
 'Open _The Rift_ Map
 'Travel to _Riften_ |q The Mad God's Bargain/Talk to Valaste
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto riften_base 78.96,61.93
 |tip Inside the Mages Guild.
 'Open _Ritual Room_ |q The Mad God's Bargain/Talk to Valaste
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 78.19,60.82
@@ -43434,17 +41886,24 @@ goto 76.62,61.07
 talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor
 |only Ebonheart Pact
 step
+goto 76.59,61.14
+'Wait for _Shalidor_ |q The Mad God's Bargain/Wait for Shalidor
+|only Ebonheart Pact
+step
 goto 77.00,61.18
 'Use _Portal to Eyevea_ |q The Mad God's Bargain/Enter Portal to Eyevea  |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto eyevea_base 83.99,37.81
 talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor |future
 |only Ebonheart Pact
 step
+goto 53.04,48.46
+'Find _Shalidor_ |q The Mad God's Bargain/Find Shalidor at the Guild Hall
+|only Ebonheart Pact
+step
 goto 52.45,48.39
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Ebonheart Pact
 step
 goto 52.98,47.93
@@ -43459,7 +41918,7 @@ kill Tazzak
 'Take _Crystal_ |q The Mad God's Bargain/Close the Southeast Portal
 |only Ebonheart Pact
 step
-goto 82.00,60.35 |q The Mad God's Bargain/Close the Northeast Portal
+goto 81.63,60.19 |q The Mad God's Bargain/Close the Northeast Portal
 |only Ebonheart Pact
 step
 goto 69.35,25.80
@@ -43499,17 +41958,22 @@ talk Arch-Mage Shalidor |q The Mad God's Bargain/Talk to Shalidor
 step
 goto 51.62,48.25
 'Open _Mages Guild Hall_ |q The Mad God's Bargain/Enter the Guildhall |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 47.60,47.39
-|tip Watch the dialogue.
-kill Haskill |q The Mad God's Bargain/Defeat Haskill |future
+'Confront _Sheogorath_ |q The Mad God's Bargain/Confront Sheogorath |future
+|only Ebonheart Pact
+step
+goto 47.60,47.39
+kill Haskill |q The Mad God's Bargain/Defeat Haskill
+|only Ebonheart Pact
+step
+goto 46.78,47.24
+'Watch the _Confrontation_ |q The Mad God's Bargain/Watch the Confrontation
 |only Ebonheart Pact
 step
 goto 46.29,47.35
-|tip Watch the dialogue.
-talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath |future
+talk Sheogorath |q The Mad God's Bargain/Talk to Sheogorath
 |only Ebonheart Pact
 step
 goto 46.84,47.20
@@ -43518,6 +41982,7 @@ turnin The Mad God's Bargain
 |only Ebonheart Pact
 step
 goto 52.70,48.52
+|tip Go Outside.
 talk Arch-Mage Shalidor
 accept The Arch-Mage's Boon
 |only Ebonheart Pact
@@ -43535,12 +42000,10 @@ step
 goto 86.40,35.84
 'Use _Eyevea_
 'Travel to _The Harborage_ in Stonefalls |q Council of the Five Companions/Go to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.40,36.60
 'Open _The Harborage_ |q Council of the Five Companions/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.13,38.60
@@ -43579,7 +42042,6 @@ turnin Council of the Five Companions
 step
 'Open _The Rift_ Map
 'Travel to _Riften_ |q To the King/Talk to Jorunn the Skald-King
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto riften_base 70.87,53.60
@@ -43596,11 +42058,9 @@ goto therift_base 72.58,45.20 |q Finding Winter's Hammer/Recover Winter's Hammer
 step
 goto riften_base 79.65,18.79
 'Use _Skyshard_ |q Finding Winter's Hammer/Recover Winter's Hammer
-|tip Manually skip to the next step.
 step
 goto therift_base 71.99,41.30
 'Open _Fort Greenwall_ |q Finding Winter's Hammer/Recover Winter's Hammer
-|tip Manually skip to the next step.
 step
 goto 73.03,40.27
 kill Narrek the Ravager
@@ -43608,7 +42068,6 @@ kill Narrek the Ravager
 step
 goto 70.85,40.50
 'Open _Fort Greenwall_ |q Drink, Drink, and Be Merry |future
-|tip Manually skip to the next step.
 step
 goto fortgreenwall_base 33.25,53.73
 'Examine _Suspicious Keg_
@@ -43618,23 +42077,19 @@ goto 33.25,53.73
 'Examine _Suspicious Keg_ |q Drink, Drink, and Be Merry/Take Wine to an Alchemist in Riften
 'Choose _<Put the bottle away.>_
 'Choose _<Put the bottle away.>_
-|tip Manually skip to the next step.
 step
 goto 53.19,45.19
 |tip Drop down the hole in the floor.
 'Use _Skyshard_ |q Drink, Drink, and Be Merry/Take Wine to an Alchemist in Riften
-|tip Manually skip to the next step.
 step
 goto 45.19,67.53
 'Examine _Dwemer Inquiries Volume I_ |lorebook Dwemer Inquiries Volume I/1/12/13
 step
 goto 67.85,82.48
 kill Uggurek the Vile |q Drink, Drink, and Be Merry/Take Wine to an Alchemist in Riften
-|tip Manually skip to the next step.
 step
 goto 37.13,79.49
 'Open _Fort Greenwall_ |q Drink, Drink, and Be Merry/Take Wine to an Alchemist in Riften
-|tip Manually skip to the next step.
 step
 goto 33.25,53.73
 'Examine _Suspicious Keg_ |q Drink, Drink, and Be Merry/Take Wine to an Alchemist in Riften
@@ -43652,7 +42107,6 @@ step
 goto 72.44,53.74
 'Use _Riften_
 'Travel to _Fallowstone Hall_ |q Finding Winter's Hammer/Return Winter's Hammer to Sage Svari
-|tip Manually skip to the next step.
 step
 goto therift_base 59.08,28.32 |q Finding Winter's Hammer/Return Winter's Hammer to Sage Svari
 step
@@ -43664,7 +42118,6 @@ step
 goto 61.57,31.13
 'Use _Fallowstone Hall_
 'Travel to _Honrich Tower_ |q Returning Winter's Bite/Recover Winter's Bite at Faldar's Tooth
-|tip Manually skip to the next step.
 step
 goto 51.31,48.11 |q Returning Winter's Bite/Recover Winter's Bite at Faldar's Tooth
 step
@@ -43679,7 +42132,6 @@ step
 goto 49.81,46.77
 |tip Inside the crumbled tower.
 'Open _Faldar's Tooth_ |q Beneath the Surface |future
-|tip Manually skip to the next step.
 step
 goto ebonmeretower_base 48.50,19.42 |q Beneath the Surface |future
 step
@@ -43687,7 +42139,6 @@ goto 37.71,18.82 |q Beneath the Surface |future
 step
 goto 39.40,41.81
 'Use _Skyshard_ |q Beneath the Surface |future
-|tip Manually skip to the next step.
 step
 goto 26.08,48.67
 talk Israk Ice-Storm
@@ -43703,11 +42154,9 @@ talk Nathon Ice-Storm |q Beneath the Surface/Free Nathon
 step
 goto 53.79,83.30
 kill Rozelun |q Returning Winter's Bite/Deliver Staff to Sage Svari
-|tip Manually skip to the next step.
 step
 'Open _The Rift_ Map
 'Travel to _Fallowstone Hall_ |q Returning Winter's Bite/Deliver Staff to Sage Svari
-|tip Manually skip to the next step.
 step
 goto therift_base 58.60,29.02 |q Returning Winter's Bite/Deliver Staff to Sage Svari
 step
@@ -43749,7 +42198,6 @@ step
 goto therift_base 61.69,31.16
 'Use _Fallowstone Hall_
 'Travel to _Riften_ |q Those She Devours |future
-|tip Manually skip to the next step.
 step
 goto riften_base 50.36,71.27
 talk Israk Ice-Storm
@@ -43768,7 +42216,6 @@ talk Yngvar |q Those She Devours/Intimidate Yngvar for More Information
 step
 goto 83.57,51.16
 'Use _Skyshard_ |q River of Names |future
-|tip Manually skip to the next step.
 step
 goto 83.01,50.07
 talk Svein
@@ -43793,7 +42240,6 @@ goto 82.41,48.56
 step
 goto 83.35,49.63
 'Open _Lost Prospect_ |q Those She Devours/Search for Captain Viveka
-|tip Manually skip to the next step.
 step
 goto lostprospect_base 68.51,61.02 |q Those She Devours/Search for Captain Viveka
 step
@@ -43820,7 +42266,6 @@ talk Ysgramor |q Those She Devours/Talk to Ysgramor
 step
 goto 45.81,84.63
 'Open _The Rift_ |q Those She Devours/Talk to Captain Viveka
-|tip Manually skip to the next step.
 step
 goto therift_base 83.03,51.47
 talk Captain Viveka
@@ -43871,11 +42316,9 @@ talk Hallfrida |q Approaching Thunder/Talk to Hallfrida
 step
 goto 89.65,58.14
 talk Domar |q Approaching Thunder/.*Search Thorulf's Room.* |count 1
-|tip Manually skip to the next step.
 step
 goto 89.96,58.55
 'Use _Thorulf's Door_ |q Approaching Thunder/.*Search Thorulf's Room.*
-|tip Manually skip to the next step.
 step
 goto 89.84,58.78
 'Search _Drawers_ |q Approaching Thunder/.*Search Thorulf's Room.* |count 1
@@ -43896,7 +42339,6 @@ goto 90.52,61.27 |q Approaching Thunder/Find the Blade Bonebane
 step
 goto 94.53,62.95
 'Climb _Tower_ |q Approaching Thunder/Find the Blade Bonebane
-|tip Manually skip to the next step.
 step
 goto 94.49,62.92
 'Use _Chest_ |q Approaching Thunder/Find the Blade Bonebane
@@ -43953,7 +42395,6 @@ goto 84.27,60.07 |q A Diamond in the Root |future
 step
 goto 82.73,58.73
 'Open _Broken Helm Hollow_ |q A Diamond in the Root |future
-|tip Manually skip to the next step.
 step
 goto brokenhelm_base 23.41,22.47
 'Examine _Campfire_
@@ -43974,13 +42415,11 @@ goto 47.57,76.52 |q The Thunder Breaks/Return to the Keep
 step
 goto 56.98,70.72
 kill Skullcrusher |q The Thunder Breaks/Return to the Keep
-|tip Manually skip to the next step.
 step
 goto 67.25,76.76 |q The Thunder Breaks/Return to the Keep
 step
 goto 87.06,64.37
 'Use _Skyshard_ |q The Thunder Breaks/Return to the Keep
-|tip Manually skip to the next step.
 step
 goto 75.29,56.05 |q The Thunder Breaks/Return to the Keep
 step
@@ -43988,7 +42427,6 @@ goto 29.03,41.87 |q The Thunder Breaks/Return to the Keep
 step
 goto 20.52,15.88
 'Open _The Rift_ |q The Thunder Breaks/Return to the Keep
-|tip Manually skip to the next step.
 step
 goto therift_base 86.57,59.31 |q The Thunder Breaks/Return to the Keep
 step
@@ -44002,14 +42440,12 @@ talk Sergeant Sjarakki |q The Thunder Breaks/Talk to Sergeant Sjarakki
 step
 goto 88.60,59.38
 'Open _Cellar_ |q The Thunder Breaks/Defeat the Invaders
-|tip Manually skip to the next step.
 step
 goto 87.98,59.35
 kill Falkyn Milkeye |q The Thunder Breaks/Defeat the Invaders
 step
 goto 88.84,59.66
 'Climb _Shed_ |q The Thunder Breaks/Talk to Hallfrida
-|tip Manually skip to the next step.
 step
 goto 88.87,59.21
 talk Hallfrida |q The Thunder Breaks/Talk to Hallfrida
@@ -44043,7 +42479,6 @@ talk Veldrana |q A Walk Above the Clouds/Talk to Veldrana
 step
 goto 80.56,57.89
 'Climb _Forelhost_ |q A Walk Above the Clouds/Find the Cult Cell Leader
-|tip Manually skip to the next step.
 step
 goto 79.83,58.31
 |tip You will lose health when you are not near a fire. Make sure you use Campfires to start fires and stay close to them when possible.
@@ -44077,7 +42512,6 @@ step
 goto 77.76,59.86
 |tip Make it a Whale Runestone.
 'Use _Eagle Runestone_ |q A Walk Above the Clouds/Unseal the Entrance to the Dragon Cult Temple
-|tip Manually skip to the next step.
 step
 goto 78.02,59.64
 |tip Make it an Eagle Runestone.
@@ -44103,7 +42537,6 @@ goto 42.46,86.69
 step
 goto therift_base 78.21,62.06
 'Use _Skyshard_ |q A Walk Above the Clouds/Kill the Dragon Priest
-|tip Manually skip to the next step.
 step
 goto 77.05,60.97
 'Use _Altar to Vosis_
@@ -44114,7 +42547,6 @@ goto 77.05,60.97
 step
 goto 77.28,58.90
 'Open _Dragon Cult Temple_ |q A Walk Above the Clouds/Return to Veldrana
-|tip Manually skip to the next step.
 step
 goto forelhost_base 23.43,72.62 |q A Walk Above the Clouds/Return to Veldrana
 step
@@ -44128,11 +42560,9 @@ goto 66.43,60.49 |q A Walk Above the Clouds/Return to Veldrana
 step
 goto 53.91,78.36
 'Open _Forelhost_ |q A Walk Above the Clouds/Return to Veldrana
-|tip Manually skip to the next step.
 step
 goto therift_base 80.47,57.75
 'Open _The Rift_ |q A Walk Above the Clouds/Return to Veldrana
-|tip Manually skip to the next step.
 step
 goto 80.95,58.60
 talk Centurion Andrin
@@ -44167,7 +42597,6 @@ talk Walks-in-Ash (Mage)|q Securing the Pass/Choose Firemage |or
 step
 goto 80.16,69.20
 'Open _Trolhetta Cave_ |q Securing the Pass/Enter Trolhetta Cave
-|tip Manually skip to the next step.
 step
 goto trolhettacave_base 51.57,8.12
 'Search _Pact Soldier_
@@ -44180,7 +42609,6 @@ goto 52.76,70.90 |q Securing the Pass/Destroy the Reaper Orb |tip Follow ramp to
 step
 goto 63.19,79.88
 'Open _Trolhetta Sanctum_ |q Securing the Pass/Destroy the Reaper Orb
-|tip Manually skip to the next step.
 step
 goto 71.88,79.71
 kill Fortuna Iceheart
@@ -44188,15 +42616,12 @@ kill Fortuna Iceheart
 step
 goto 66.46,79.83
 'Open _Trolhetta Cave_ |q Worm Cult Summoner |future
-|tip Manually skip to the next step.
 step
 goto 45.31,79.80
 'Open _Trolhetta Cave_ |q Worm Cult Summoner |future
-|tip Manually skip to the next step.
 step
 goto 35.27,94.05
 'Open _Trolhetta_ |q Worm Cult Summoner |future
-|tip Manually skip to the next step.
 step
 goto therift_base 80.14,78.54 |q Worm Cult Summoner |future
 step
@@ -44217,18 +42642,15 @@ turnin Worm Cult Summoner
 step
 goto 81.09,76.42
 'Open _Trolhetta Sanctum_ |q Securing the Pass/Destroy the Necrosis Orb
-|tip Manually skip to the next step.
 step
 goto 82.25,76.62
 'Destroy _Necrosis Orb_ |q Securing the Pass/Destroy the Necrosis Orb
 step
 goto 81.47,76.60
 'Open _Trolhetta_ |q Securing the Pass/Talk to Vigrod Wraithbane
-|tip Manually skip to the next step.
 step
 goto 80.42,75.66
 'Open _Trolhetta Summit_ |q Securing the Pass/Talk to Vigrod Wraithbane
-|tip Manually skip to the next step.
 step
 goto 78.42,75.02
 wayshrine Trolhetta Summit
@@ -44240,7 +42662,6 @@ accept Stomping Sinmur
 step
 goto 78.02,74.78
 'Open _Trolhetta Summit_ |q Stomping Sinmur/Enter Trolhetta Summit |future
-|tip Manually skip to the next step.
 step
 goto trolhettasummit_base 25.63,50.00
 talk Jorunn the Skald-King |q Stomping Sinmur/Talk to Jorunn the Skald-King |future
@@ -44261,7 +42682,6 @@ talk Jorunn the Skald-King |q Stomping Sinmur/Talk to Jorunn the Skald-King
 step
 goto 21.02,50.01
 'Open _Trolhetta_ |q Stomping Sinmur/Exit Trolhetta |future
-|tip Manually skip to the next step.
 step
 goto therift_base 78.34,74.72
 talk Vigrod Wraithbane |q Stomping Sinmur/Talk to Vigrod Wraithbane |future
@@ -44273,7 +42693,6 @@ step
 goto 78.38,75.01
 'Use _Trolhetta Summit_
 'Travel to _Trolhetta_ |q Names of the Fallen/Talk to Narir
-|tip Manually skip to the next step.
 step
 goto 80.05,68.10
 talk Narir
@@ -44309,7 +42728,6 @@ turnin Ritual at the Dragonshrine
 step
 goto 70.06,62.37
 'Use _Portal_ |q River of Names/Deliver Signet Ring in Riften
-|tip Manually skip to the next step.
 step
 goto riften_base 48.90,64.67
 talk Hadriss |q River of Names/Deliver Signet Ring in Riften
@@ -44339,7 +42757,6 @@ step
 goto 72.39,53.94
 'Use _Riften_
 'Travel to _Skald's Retreat_ |q Lost Companions/Find Rigvar
-|tip Manually skip to the next step.
 step
 goto therift_base 58.26,60.72
 talk Rigvar |q Lost Companions/Find Rigvar
@@ -44354,7 +42771,6 @@ step
 goto 42.03,51.84
 'Use _Honrich Tower_ Waysrhine
 'Travel to _Geirmund's Hall_ |q Redguard on the Run/Visit the Horker's Tusk in Ivarstead
-|tip Manually skip to the next step.
 step
 goto 10.41,31.30
 |tip Inside the building.
@@ -44369,7 +42785,6 @@ step
 goto 15.30,27.36
 'Use _Geirmund's Hall_
 'Travel to _Riften_ |q Redguard on the Run/Return to Gorgath Deadeye in Riften
-|tip Manually skip to the next step.
 step
 goto riften_base 67.47,52.27
 talk Gorgath Deadeye
@@ -44378,7 +42793,6 @@ step
 goto 71.97,53.61
 'Use _Riften_
 'Travel to _Trolhetta_ |q Lost Companions/Talk to Snorrvild
-|tip Manually skip to the next step.
 step
 goto therift_base 86.42,63.14
 |tip Inside the tower.
@@ -44388,7 +42802,6 @@ step
 goto 81.19,65.07
 'Use _Trolhetta_
 'Travel to _Mourhold_ in Deshaan |q Messages Across Tamriel/Talk to Thrush in Mournhold
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto mournhold_base 34.97,55.51
@@ -44406,7 +42819,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 goto 35.59,55.59
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 '_Go towards the throne in front of you:_
@@ -44423,7 +42835,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Go to the opposite end of the room:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 '_Go towards the throne in front of you:_
@@ -44441,7 +42852,6 @@ talk Vanus Galerion |q Messages Across Tamriel/Talk to Vanus Galerion
 step
 '_Run back towards the place you came in, opposite of the throne:_
 'Use _Portal to Alliance Capital_ |q Messages Across Tamriel/Enter Vanus Galerion's Portal |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 52.20,71.15
@@ -44456,18 +42866,16 @@ goto 52.04,70.85
 step
 goto 52.04,70.85
 'Use _Portal to Stirk_ |q The Weight of Three Crowns/Enter Portal to Stirk |future
-|tip Manually skip to the next step. |next LEVELING\\Coldharbour
+|next LEVELING\\Coldharbour
 |only Ebonheart Pact
 step
 goto therift_base 81.19,65.07
 'Use _Trolhetta_
 'Travel to _The Harborage_ in Auridon |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.87
 'Open _The Harborage_ |q Cadwell's Silver/Return to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 73.98,22.34
@@ -44483,12 +42891,10 @@ step
 goto therift_base 81.19,65.07
 'Use _Trolhetta_
 'Travel to _The Harborage_ in Glenumbra |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.49,79.27
 'Open _The Harborage_ |q Cadwell's Gold/Talk to Cadwell at the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 54.79,69.80
@@ -44550,13 +42956,11 @@ talk Vanus Galerion |q The Weight of Three Crowns/Talk to Vanus Galerion
 step
 goto 66.83,54.67
 'Open _Portal Valley_ |q The Weight of Three Crowns/Enter the Portal Valley
-|tip Manually skip to the next step.
 step
 goto 78.60,68.38 |q The Weight of Three Crowns/Enter the Portal Valley
 step
 goto 78.60,68.38
 talk Vanus Galerion |q The Weight of Three Crowns/Wait for Portal |future
-|tip Manually skip to the next step.
 step
 goto 80.01,68.59
 'Use _Portal to Coldharbour_ |q The Weight of Three Crowns/Take Portal to Coldharbour |future
@@ -44593,14 +42997,12 @@ step
 goto 41.47,62.53
 |tip Drop down.
 'Use _Skyshard_ |q Truth, Lies, and Prisoners/Talk to Skordo
-|tip Manually skip to the next step.
 step
 goto 41.41,61.41
 talk Skordo the Knife |q Truth, Lies, and Prisoners/Talk to Skordo
 step
 goto 40.57,61.99
 talk Lyranth |q Truth, Lies, and Prisoners/.*Rescue Sinfay, Borgath, and Vikord Skullcleaver.* |count 1
-|tip Manually skip to the next step.
 step
 goto 40.68,63.55
 'Find _Borgath_ |q Truth, Lies, and Prisoners/.*Rescue Sinfay, Borgath, and Vikord Skullcleaver.* |count 1
@@ -44634,11 +43036,9 @@ goto 78.34,44.22 |q Truth, Lies, and Prisoners/Talk to Captain Eilram
 step
 goto 17.78,54.67
 'Open _Tower of Lies_ |q Truth, Lies, and Prisoners/Talk to Captain Eilram
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 37.19,61.97
 talk Lyranth |q Truth, Lies, and Prisoners/Talk to Captain Eilram
-|tip Manually skip to the next step.
 step
 goto 38.09,62.80
 |tip Run up the wooden ramp.
@@ -44706,20 +43106,17 @@ goto 42.21,73.89
 step
 goto 45.49,73.80
 'Use _Skyshard_ |q Through the Daedric Lens/.*Destroy the Daedric Lenses.* |count 1
-|tip Manually skip to the next step.
 step
 goto 40.05,75.66
 'Destroy _Daedric Lens_ |q Through the Daedric Lens/.*Destroy the Daedric Lenses.* |count 1
 step
 goto 42.27,78.79
 'Open _The Grotto of Depravity_ |q The Lost Lute |future
-|tip Manually skip to the next step.
 step
 goto depravedgrotto_base 71.42,11.41 |q The Lost Lute |future
 step
 goto 28.23,26.73
 'Use _Skyshard_ |q The Lost Lute |future
-|tip Manually skip to the next step.
 step
 goto 28.35,33.98 |q The Lost Lute |future
 step
@@ -44735,7 +43132,6 @@ goto 49.32,80.21 |q The Lost Lute |future |tip Go upstairs.
 step
 goto 72.07,58.05
 kill Nerazakan |q The Lost Lute |future
-|tip Manually skip to the next step.
 step
 goto 77.75,57.90
 'Examine _Idria's Lute_
@@ -44745,7 +43141,6 @@ goto 53.78,45.18 |q The Lost Lute/Find Minstrel Idria |tip Drop Down carefully h
 step
 goto 82.25,27.97
 'Open _Coldharbour_ |q The Lost Lute/Find Minstrel Idria
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 39.88,78.14
 |tip She walks up to you.
@@ -44790,12 +43185,10 @@ step
 goto 31.48,83.26
 'Use _Statue of Time_ |q Wisdom of the Ages/Place the Gems
 'Choose _<Place the Gem of Preservation.>_
-|tip Manually skip to the next step.
 step
 goto 31.58,83.26
 'Use _Statue of Life_ |q Wisdom of the Ages/Place the Gems
 'Choose _<Place the Gem of Endurance.>_
-|tip Manually skip to the next step.
 step
 goto 31.48,83.16
 'Use _Statue of the Unknown_ |q Wisdom of the Ages/Place the Gems
@@ -44815,40 +43208,32 @@ goto 31.51,79.56 |q Wisdom of the Ages/Enter Sap Collection Facility
 step
 goto 31.51,78.76
 'Open _North Pyramid_ |q Wisdom of the Ages/Enter Sap Collection Facility
-|tip Manually skip to the next step.
 step
 goto hajuxith_base 18.04,40.35 |q Wisdom of the Ages/Enter Sap Collection Facility
 step
 goto 31.70,41.78
 'Open _Hist Sap Chamber_ |q Wisdom of the Ages/Enter Sap Collection Facility
-|tip Manually skip to the next step.
 step
 goto 66.01,52.02
 'Enter _Sap Collection Facility_ |q Wisdom of the Ages/Enter Sap Collection Facility
 step
 goto 75.41,60.27
 'Take _Treated Wood_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 72.39,59.35
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 77.22,55.49
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 86.03,59.37
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 87.61,44.94
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 77.24,48.10
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
-|tip Manually skip to the next step.
 step
 goto 72.51,44.96
 'Burn _Hist Sap Vat_ |q Wisdom of the Ages/Overheat the Sap Vats
@@ -44903,7 +43288,6 @@ goto 72.89,47.18
 step
 goto 67.32,12.81
 'Open _Library of Dusk_ |q The Library of Dusk/Enter the Library of Dusk |future
-|tip Manually skip to the next step.
 step
 goto libraryofdusk_base 20.59,66.01 |q The Library of Dusk/Find Raynor Vanos |future
 step
@@ -44916,7 +43300,6 @@ talk Raynor Vanos |q The Library of Dusk/Talk to Raynor Vanos |future
 step
 goto 10.28,65.75
 talk Raynor Vanos |q The Library of Dusk/Find Lady Clarisse Laurent |future
-|tip Manually skip to the next step.
 step
 goto 31.37,76.72 |q The Library of Dusk/Find Lady Clarisse Laurent
 step
@@ -44949,7 +43332,6 @@ talk Telenger the Artificer |q The Library of Dusk/Talk to Telenger the Artifice
 step
 goto 89.08,24.49
 'Use _Portal to Mysterious Power Source_ |q The Library of Dusk/Enter the Library Vault Portal |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 36.91,71.07
 |tip Follow the path up.
@@ -44978,11 +43360,9 @@ goto 32.85,64.37
 step
 goto 31.47,68.48
 'Examine _Placed Blade_ |q Into the Woods/Find the Fighters Guild Members
-|tip Manually skip to the next step.
 step
 goto 28.32,69.40
 talk Faraniel |q Into the Woods/Find the Fighters Guild Members
-|tip Manually skip to the next step.
 step
 goto 26.88,66.19
 'Find the _Fighters Guild Members_ |q Into the Woods/Find the Fighters Guild Members
@@ -45003,7 +43383,6 @@ kill Shadow Runners |q Into the Woods/Follow a Shadow Runner
 step
 goto 20.37,62.87
 'Use _Skyshard_ |q Into the Woods/Talk to Sergeant Kamu
-|tip Manually skip to the next step.
 step
 goto 23.86,61.73
 wayshrine Moonless Walk
@@ -45046,7 +43425,6 @@ talk Faraniel |q The Shadow's Embrace/Talk to Faraniel
 step
 goto 26.76,65.86
 'Use _Portal to Council of Elders_ |q The Shadow's Embrace/.*Convince the Council to Break Its Vow.* |count 1
-|tip Manually skip to the next step.
 step
 goto 26.61,64.84
 talk Elder Erthor |q The Shadow's Embrace/.*Convince the Council to Break Its Vow.* |count 1
@@ -45082,7 +43460,6 @@ goto 24.18,63.22 |q The Shadow's Embrace/Enter the Ruined Passage
 step
 goto 22.79,62.42
 'Open _Ruined Passage_ |q The Shadow's Embrace/Enter the Ruined Passage |future
-|tip Manually skip to the next step.
 step
 goto lightlessoubliette_base 76.46,59.69
 |tip Examine Ancient Branch
@@ -45104,28 +43481,23 @@ goto 54.89,35.00 |q Light from the Darkness/Recover Oubliette Crystals
 step
 goto 56.28,21.67
 'Take _Lifeshadow Crystal_ |q Light from the Darkness/Recover Oubliette Crystals
-|tip Manually skip to the next step.
 step
 goto 56.64,31.83 |q Light from the Darkness/Recover Oubliette Crystals
 step
 goto 53.22,39.28
 'Use _Library Gate Switch_ |q Light from the Darkness/Recover Oubliette Crystals
-|tip Manually skip to the next step.
 step
 goto 51.65,56.09
 'Place _Lifeshadow Crystal_ |q Light from the Darkness/.*Use Light of Meridia to Disrupt Binding Shadows.* |count 1
 step
 goto 48.47,61.38
 'Open _Frozen Alcove_ |q Light from the Darkness/Take the Flameshadow Crystal
-|tip Manually skip to the next step.
 step
 goto 13.51,58.81
 'Take _Flameshadow Crystal_ |q Light from the Darkness/Recover Oubliette Crystals
-|tip Manually skip to the next step.
 step
 goto lightlessoubliettelava_base 54.31,66.43
 'Open _Lightless Oubliette_ |q Light from the Darkness/.*Use Light of Meridia to Disrupt Binding Shadows.* |count 2
-|tip Manually skip to the next step.
 step
 goto lightlessoubliette_base 51.50,56.56
 'Place _Flameshadow Crystal_ |q Light from the Darkness/.*Use Light of Meridia to Disrupt Binding Shadows.* |count 2
@@ -45140,62 +43512,48 @@ goto 42.90,84.55 |q Light from the Darkness/Recover Oubliette Crystals
 step
 goto 67.80,79.89
 'Take _Mindshadow Crystal_ |q Light from the Darkness/Recover Oubliette Crystals
-|tip Manually skip to the next step.
 step
 goto 55.55,73.11
 'Use _Library Gate Switch_ |q Light from the Darkness/.*Use Light of Meridia to Disrupt Binding Shadows.* |count 3
-|tip Manually skip to the next step.
 step
 goto 51.63,57.09
 'Place _Mindshadow Crystal_ |q Light from the Darkness/.*Use Light of Meridia to Disrupt Binding Shadows.* |count 3
 step
 goto 44.99,56.65
 'Open _King Dynar's Prison_ |q Light from the Darkness/Enter King Dynar's Prison |future
-|tip Manually skip to the next step.
 step
 goto lightlesscell_base 15.32,16.27
 'Place _Light of Meridia_ |q Light from the Darkness/Set King Laloriaran Dynar Free |future
-|tip Manually skip to the next step.
 step
 goto 17.33,13.88
 'Rotate _Crystal Prism_ |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 19.82,13.99
 'Rotate _Crystal Prism_ 2 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 20.04,16.29
 'Rotate _Crystal Prism_ 2 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 20.04,18.71
 'Rotate _Crystal Prism_ 3 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 17.81,18.72
 'Rotate _Crystal Prism_ 2 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 17.69,20.87
 'Rotate _Crystal Prism_ |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 27.41,25.76
 'Place _Light of Meridia_ |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 27.67,20.94
 'Rotate _Crystal Prism_ 3 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 25.18,13.87
 'Rotate _Crystal Prism_ 3 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 22.61,13.86
 'Rotate _Crystal Prism_ 2 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
-|tip Manually skip to the next step.
 step
 goto 22.60,16.25
 'Rotate _Crystal Prism_ 2 Times |q Light from the Darkness/Set King Laloriaran Dynar Free
@@ -45206,11 +43564,9 @@ talk King Laloriaran Dynar |q Light from the Darkness/Talk to King Laloriaran Dy
 step
 goto 29.92,18.79
 'Use _Portal to the Hollow City_ |q Light from the Darkness/Meet King Laloriaran Dynar in the Hollow City |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 78.79,41.57
 'Open _Fighters Guild Training Grounds_ |q Light from the Darkness/Talk to King Laloriaran Dynar
-|tip Manually skip to the next step.
 step
 goto 81.79,34.03
 talk King Laloriaran Dynar
@@ -45218,7 +43574,6 @@ turnin Light from the Darkness
 step
 goto 83.48,32.94
 'Open _Fighters Guild_ |q The Army of Meridia/Rescue King Laloriaran Dynar
-|tip Manually skip to the next step.
 step
 goto 84.76,30.07
 |tip Watch Dialogue
@@ -45226,7 +43581,6 @@ talk Darien Gautier |q The Army of Meridia/Rescue King Laloriaran Dynar
 step
 goto 80.15,40.56
 'Open _The Hollow City_ |q The Lost Lute/Find Minstrel Idria
-|tip Manually skip to the next step.
 step
 goto 61.95,71.91
 |tip Inside the building.
@@ -45235,7 +43589,6 @@ step
 goto 20.17,40.88
 'Use _Hollow City_
 'Travel to _Moonless Walk_ |q Saving Stibbons |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 33.84,55.72
 'Examine _Hastily Written Note_
@@ -45249,7 +43602,6 @@ wayshrine Shrouded Plains
 step
 goto 41.15,53.53
 'Open _Aba-Loria_ |q Saving Stibbons/Rescue Stibbons
-|tip Manually skip to the next step.
 step
 goto aba-loria_base 36.06,37.53 |q Saving Stibbons/Rescue Stibbons
 step
@@ -45257,7 +43609,6 @@ goto 18.03,40.70 |q Saving Stibbons/Rescue Stibbons
 step
 goto 26.87,43.10
 'Use _Skyshard_ |q Saving Stibbons/Rescue Stibbons
-|tip Manually skip to the next step.
 step
 goto 36.14,52.31 |q Saving Stibbons/Rescue Stibbons
 step
@@ -45265,11 +43616,9 @@ goto 49.84,67.10 |q Saving Stibbons/Rescue Stibbons
 step
 goto 75.51,63.22
 kill Cirterisse |q Saving Stibbons/Rescue Stibbons
-|tip Manually skip to the next step.
 step
 'Open _Coldharbour_ Map
 'Travel to _Shrouded Plains_ |q Saving Stibbons/Rescue Stibbons
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 34.78,53.37
 'Examine _Situation Becoming Urgent_ |lorebook Situation Becoming Urgent/3/12/50
@@ -45300,7 +43649,6 @@ talk Stibbons
 step
 'Open _Coldharbour_ Map
 'Travel to _Shrouded Plains_ |q Saving Stibbons/Talk to Stibbons
-|tip Manually skip to the next step.
 step
 goto 38.35,55.54
 talk Stibbons
@@ -45309,7 +43657,6 @@ step
 goto 38.58,55.45
 'Use _Shrouded Plains_
 'Travel to _Hollow City_ |q The Soul-Meld Mage |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 82.31,54.98 |q The Soul-Meld Mage |future
 step
@@ -45329,7 +43676,6 @@ talk Zur |q The Soul-Meld Mage/Talk to Zur
 step
 goto 57.42,75.60
 talk Zur |q The Soul-Meld Mage/Collect Zur's Notes and Tincture |future
-|tip Manually skip to the next step.
 step
 goto 57.56,75.72
 'Take _Pearl Tincture_ |q The Soul-Meld Mage/.*Gather Zur's Notes and Tincture.* |count 1
@@ -45345,7 +43691,6 @@ goto 60.69,77.22
 step
 goto 61.19,77.47
 'Open _Vile Laboratory_ |q The Soul-Meld Mage/Give Items to the Soul-Meld Mage
-|tip Manually skip to the next step.
 step
 goto thevilelaboratory_base 80.24,31.79
 talk Zur |q The Soul-Meld Mage/Give Items to the Soul-Meld Mage
@@ -45363,7 +43708,6 @@ goto 94.53,37.34 |q The Soul-Meld Mage/Find the Metallurgy Workshop
 step
 goto 84.67,56.13
 'Use _Rubble-Blocked Door_ |q The Soul-Meld Mage/Find the Metallurgy Workshop
-|tip Manually skip to the next step.
 step
 goto 79.07,55.48
 'Find the _Metallurgy Workshop_ |q The Soul-Meld Mage/Find the Metallurgy Workshop
@@ -45385,7 +43729,6 @@ goto 69.26,56.14
 step
 goto 68.65,71.93
 'Open _Experiment Chamber_ |q The Soul-Meld Mage/Gather Corrupted Blood
-|tip Manually skip to the next step.
 step
 goto 68.65,86.65
 kill Phazkad
@@ -45393,7 +43736,6 @@ kill Phazkad
 step
 goto 68.64,72.90
 'Open _Metallurgy Workshop_ |q The Soul-Meld Mage/Melt the Components
-|tip Manually skip to the next step.
 step
 goto 61.16,62.69
 'Use _Forge Furnace_ |q The Soul-Meld Mage/Melt the Components
@@ -45403,7 +43745,6 @@ goto 64.24,63.78
 step
 goto 68.59,43.97
 'Open _Vile Laboratory_ |q The Soul-Meld Mage/Meet the Soul-Meld Mage
-|tip Manually skip to the next step.
 step
 goto 54.92,33.09 |q The Soul-Meld Mage/Meet the Soul-Meld Mage
 step
@@ -45415,7 +43756,6 @@ talk Gadris |q The Soul-Meld Mage/Talk to the Soul-Meld Mage
 step
 goto 33.76,35.48
 'Open _Overseer's Atelier_ |q The Soul-Meld Mage/Find the Power Crystal
-|tip Manually skip to the next step.
 step
 goto 22.00,35.47
 kill Overseer Xvarik
@@ -45458,7 +43798,6 @@ turnin The Soul-Meld Mage
 step
 goto 59.40,77.94
 'Use _Portal to the Hollow City_ |q Hall of Judgment |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 80.29,55.08 |q Hall of Judgment |future
 step
@@ -45494,7 +43833,6 @@ step
 goto 61.34,64.81
 |tip Go outside.
 'Use _Skyshard_ |q Hall of Judgment/.*Destroy Elemental Crystals.* |count 3
-|tip Manually skip to the next step.
 step
 goto 61.35,63.73 |q Hall of Judgment/.*Destroy Elemental Crystals.* |count 3
 step
@@ -45557,7 +43895,6 @@ goto 67.55,57.21
 step
 goto 67.23,57.57
 'Open _Cave of Trophies_ |q A Misplaced Pendant |future
-|tip Manually skip to the next step.
 step
 goto caveoftrophies_base 61.59,43.60 |q A Misplaced Pendant |future
 step
@@ -45565,7 +43902,6 @@ goto 71.63,77.45 |q A Misplaced Pendant |future
 step
 goto 56.40,74.52
 'Use _Skyshard_ |q A Misplaced Pendant |future
-|tip Manually skip to the next step.
 step
 goto 40.14,82.04 |q A Misplaced Pendant |future
 step
@@ -45579,7 +43915,6 @@ goto 80.09,30.98 |q A Misplaced Pendant |future
 step
 goto 57.02,35.89
 kill Gnilokelo |q A Misplaced Pendant |future
-|tip Manually skip to the next step.
 step
 goto 44.03,35.21
 |tip Drop down here
@@ -45588,11 +43923,9 @@ accept A Misplaced Pendant
 step
 goto 69.99,9.67
 'Open _Coldharbour_ |q The Endless War |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 65.47,55.45
 'Use _Portal to the Cliffs of Failure_ |q The Endless War |future
-|tip Manually skip to the next step.
 step
 goto 66.98,52.81
 talk The Observer
@@ -45600,64 +43933,51 @@ accept The Endless War
 step
 goto 66.53,52.47
 'Use _Portal to the Battlegrounds Antechamber_ |q The Endless War/.*Aid the Mages Guild Members.* |count 1
-|tip Manually skip to the next step.
 step
 goto 68.93,51.01
 'Open _Cliffs of Failure_ |q The Endless War/.*Aid the Mages Guild Members.* |count 1
-|tip Manually skip to the next step.
 step
 goto 69.47,51.11
 talk Juline Ginis |q The Endless War/.*Aid the Mages Guild Members.* |count 1
-|tip Manually skip to the next step.
 step
 goto 69.09,52.66
 kill Heritance Soldiers
 'Plant _Seeds on the Dead_ |q The Endless War/.*Aid the Mages Guild Members.* |count 1
-|tip Manually skip to the next step.
 step
 goto 69.44,51.17
 talk Angof the Undying |q The Endless War/.*Aid the Mages Guild Members.* |count 1
 step
 goto 69.07,54.20
 talk Mim |q The Endless War/.*Aid the Mages Guild Members.* |count 2
-|tip Manually skip to the next step.
 step
 goto 68.49,52.89
 talk Thallik Wormfather |q The Endless War/.*Aid the Mages Guild Members.* |count 2
-|tip Manually skip to the next step.
 step
 goto 68.37,52.93
 'Use _Rune Circle_ |q The Endless War/.*Aid the Mages Guild Members.* |count 2
-|tip Manually skip to the next step.
 step
 goto 67.52,53.17
 'Fill the _Death Rune by Slaying Opponents_ |q The Endless War/.*Aid the Mages Guild Members.* |count 2
-|tip Manually skip to the next step.
 step
 goto 69.06,54.18
 talk Mim |q The Endless War/.*Aid the Mages Guild Members.* |count 2
 step
 goto 65.69,53.51
 talk Relmus |q The Endless War/.*Aid the Mages Guild Members.* |count 3
-|tip Manually skip to the next step.
 step
 goto 68.89,51.73 |q The Endless War/.*Aid the Mages Guild Members.* |count 3
 step
 goto 68.87,51.23
 talk Shadow Court Jester |q The Endless War/.*Aid the Mages Guild Members.* |count 3
-|tip Manually skip to the next step.
 step
 goto 69.80,53.83
 'Take _Piece of Broken Mask_ |q The Endless War/.*Aid the Mages Guild Members.* |count 3
-|tip Manually skip to the next step.
 step
 goto 67.41,53.26
 'Take _Piece of Broken Mask_ |q The Endless War/.*Aid the Mages Guild Members.* |count 3
-|tip Manually skip to the next step.
 step
 goto 66.79,51.82
 'Take _Piece of Broken Mask_ |q The Endless War/.*Aid the Mages Guild Members.* |count 3
-|tip Manually skip to the next step.
 step
 goto 68.89,51.73 |q The Endless War/.*Aid the Mages Guild Members.* |count 3
 step
@@ -45666,11 +43986,9 @@ talk High Kinlady Estre |q The Endless War/.*Aid the Mages Guild Members.* |coun
 step
 goto 70.10,50.50
 'Open _The Battlegrounds Antechamber_ |q The Endless War/Talk to the Observer
-|tip Manually skip to the next step.
 step
 goto 66.88,50.89
 'Use _Portal to the Observer's Watch_ |q The Endless War/Talk to the Observer
-|tip Manually skip to the next step.
 step
 goto 66.97,52.79
 talk The Observer
@@ -45681,11 +43999,9 @@ accept A Thorn in Your Side
 step
 goto 66.48,52.46
 'Use _Portal to the Battlegrounds Antechamber_ |q A Thorn in Your Side/Talk to Angof the Undying
-|tip Manually skip to the next step.
 step
 goto 68.95,51.00
 'Open _Cliffs of Failure_ |q A Thorn in Your Side/Talk to Angof the Undying
-|tip Manually skip to the next step.
 step
 goto 67.06,51.96 |q A Thorn in Your Side/Talk to Angof the Undying
 step
@@ -45718,7 +44034,6 @@ talk Juline Ginis |q A Thorn in Your Side/Talk to Juline Ginis
 step
 goto 70.10,50.50
 'Open _The Battlegrounds Antechamber_ |q A Thorn in Your Side/Enter the Observer's Watch
-|tip Manually skip to the next step.
 step
 goto 68.24,50.99
 'Enter the _Observer's Watch_ |q A Thorn in Your Side/Enter the Observer's Watch
@@ -45729,7 +44044,6 @@ kill Watchers |q A Thorn in Your Side/Survive the Observer's Challenge
 step
 goto 66.89,50.88
 'Use _Portal to the Observer's Watch_ |q A Thorn in Your Side/Defeat the Observer
-|tip Manually skip to the next step.
 step
 goto 67.33,52.76
 kill The Observer |q A Thorn in Your Side/Defeat the Observer
@@ -45747,7 +44061,6 @@ turnin A Thorn in Your Side
 step
 'Open _Coldharbour_ Map
 'Travel to _Court of Contempt_ |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto 56.48,68.61 
 talk Ahirunz
@@ -45763,7 +44076,6 @@ goto 67.62,70.02
 step
 goto 68.39,72.44
 'Open _Vault of Haman Forgefire_ |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto vaultofhamanforgefire_base 47.72,90.24 |q Special Blend |future
 step
@@ -45773,7 +44085,6 @@ goto 32.32,20.20 |q Special Blend |future
 step
 goto 52.68,14.76
 'Use _Skyshard_ |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto 62.40,20.16 |q Special Blend |future
 step
@@ -45785,15 +44096,12 @@ goto 60.16,56.32 |q Special Blend |future
 step
 goto 67.72,66.72
 kill Haman Forgefire |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto 67.92,72.44
 'Open _Vault of Haman Forgefire_ |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto 36.52,90.48
 'Open _Coldharbour_ |q Special Blend |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 66.79,72.72 |q Special Blend |future
 step
@@ -45852,13 +44160,11 @@ step
 goto 70.76,79.27
 |tip Go upstairs.
 talk Hridi Daggerhand |q Special Blend/Find Hridi's Dueling Daggers
-|tip Manually skip to the next step.
 step
 goto 70.19,79.53
 |tip Go downstairs.
 talk Hautt Silvertongue |q Special Blend/Find Hridi's Dueling Daggers
 |tip Intimidate him.
-|tip Manually skip to the next step.
 step
 goto 71.09,77.40
 |tip Inside the building.
@@ -45880,7 +44186,6 @@ step
 goto 67.45,78.66
 |tip Go outside.
 'Use _Skyshard_ |q Special Blend/Find the Thane's Lair
-|tip Manually skip to the next step.
 step
 goto 68.36,79.75
 |tip Inside the crumbled building.
@@ -45888,7 +44193,6 @@ goto 68.36,79.75
 step
 goto 68.44,79.75
 'Open _Thane's Lair_ |q Special Blend/Defeat the Thane
-|tip Manually skip to the next step.
 step
 goto theeverfullflagon_base 52.60,77.16
 kill Thane Fellrig |q Special Blend/Defeat the Thane
@@ -45898,7 +44202,6 @@ goto 53.66,89.04
 step
 goto 41.86,5.95
 'Open _Coldharbour_ |q Special Blend/Return to the Everfull Flagon
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 68.24,78.37 |q Special Blend/Return to the Everfull Flagon
 step
@@ -45916,11 +44219,9 @@ turnin Special Blend
 step
 'Open _Coldharbour_ Map
 'Travel to _Everfull Flagon_ |q Vanus Unleashed |future
-|tip Manually skip to the next step.
 step
 goto 69.80,64.62
 'Use _Skyshard_ |q Vanus Unleashed |future
-|tip Manually skip to the next step.
 step
 goto 69.08,67.01 |q Vanus Unleashed |future
 step
@@ -45936,7 +44237,6 @@ goto 72.60,68.31 |q Vanus Unleashed/Find Vanus Galerion
 step
 goto 74.71,68.03
 'Open _The Black Forge_ |q Vanus Unleashed/Find Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto blackforge_base 15.36,31.01
 talk Galerion's Health |q Vanus Unleashed/Talk to Galerion's Essence
@@ -45950,7 +44250,6 @@ talk Galerion's Health |q Vanus Unleashed/Talk to Galerion's Essence
 step
 goto 26.42,36.87
 'Open _Slave Quarters_ |q Vanus Unleashed/Enter the Slave Quarters
-|tip Manually skip to the next step.
 step
 goto 34.47,56.39
 'Enter the _Slave Quarters_ |q Vanus Unleashed/Enter the Slave Quarters
@@ -45977,7 +44276,6 @@ step
 goto 39.34,45.34
 kill Taskmaster Vyrotesn
 'Take _Essence Extractor_ |q Vanus Unleashed/.*Collect Galerion's Stamina.*
-|tip Manually skip to the next step.
 step
 goto 41.45,53.86
 'Use the _Essence Extractor on Jurisa Denter_ |q Vanus Unleashed/.*Collect Galerion's Stamina.* |count 5
@@ -45987,7 +44285,6 @@ talk Galerion's Stamina |q Vanus Unleashed/Talk to Galerion's Essence
 step
 goto 46.03,56.37
 'Open _Fabrication Chamber_ |q Vanus Unleashed/Enter the Foundry
-|tip Manually skip to the next step.
 step
 goto 62.76,57.24 |q Vanus Unleashed/Enter the Foundry
 step
@@ -46014,12 +44311,10 @@ talk Galerion's Magicka |q Vanus Unleashed/Talk to Galerion's Essence
 step
 goto 76.64,62.87
 'Open _Boiler Tunnels_ |q Vanus Unleashed/Find Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto 78.93,82.26
 kill Kothutuilk
 'Open _Boiler_ |q Vanus Unleashed/Find Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto 89.71,78.40
 .'Use _Health Conduit_
@@ -46028,7 +44323,6 @@ goto 89.71,78.40
 step
 goto 89.22,74.10
 'Open _The Shackle Bridge_ |q Vanus Unleashed/Follow Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto greatshackle1_base 23.85,65.61
 wayshrine Great Shackle
@@ -46051,23 +44345,19 @@ goto 62.63,61.76 |q Breaking the Shackle/Explore the Great Shackle
 step
 goto 62.68,46.90
 'Open _Power Chamber_ |q Breaking the Shackle/Explore the Great Shackle
-|tip Manually skip to the next step.
 step
 goto 62.69,42.64
 'Use _Magicka Conduit_ |q Breaking the Shackle/Explore the Great Shackle
-|tip Manually skip to the next step.
 step
 goto 62.67,32.88 |q Breaking the Shackle/Explore the Great Shackle
 step
 goto 70.26,13.19
 'Unlock _Cage_ |q Breaking the Shackle/Explore the Great Shackle
-|tip Manually skip to the next step.
 step
 goto 70.77,23.25 |q Breaking the Shackle/Explore the Great Shackle
 step
 goto 77.36,32.76
 'Unlock _Cage_ |q Breaking the Shackle/Explore the Great Shackle
-|tip Manually skip to the next step.
 step
 goto 77.99,23.25 |q Breaking the Shackle/Explore the Great Shackle
 step
@@ -46075,7 +44365,6 @@ goto 86.56,25.84 |q Breaking the Shackle/Explore the Great Shackle
 step
 goto 83.26,39.98
 'Open _Power Chamber Catwalk_ |q Breaking the Shackle/Explore the Great Shackle
-|tip Manually skip to the next step.
 step
 goto 75.90,40.11 |q Breaking the Shackle/Explore the Great Shackle
 step
@@ -46091,7 +44380,6 @@ step
 goto 42.27,39.97
 |tip Drop down.
 'Open _The Mooring_ |q Breaking the Shackle/Enter the Mooring |future
-|tip Manually skip to the next step.
 step
 goto themooring_base 46.22,51.76
 kill the enemies that attack in waves |q Breaking the Shackle/Defend Vanus Galerion |future
@@ -46101,7 +44389,6 @@ goto 47.76,51.82
 step
 goto 50.42,54.52
 'Use _Portal to The Hollow City_ |q Breaking the Shackle/Return to the Hollow City |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 18.25,79.21
 talk Vanus Galerion
@@ -46109,12 +44396,10 @@ turnin Breaking the Shackle
 step
 goto 18.56,79.46
 talk Vanus Galerion |q The Army of Meridia/Rescue Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto 15.88,83.98
 |tip Inside the Mages Guild.
 talk Nalia |q The Army of Meridia/Rescue Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto 14.89,81.20
 'Listen to _Conversation_ |q The Army of Meridia/Rescue Vanus Galerion
@@ -46123,14 +44408,12 @@ goto 25.71,81.95 |q The Army of Meridia/Talk to the Groundskeeper outside the Ch
 step
 goto 32.84,69.04
 'Open _Hollow City_ |q The Army of Meridia/Talk to the Groundskeeper outside the Chapel
-|tip Manually skip to the next step.
 step
 goto 53.77,47.54
 talk The Groundskeeper |q The Army of Meridia/Talk to the Groundskeeper outside the Chapel
 step
 goto 55.34,47.42
 'Open _Chapel of Light_ |q The Army of Meridia/Enter the Chapel of Light |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 51.14,67.70
 |tip Watch the dialogue
@@ -46143,14 +44426,12 @@ accept Crossing the Chasm
 step
 goto 50.05,67.67
 'Open _Hollow City_ |q Crossing the Chasm/Talk to Cadwell
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 62.02,22.28
 talk Cadwell |q Crossing the Chasm/Talk to Cadwell
 step
 goto coldharbour_base 50.77,64.64
 'Open _The Chasm_ |q Crossing the Chasm/Go to the Chasm
-|tip Manually skip to the next step.
 step
 goto 51.13,62.99
 wayshrine The Chasm
@@ -46174,7 +44455,6 @@ talk Cadwell |q Crossing the Chasm/Talk to Cadwell
 step
 goto 48.27,62.19
 'Use _Portal to Chasm Second Tier_ |q Crossing the Chasm/Close the East Portal
-|tip Manually skip to the next step.
 step
 goto 53.03,59.53 |q Crossing the Chasm/Close the East Portal
 step
@@ -46188,7 +44468,6 @@ kill Murelda |q Crossing the Chasm/Close the West Portal
 step
 goto 47.97,58.28
 'Use _Skyshard_ |q Crossing the Chasm/Talk to Cadwell at the Gatehouse
-|tip Manually skip to the next step.
 step
 goto 49.40,58.76 |q Crossing the Chasm/Talk to Cadwell at the Gatehouse
 step
@@ -46199,7 +44478,6 @@ talk Cadwell |q Crossing the Chasm/Talk to Cadwell at the Gatehouse
 step
 goto 50.95,55.68
 'Open _Gatehouse Span_ |q Crossing the Chasm/Enter the Gatehouse Span |future
-|tip Manually skip to the next step.
 step
 goto grundasgatehousemain_base 49.53,29.58
 'Cross the _Span_ |q Crossing the Chasm/Cross the Span |future
@@ -46219,7 +44497,6 @@ goto 36.45,53.91
 step
 goto 35.56,52.98
 'Open _The Chasm Gatehouse_ |q Crossing the Chasm/Kill Molag Grunda
-|tip Manually skip to the next step.
 step
 goto grundasgatehouseroom_base 28.72,52.79
 kill Tiny
@@ -46227,7 +44504,6 @@ kill Molag Grunda |q Crossing the Chasm/Kill Molag Grunda
 step
 goto 15.39,52.18
 'Open _Coldharbour_ |q Crossing the Chasm/Exit the Gatehouse |future
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 50.88,52.02
 'Meet _Vanus Galerion Outside_ |q Crossing the Chasm/Meet Vanus Galerion Outside |future
@@ -46243,7 +44519,6 @@ step
 goto 52.10,48.96
 kill Vampire enemies around this area
 'Collect _Vampire Blood_ |q The Harvest Heart/.*Collect Vampire Blood.* |future
-|tip Manually skip to the next step.
 step
 goto 52.75,50.81
 kill Harvester
@@ -46309,23 +44584,18 @@ talk Virgar the Red |q The Harvest Heart/Talk to Virgar the Red
 step
 goto 51.12,45.69
 'Destroy _Binding Totem_ |q The Harvest Heart/Help Virgar and Vanus Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 50.36,45.70
 'Destroy _Binding Totem_ |q The Harvest Heart/Help Virgar and Vanus Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 50.40,44.92
 'Destroy _Binding Totem_ |q The Harvest Heart/Help Virgar and Vanus Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 51.66,44.84
 'Destroy _Binding Totem_ |q The Harvest Heart/Help Virgar and Vanus Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 51.77,45.41
 'Destroy _Binding Totem_ |q The Harvest Heart/Help Virgar and Vanus Complete the Ritual
-|tip Manually skip to the next step.
 step
 goto 51.06,46.73
 talk Virgar the Red
@@ -46333,7 +44603,6 @@ turnin The Harvest Heart
 step
 goto 45.31,50.78
 'Open _Mal Sorra's Tomb_ |q News of Fallen Kin |future
-|tip Manually skip to the next step.
 step
 goto malsorrastomb_base 21.81,35.15 |q News of Fallen Kin |future
 step
@@ -46341,7 +44610,6 @@ goto 36.84,49.55 |q News of Fallen Kin |future
 step
 goto 36.60,41.27
 'Use _Skyshard_ |q News of Fallen Kin |future
-|tip Manually skip to the next step.
 step
 goto 44.64,51.17 |q News of Fallen Kin |future
 step
@@ -46351,7 +44619,6 @@ accept News of Fallen Kin
 step
 goto 78.25,37.08
 kill Mal Sorra |q News of Fallen Kin/Talk to Grundskar
-|tip Manually skip to the next step.
 step
 goto 71.75,46.48 |q News of Fallen Kin/Talk to Grundskar
 step
@@ -46361,7 +44628,6 @@ goto 32.56,33.86 |q News of Fallen Kin/Talk to Grundskar
 step
 goto 4.85,48.34
 'Open _Coldharbour_ |q News of Fallen Kin/Talk to Grundskar
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 46.42,50.76 |q What the Heart Wants |future
 step
@@ -46374,32 +44640,27 @@ goto 44.77,41.66
 step
 goto 44.54,41.47
 'Use _Skyshard_ |q What the Heart Wants/Enter the Manor
-|tip Manually skip to the next step.
 step
 goto 42.43,42.89
 wayshrine Manor of Revelry
 step
 goto 42.19,41.74
 'Open _The Manor of Revelry Grounds_ |q What the Heart Wants/Enter the Manor |future
-|tip Manually skip to the next step.
 step
 goto themanorofrevelry_base 40.46,47.19
 talk Stibbons |q What the Heart Wants/Talk to Stibbons |future
 step
 goto 50.70,34.14
 talk Fatahala |q What the Heart Wants/Meet Stibbons at the Banquet
-|tip Manually skip to the next step.
 step
 goto 40.42,25.38
 'Eat _Meringue Tart_ |q What the Heart Wants/Meet Stibbons at the Banquet
-|tip Manually skip to the next step.
 step
 goto 40.42,25.38
 'Meet _Stibbons at the Banquet_ |q What the Heart Wants/Meet Stibbons at the Banquet
 step
 goto 50.69,33.85
 talk Fatahala |q What the Heart Wants/Go to the Pools
-|tip Manually skip to the next step.
 step
 goto 74.30,34.50 |q What the Heart Wants/Go to the Pools
 step
@@ -46426,7 +44687,6 @@ goto manorofrevelryint02_base 62.31,52.72
 step
 goto manorofrevelryint05_base 28.04,56.36
 'Open _The Manor of Revelry_ |q What the Heart Wants/Collect the Cage Key
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint01_base 74.56,55.63
 |tip Go downstairs.
@@ -46436,7 +44696,6 @@ step
 goto manorofrevelryint02_base 62.35,52.60
 |tip Go upstairs.
 'Open _Storage Room_ |q What the Heart Wants/Free Stibbons
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint05_base 55.51,51.13
 'Unlock _Cage_ |q What the Heart Wants/Free Stibbons
@@ -46446,12 +44705,10 @@ talk Stibbons |q What the Heart Wants/Talk to Stibbons
 step
 goto 28.04,56.29
 'Open _The Manor of Revelry_ |q What the Heart Wants/Collect Lady Laurent's Emerald
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint01_base 69.11,45.39
 |tip Go downstairs.
 'Open _Festivity Chamber_ |q What the Heart Wants/Collect Lady Laurent's Emerald
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint03_base 42.75,34.81
 |tip Go downstairs.
@@ -46461,11 +44718,9 @@ step
 goto 47.14,82.49
 |tip Go upstairs.
 'Open _The Manor of Revelry_ |q What the Heart Wants/Collect Lady Laurent's Diamond
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint01_base 69.40,60.22
 'Open _Debauchery Chamber_ |q What the Heart Wants/Collect Lady Laurent's Diamond
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint04_base 36.04,84.73
 |tip Go downstairs.
@@ -46475,11 +44730,9 @@ step
 goto 35.50,30.70
 |tip Go upstairs.
 'Open _The Manor of Revelry_ |q What the Heart Wants/Talk to Stibbons
-|tip Manually skip to the next step.
 step
 goto manorofrevelryint01_base 14.42,51.66
 'Open _The Manor of Revelry Grounds_ |q What the Heart Wants/Talk to Stibbons
-|tip Manually skip to the next step.
 step
 goto themanorofrevelry_base 54.10,78.14 |q What the Heart Wants/Talk to Stibbons
 step
@@ -46488,14 +44741,12 @@ talk Stibbons |q What the Heart Wants/Talk to Stibbons
 step
 goto 88.26,70.93
 'Open _The Manor of Revelry Cave_ |q What the Heart Wants/Reach the Far Side of the Cave
-|tip Manually skip to the next step.
 step
 goto manorofrevelrycave_base 42.88,27.18
 'Reach _Far Side of the Cave_ |q What the Heart Wants/Reach the Far Side of the Cave
 step
 goto 42.88,27.18
 'Open _Coldharbour_ |q What the Heart Wants/Leave the Manor of Revelry
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 43.59,48.03
 talk Stibbons
@@ -46504,7 +44755,6 @@ step
 goto 42.49,42.89 
 'Use _Manor of Revelry_ Wayshine
 'Travel to _Reaver Citadel_ |q The Citadel Must Fall |future
-|tip Manually skip to the next step.
 step
 goto 51.83,41.93
 talk King Laloriaran Dynar
@@ -46551,7 +44801,6 @@ talk Captain One-Eye |q Between Blood and Bone/Talk to Captain One-Eye
 step
 goto 66.05,37.58
 'Open _The Wailing Maw_ |q The Anguish Gem |future
-|tip Manually skip to the next step.
 step
 goto wailingmaw_base 24.58,19.52
 talk Dralnas Moryon
@@ -46567,7 +44816,6 @@ goto 49.43,88.46 |q The Anguish Gem/Destroy the Anguish Gem
 step
 goto 76.72,70.18
 'Use _Skyshard_ |q The Anguish Gem/Destroy the Anguish Gem
-|tip Manually skip to the next step.
 step
 goto 70.36,59.92 |q The Anguish Gem/Destroy the Anguish Gem
 step
@@ -46579,13 +44827,11 @@ step
 goto 61.33,34.67
 |tip Drop down.
 kill Marwoleath |q The Anguish Gem/Talk to Dralnas Moryon
-|tip Manually skip to the next step.
 step
 goto 47.50,09.28 |q The Anguish Gem/Talk to Dralnas Moryon
 step
 goto 37.77,12.35
 'Open _The Wailing Maw_ |q The Anguish Gem/Talk to Dralnas Moryon
-|tip Manually skip to the next step.
 step
 goto 25.00,19.67
 talk Dralnas Moryon
@@ -46593,7 +44839,6 @@ turnin The Anguish Gem
 step
 goto 22.77,13.89
 'Open _Coldharbour_ |q Between Blood and Bone/Enter the Golden Era's Hold
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 63.43,38.67 |q Between Blood and Bone/Enter the Golden Era's Hold
 step
@@ -46613,7 +44858,6 @@ step
 goto 63.06,44.40
 |tip Go through the door.
 'Open _Coldharbour_ |q Between Blood and Bone/Enter the Tunnel
-|tip Manually skip to the next step.
 step
 goto 64.77,45.00
 talk Bosun Bones
@@ -46643,11 +44887,9 @@ goto thelostfleet_base 77.97,47.28 |q Between Blood and Bone/Go to the Coral Tow
 step
 goto 33.64,25.46
 'Open _Coldharbour_ |q Between Blood and Bone/Go to the Coral Tower
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 67.58,40.35
 'Use _Skyshard_ |q Between Blood and Bone/Go to the Coral Tower
-|tip Manually skip to the next step.
 step
 goto 65.14,41.54 |q Between Blood and Bone/Go to the Coral Tower
 step
@@ -46672,7 +44914,6 @@ turnin Between Blood and Bone
 step
 'Open _Coldharbour_ Map
 'Travel to _Hollow City_ |q News of Fallen Kin/Talk to Drundskar |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 64.02,69.18
 |tip Inside the building.
@@ -46682,11 +44923,9 @@ step
 goto 19.91,41.44
 'Use _Hollow City_
 'Travel to _Reaver Citadel_ |q The Citadel Must Fall/Collect Fighters Guild Ward Key
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 51.80,39.95
 talk Lyranth |q The Citadel Must Fall/Collect Fighters Guild Ward Key
-|tip Manually skip to the next step.
 step
 goto 51.72,39.55 |q The Citadel Must Fall/Collect Fighters Guild Ward Key
 step
@@ -46694,7 +44933,6 @@ goto 55.47,38.39 |q The Citadel Must Fall/Collect Fighters Guild Ward Key
 step
 goto 55.01,38.03
 talk Lyranth |q The Citadel Must Fall/Collect Fighters Guild Ward Key
-|tip Manually skip to the next step.
 step
 goto 51.25,38.38 |q The Citadel Must Fall/Collect Fighters Guild Ward Key
 step
@@ -46714,7 +44952,6 @@ step
 goto 50.84,37.31
 |tip Go outside.
 talk Lyranth |q The Citadel Must Fall/Go to the Upper City
-|tip Manually skip to the next step.
 step
 goto 50.52,37.02 |q The Citadel Must Fall/Go to the Upper City
 step
@@ -46761,7 +44998,6 @@ talk Lyranth |q The Citadel Must Fall/Talk to Lyranth
 step
 goto 48.27,34.01
 'Open _Reaver Citadel Pyramid_ |q The Citadel Must Fall/Enter the Pyramid |future
-|tip Manually skip to the next step.
 step
 goto reavercitadelpyramid_base 69.85,48.16
 kill Titan Djanax
@@ -46773,7 +45009,6 @@ goto 70.03,49.58
 step
 goto 20.18,49.53
 'Open _Reaver Citadel_ |q The Citadel Must Fall/Find Vanus Galerion
-|tip Manually skip to the next step.
 step
 goto coldharbour_base 47.08,32.71
 talk Vanus Galerion
@@ -46795,7 +45030,6 @@ step
 goto 47.14,32.38
 |tip Watch the dialogue.
 'Use _The Endless Stair_ |q The Final Assault/Go to the Reinforcement Portal |future
-|tip Manually skip to the next step.
 step
 goto 47.93,31.83
 wayshrine Endless Stair
@@ -46815,7 +45049,6 @@ talk Vanus Galerion |q The Final Assault/Talk to Vanus Galerion |future
 step
 goto 49.63,24.97
 'Open _Labyrinth_ |q The Final Assault/Enter the Labyrinth |future
-|tip Manually skip to the next step.
 step
 'Follow the path _NORTHEAST_:
 talk Gabrielle Benele |q The Final Assault/Talk to Gabrielle |future
@@ -46860,7 +45093,6 @@ talk The Groundskeeper |q The Final Assault/Talk to the Groundskeeper
 step
 goto 47.16,27.41
 'Use _Portal to the Planar Vortex_ |q The Final Assault/Enter the Planar Vortex Portal |future
-|tip Manually skip to the next step.
 step
 goto theendlessstair_base 50.55,52.80
 talk Meridia |q The Final Assault/Talk to Meridia |future
@@ -46872,7 +45104,6 @@ goto 28.79,83.29 |q The Final Assault/Destroy the Remaining Dark Anchors
 step
 goto 26.44,83.56
 kill the enemies in this spot |q The Final Assault/Destroy the Remaining Dark Anchors
-|tip Manually skip to the next step.
 step
 goto 30.67,61.60 |q The Final Assault/Destroy the Remaining Dark Anchors
 step
@@ -46892,7 +45123,6 @@ goto 75.31,26.28
 step
 goto 75.31,26.28
 'Use _Light of Meridia_ |q The Final Assault/Activate the Light of Meridia |future
-|tip Manually skip to the next step.
 step
 goto hollowcity_base 65.83,47.31
 talk Meridia |q The Final Assault/Talk to Meridia
@@ -46908,12 +45138,10 @@ step
 goto 19.97,41.40
 'Use _Hollow City_
 'Travel to _The Harborage_ in Auridon |q God of Schemes/Go to the Harborage
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto auridon_base 69.65,92.90
 'Open _The Harborage_ |q God of Schemes/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto the_aldmiri_harborage_map_base 72.94,44.94
@@ -46922,18 +45150,15 @@ talk Varen Aquilarios |q God of Schemes/Talk to Varen Aquilarios |future
 step
 goto 72.84,48.98
 'Enter _Portal to Coldharbour_ |q God of Schemes/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto hollowcity_base 19.97,41.40
 'Use _Hollow City_
 'Travel to _The Harborage_ in Glenumbra |q God of Schemes/Go to the Harborage
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto glenumbra_base 35.51,79.29
 'Open _The Harborage_ |q God of Schemes/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto the_daggerfall_harborage 70.30,61.96
@@ -46942,18 +45167,15 @@ talk Varen Aquilarios |q God of Schemes/Talk to Varen Aquilarios |future
 step
 goto 66.34,63.28
 'Use _Portal to Coldharbour_ |q God of Schemes/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
 goto hollowcity_base 19.97,41.40
 'Use _Hollow City_
 'Travel to _The Harborage_ in Stonefalls |q God of Schemes/Go to the Harborage
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto stonefalls_base 77.45,36.57
 'Open _The Harborage_ |q God of Schemes/Go to the Harborage |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto the_ebonheart_harborage_base 67.12,38.04
@@ -46962,12 +45184,10 @@ talk Varen Aquilarios |q God of Schemes/Talk to Varen Aquilarios |future
 step
 goto 65.95,32.84
 'Use _Portal to Coldharbour_ |q God of Schemes/Enter Coldharbour |future
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto heartsgrief1_base 10.80,53.05
 talk Abnur Tharn |q God of Schemes/Enter Heart's Grief |future
-|tip Manually skip to the next step.
 step
 goto 16.13,42.82 |q God of Schemes/Enter Heart's Grief
 step
@@ -46982,7 +45202,6 @@ talk Mannimarco |q God of Schemes/Talk to Mannimarco
 step
 goto 69.05,48.62
 'Open _Path of Woe_ |q God of Schemes/Continue to the Throne Room
-|tip Manually skip to the next step.
 step
 goto 91.04,48.66 |q God of Schemes/Continue to the Throne Room
 step
@@ -47002,11 +45221,9 @@ step
 step
 goto 54.19,12.88
 'Stand in _Position_ |q God of Schemes/Perform the Ritual |future
-|tip Manually skip to the next step.
 step
 goto 63.88,24.28
 'Destroy _Fortress Wall_ |q God of Schemes/Vanquish Molag Bal |future
-|tip Manually skip to the next step.
 step
 goto 69.13,31.54 |q God of Schemes/Vanquish Molag Bal
 step
@@ -47016,11 +45233,9 @@ goto 54.57,51.51 |q God of Schemes/Vanquish Molag Bal
 step
 goto 43.30,48.76
 'Destroy _Fortress Wall_ |q God of Schemes/Vanquish Molag Bal
-|tip Manually skip to the next step.
 step
 goto 32.99,53.04
 'Use _Aedric Command to build Bridge_ |q God of Schemes/Vanquish Molag Bal
-|tip Manually skip to the next step.
 step
 goto 23.04,61.24 |q God of Schemes/Vanquish Molag Bal
 step
@@ -47028,7 +45243,6 @@ goto 37.26,67.79 |q God of Schemes/Vanquish Molag Bal
 step
 goto 35.10,77.01
 'Destroy _Fortress Wall_ |q God of Schemes/Vanquish Molag Bal
-|tip Manually skip to the next step.
 step
 goto 45.60,81.68 |q God of Schemes/Vanquish Molag Bal
 step
@@ -47107,13 +45321,11 @@ CGV:RegisterGuide("LEVELING\\Cyrodiil Tutorial",[[
 loadingimage loadscreen_cyrodiil_01.dds
 description Tutorial into the Cyrodil Zone to unlock a healing spell or 30% Gallop for your character at level 10.
 step
-'Press _L_ to open Alliance War Campaigns
-'Choose a Home Campaign if you don't already have one
-'Right-click and hit Enter Campaign |q Welcome to Cyrodiil |future
-|tip Manually skip to the next step.
+'Press _L_ to open _Alliance War Campaigns_
+'Use _Enter Campaign_ |q Welcome to Cyrodiil
 step
 goto westelsweyrgate_base 58.20,57.69
-|tip If in Eastern Elsweyr Gate use Transitus Shrine to travel to Western Elsweyr Gate for the guide to flow smooth.
+|tip If in Eastern Elsweyr Gate travel to Western Elsweyr Gate for the guide to flow smooth.
 talk Fangil
 accept Welcome to Cyrodiil
 |only Aldmeri Dominion
@@ -47130,7 +45342,6 @@ goto ava_whole 57.90,87.70 |q Welcome to Cyrodiil/Go to the Siege Range
 |only Aldmeri Dominion
 step
 goto 56.56,87.94
-|tip There will be Coordiante errors Cyrodiil doesnt like waypoints but makes it easier on newer players using this guide.
 talk Zan
 turnin Welcome to Cyrodiil
 accept Siege Warfare
@@ -47153,7 +45364,7 @@ talk Zan |q Siege Warfare/Talk to Zan
 |only Aldmeri Dominion
 step
 goto 56.39,87.90
-'Equip _Repair Kit to a quick slot_
+|tip Add Practice Repair Kit to quickslot.
 'Use _Practice Repair Kit on Dominion Oil Catapult_ |q Siege Warfare/Use Practice Repair Kit on Siege Weapon
 |only Aldmeri Dominion
 step
@@ -47170,6 +45381,7 @@ goto 56.26,85.49 |q Reporting for Duty/Talk to Protector Arfire
 |only Aldmeri Dominion
 step
 goto 56.89,83.83
+|tip Back where you came from then Cross Bridge and in  the center of the Dome. 
 talk Protector Arfire |q Reporting for Duty/Talk to Protector Arfire
 |only Aldmeri Dominion
 step
@@ -47178,7 +45390,6 @@ goto 56.26,85.49 |q Reporting for Duty/Talk to Grand Warlord Sorcalin
 step
 goto eastelsweyrgate_base 18.53,45.23
 'Open _Eastern Elsweyr Gate_ |q Reporting for Duty/Talk to Grand Warlord Sorcalin
-|tip Manually skip to the next step.
 |only Aldmeri Dominion
 step
 goto 50.24,39.75
@@ -47196,12 +45407,10 @@ turnin Reporting for Duty
 step
 goto 47.06,55.73
 'Use _Eastern Elsweyr_
-'Travel to _Vulkhel Guard_ in Auridon |q The Harborage |future
-|tip Manually skip to the next step.|next Aldmeri Dominion Leveling Guides\\Auridon
+'Travel to _Vulkhel Guard_ in Auridon
 |only Aldmeri Dominion
 step
 goto southhighrockgate_base 44.58,54.43
-|tip If in Northern High Rock Gate use Transitus Shrine to travel to Southern High Rock Gate.
 talk Veronard Liancourt
 accept Welcome to Cyrodiil
 |only Daggerfall Covenant
@@ -47249,7 +45458,7 @@ talk Bugbesh |q Siege Warfare/Talk to Bugbesh
 |only Daggerfall Covenant
 step
 goto 08.41,24.73
-'Equip _Repair Kit to a quick slot._
+|tip Add Practice Repair Kit to quickslot.
 'Use _Practice Repair Kit on Covenant Iceball Trebuchet_ |q Siege Warfare/Use Practice Repair Kit on Siege Weapon
 |only Daggerfall Covenant
 step
@@ -47274,10 +45483,9 @@ goto 10.21,26.23 |q Reporting for Duty/Talk to Grand Warlord Dortene
 step
 goto southhighrockgate_base 75.30,20.84
 'Open _South High Rock Gate_ |q Reporting for Duty/Talk to Grand Warlord Dortene
-|tip Manually skip to the next step.
 |only Daggerfall Covenant
 step
-goto southhighrockgate_base 61.37,56.75
+goto 61.37,56.75
 talk Grand Warlord Dortene |q Reporting for Duty/Talk to Grand Warlord Dortene
 |only Daggerfall Covenant
 step
@@ -47292,22 +45500,13 @@ turnin Reporting for Duty
 step
 goto 65.18,49.43
 'Activate _Transitus Shrine_
-'Travel to _Northern High Rock Gate_ |q The Harborage |future
-|tip Manually skip to the next step.
+'Travel to _Northern High Rock Gate_ |q The Harborage
 |only Daggerfall Covenant
 step
 goto northhighrockgate_base 62.70,47.55
-'Use _Northern High Rock Gate_ |q The Harborage |future
+'Use _Northern High Rock Gate_
 'Travel to _Daggerfall_ in Glenumbra
-|tip Manually skip to the next step.|next Daggerfall Covenant Leveling Guides\\Glenumbra
 |only Daggerfall Covenant
-step
-goto southmorrowgate_base 53.24,47.67
-|tip If already in Northern Morrowind Gate skip this step.
-'Activate _Transitus Shrine_
-'Travel to _Northern Morrowind Gate_ |q Welcome to Cyrodiil |future
-|tip Manually skip to the next step.
-|only Ebonheart Pact
 step
 goto northmorrowgate_base 47.80,47.71
 talk Olvyia Indaram
@@ -47331,11 +45530,10 @@ step
 goto northmorrowgate_base 58.93,72.91 |q Welcome to Cyrodiil/Talk to Adalmor
 |only Ebonheart Pact
 step
-goto 71.38,74.16 |q Welcome to Cyrodiil/Talk to Adalmor |tip Jump over the railing
+goto 71.38,74.16 |q Welcome to Cyrodiil/Talk to Adalmor
 |only Ebonheart Pact
 step
 goto ava_whole 85.98,14.12 |q Welcome to Cyrodiil/Talk to Adalmor
-|only Ebonheart Pact
 step
 goto 86.20,14.09
 talk Adalmor
@@ -47344,18 +45542,15 @@ accept Siege Warfare
 |only Ebonheart Pact
 step
 goto 86.40,14.14
-'Use _Pact Stone Trebuchet_
-'Hit _Target Dummy with Trebuchet_ |q Siege Warfare/Hit Target Dummy with Trebuchet
+'Use _Pact Stone Trebuchet_ |q Siege Warfare/Hit Target Dummy with Trebuchet
 |only Ebonheart Pact
 step
 goto 86.55,14.28
-'Use _Ebonheart Ballista_
-'Hit _Target Dummy with Ballista_ |q Siege Warfare/Hit Target Dummy with Ballista
+'Use _Ebonheart Ballista_ |q Siege Warfare/Hit Target Dummy with Ballista
 |only Ebonheart Pact
 step
 goto 86.69,14.39
-'Use _Pact Scattershot Catapult_
-'Hit _Target Dummy with Catapult_ |q Siege Warfare/Hit Target Dummy with Catapult
+'Use _Pact Scattershot Catapult_ |q Siege Warfare/Hit Target Dummy with Catapult
 |only Ebonheart Pact
 step
 goto 86.20,14.09
@@ -47363,7 +45558,7 @@ talk Adalmor |q Siege Warfare/Talk to Adalmor
 |only Ebonheart Pact
 step
 goto 86.32,14.05
-'Equip _Repair Kit to a quick slot._
+|tip Add Practice Repair Kit to quickslot.
 'Use _Practice Repair Kit on Pact Firepot Trebuchet_ |q Siege Warfare/Use Practice Repair Kit on Siege Weapon
 |only Ebonheart Pact
 step
@@ -47374,52 +45569,44 @@ accept Reporting for Duty
 |only Ebonheart Pact
 step
 goto 86.57,15.14 |q Reporting for Duty/Talk to Protector Galiel
-|only Ebonheart Pact
 step
 goto 85.02,17.47 |q Reporting for Duty/Talk to Protector Galiel
-|only Ebonheart Pact
 step
 goto 82.84,18.64 |q Reporting for Duty/Talk to Protector Galiel
-|only Ebonheart Pact
 step
 goto 81.26,17.99
 talk Protector Galiel |q Reporting for Duty/Talk to Protector Galiel
 |only Ebonheart Pact
 step
 goto 82.84,18.64 |q Reporting for Duty/Talk to Grand Warlord Zimmeron
-|only Ebonheart Pact
 step
 goto 85.02,17.47 |q Reporting for Duty/Talk to Grand Warlord Zimmeron
-|only Ebonheart Pact
 step
 goto 86.57,15.14 |q Reporting for Duty/Talk to Grand Warlord Zimmeron
-|only Ebonheart Pact
 step
 goto 85.98,14.12 |q Reporting for Duty/Talk to Grand Warlord Zimmeron
-|only Ebonheart Pact
 step
 goto northmorrowgate_base 73.78,72.90
 'Open _Northern Morrowind Gate_ |q Reporting for Duty/Talk to Grand Warlord Zimmeron
-|tip Manually skip to the next step.
 |only Ebonheart Pact
 step
 goto 40.53,49.88
 talk Grand Warlord Zimmeron |q Reporting for Duty/Talk to Grand Warlord Zimmeron
 |only Ebonheart Pact
 step
-goto northmorrowgate_base 51.34,47.74
+goto 51.34,47.74
 talk General Dar-Liurz |q Reporting for Duty/Talk to General Dar-Liurz
 |only Ebonheart Pact
 step
-goto northmorrowgate_base 52.64,49.91
+goto 52.64,49.91
 talk General Jeggord
 turnin Reporting for Duty
 |only Ebonheart Pact
 step
-goto northmorrowgate_base 56.88,45.03
+goto 56.88,45.03
 'Use _North Morrowind_
-'Travel to _Davon's Watch_ in Stonefalls |q The Harborage |future
-|tip Manually skip to the next step.|next Ebonheart Pact Leveling Guides\\Stonefalls
+'Travel to _Davon's Watch_ in Stonefalls
 |only Ebonheart Pact
 step
+|tip Return to your Previous Guide.
 ]])

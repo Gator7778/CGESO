@@ -16,6 +16,7 @@
 -----------------------------------------
 
 local CGV = _G.CGV
+local RIGHT_MOUSE_BUTTON = CGV.RIGHT_MOUSE_BUTTON
 local tinsert,tremove,sort,cginherits,min,max,floor,type,pairs,ipairs,unpack = table.insert,table.remove,table.sort,table.cginherits,math.min,math.max,math.floor,type,pairs,ipairs,unpack
 local CHAIN = CGV.Utils.ChainCall
 local print = CGV.print
@@ -107,7 +108,7 @@ local function Setup_DownButton(button)
     end)
   :SetNormalTexture(TEXTURE)
   :SetTextureCoords(TexCoordsForSprite(19,NUM_ICONS,1,1))
-  :SetBackdropColor(unpack((CGV.Theme and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}))
+  :SetBackdropColor(unpack((CGV.Theme and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}))
 end
 
 -- Help. No default OnClicked

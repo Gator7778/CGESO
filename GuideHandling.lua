@@ -10,7 +10,7 @@ local Viewer
 local LONG_STEP_INTERVAL = 0.25
 local SHORT_STEP_INTERVAL = 0.08
 local completeionInterval = LONG_STEP_INTERVAL
-local tinsert,tremove,type,ipairs,class = table.insert,table.remove,type,ipairs,_G.class
+local tinsert,tremove,type,ipairs,class = table.insert,table.remove,type,ipairs,CGV.class
 local CHAIN = CGV.Utils.ChainCall
 local L = CGV.L
 
@@ -403,12 +403,23 @@ function CGV:TryToCompleteStep(force)
 	-- Smart skip: unmet requirements, impossible steps, or aux/travel that leads nowhere useful.
 	-- (No level checks — ESO quests scale with character.)
 	local profile = self.db and self.db.profile
+	local skipReason = stepcomplete and "step complete" or nil
 	if profile then
-		if not self.CurrentStep:AreRequirementsMet()
-		or (profile.skipimpossible and not steppossible)
-		or (profile.skipauxsteps and self.CurrentStep:IsAuxiliarySkippable()) then
+		if not self.CurrentStep:AreRequirementsMet() then
 			completing = true
+			skipReason = "requirements unmet"
+		elseif profile.skipimpossible and not steppossible then
+			completing = true
+			skipReason = "impossible (skipimpossible)"
+		elseif profile.skipauxsteps and self.CurrentStep:IsAuxiliarySkippable() then
+			completing = true
+			skipReason = "auxiliary skippable"
 		end
+	end
+	if completing and stepcomplete and not skipReason then
+		skipReason = "step complete"
+	elseif completing and not skipReason then
+		skipReason = "auto-advance"
 	end
 
 	if not completing then
@@ -429,10 +440,22 @@ function CGV:TryToCompleteStep(force)
 		completing = false
 	end
 
-	if self.pause then
+	-- Idle kill (Savage Book, step 225): stay until one named death.
+	-- Otherwise SkipStep calls GetNext, self.next is nil, and the step jumps +1.
+	if self.CurrentStep.HasUnfinishedRequiredKill
+		and self.CurrentStep:HasUnfinishedRequiredKill() then
+		completing = false
+	end
+
+	if self.pause and not completing then
 		completeionInterval = LONG_STEP_INTERVAL
 		self.LastSkip = 1
 	else
+		-- Travel/journal can finish after PreviousStep paused onto this step —
+		-- clear pause so a now-complete step still auto-advances.
+		if self.pause and completing then
+			self.pause = nil
+		end
 		if completing then
 			self:Debug("Skipping step: "..self.CurrentStepNum.." ("..(stepcomplete and "complete" or (steppossible and "possible?" or "impossible"))..")")
 			local s = ""
@@ -440,6 +463,12 @@ function CGV:TryToCompleteStep(force)
 				s = s .. "["..gn.."] ".. goal:GetText().." ("..(goal.status or "").."),  "
 			end
 			self:Debug("Skipped goals were: %s",s)
+
+			-- Creator Mode: pending reason for per-jump Skip-ahead chat (Features hook).
+			if self.Features then
+				self.Features._pendingSkipReason = skipReason or "auto-advance"
+				self.Features._pendingSkipFrom = self.CurrentStepNum
+			end
 
 			-- do, do, do the SKIP!
 			if self.LastSkip < 0 then

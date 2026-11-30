@@ -2,12 +2,13 @@
 -- LOCALIZED GLOBAL VARIABLES
 -----------------------------------------
 
-EMPTY_STRING = ""
-LEFT_MOUSE_BUTTON = 1
-RIGHT_MOUSE_BUTTON = 2
-MIDDLE_MOUSE_BUTTON = 3
+local CGV = _G.CGV
+CGV.EMPTY_STRING = ""
+CGV.LEFT_MOUSE_BUTTON = 1
+CGV.RIGHT_MOUSE_BUTTON = 2
+CGV.MIDDLE_MOUSE_BUTTON = 3
 
-Enums = {
+CGV.Enums = {
 	AlikrMap = 5,
 	ApocryphaMap = 50,
 	ArtaeumMap = 33,

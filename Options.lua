@@ -3,7 +3,8 @@
 -----------------------------------------
 
 local CGV = _G.CGV
-local tinsert,tremove,sort,min,max,floor,type,pairs,ipairs,class = table.insert,table.remove,table.sort,math.min,math.max,math.floor,type,pairs,ipairs,_G.class
+local tinsert,tremove,sort,min,max,floor,type,pairs,ipairs,class = table.insert,table.remove,table.sort,math.min,math.max,math.floor,type,pairs,ipairs,CGV.class
+local copySvOldToNew
 local print = CGV.print
 local CHAIN = CGV.Utils.ChainCall
 local ui = CGV.UI
@@ -453,6 +454,10 @@ function SavedVars:InitializeOptions()
         type = "toggle",
         -- Safer off: only tip/text fluff is skipped when enabled; gotos/beacons always stay.
         _default = false,
+      })
+    AddOption("skipahead_summary",{
+        type = "toggle",
+        _default = true,
       })
 
     AddOption(nil,{

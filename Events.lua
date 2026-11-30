@@ -224,9 +224,19 @@ end
 
 -- EVENT_LORE_BOOK_LEARNED (*luaindex* _categoryIndex_, *luaindex* _collectionIndex_, *luaindex* _bookIndex_, *luaindex* _guildIndex_, *bool* _isMaxRank_)
 function CGV.EVENT_LORE_BOOK_LEARNED(_,_,cat,col,book,guild,isMaxRank)
-	if (CGV.Creator) then
-		local title,_,_,_ = _G.GetLoreBookInfo(cat,col,book)
-		CGV:Print("lorebook %s/%d/%d/%d",title,cat,col,book)
+	-- Creator: paste-ready |lorebook Title/cat/col/book (same ids Goal.lua parses).
+	-- Always print when Creator is on — do NOT gate on /cgv debug.
+	-- ESO chat treats a lone "|" as markup, so escape as "||" so the visible
+	-- line is "|lorebook …" (a bare "|lorebook …" string vanishes in chat).
+	if CGV.Creator then
+		local title = _G.GetLoreBookInfo(cat, col, book)
+		CGV:Print("%s", ("||lorebook %s/%d/%d/%d"):format(
+			tostring(title or ""), cat, col, book))
+	end
+	-- Advance Examine+|lorebook steps as soon as that book is known (even with
+	-- a shared |q still open as 0/1).
+	if CGV.TryToCompleteStep then
+		CGV:TryToCompleteStep(true)
 	end
 end
 
@@ -303,9 +313,21 @@ do
 		"EVENT_PLAYER_ACTIVATED",
 		"EVENT_ADD_ON_LOADED",
 		"EVENT_PLAYER_COMBAT_STATE",
+		"EVENT_COMBAT_EVENT",
+		"EVENT_CLIENT_INTERACT_RESULT",
+		"EVENT_CHATTER_BEGIN",
+		"EVENT_CHATTER_END",
+		"EVENT_INTERACT_BUSY",
+		"EVENT_LOOT_CLOSED",
+		"EVENT_LOOT_RECEIVED",
+		"EVENT_QUEST_TOOL_UPDATED",
+		"EVENT_INVENTORY_SINGLE_SLOT_UPDATE",
+		"EVENT_QUEST_ADVANCED",
 		"EVENT_ACHIEVEMENT_AWARDED",
 		"EVENT_ACHIEVEMENT_UPDATED",
 		"EVENT_LORE_BOOK_LEARNED",
+		"EVENT_SKILL_POINTS_CHANGED",
+		"EVENT_ABILITY_PROGRESSION_RESULT",
 		"EVENT_QUEST_ADDED",
 		"EVENT_QUEST_REMOVED",
 		"EVENT_QUEST_ADVANCED",

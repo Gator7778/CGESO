@@ -67,8 +67,83 @@ function Step:SetAsCurrent()
 		goal.was_complete = nil
 		goal.was_visited = nil
 		goal.clicked = nil
+		goal.kill_done = nil
+		goal.kill_count = nil
+		goal.talk_done = nil
+		goal._talk_armed = nil
+		goal._talk_finish_noted = nil
+		goal.hide_done = nil
+		goal._hide_armed = nil
+		goal.interact_assist_done = nil
+		goal._door_armed = nil
+		goal._examine_armed = nil
+		goal._take_armed = nil
+		goal._activate_armed = nil
+		goal._destroy_armed = nil
+		goal._use_armed = nil
+		goal._collect_armed = nil
+		goal._named_collect_armed = nil
+		goal._named_collect_loot_watch = nil
+		goal.named_collect_count = nil
+		goal._search_armed = nil
+		goal._boat_armed = nil
+		goal.travel_arrived = nil
+		goal._opt_q_baseline = nil
+		goal.learn_done = nil
+	end
+	if CGV.Features then
+		CGV.Features.doorArmedGoal = nil
+		CGV.Features.doorArmedAt = nil
+		CGV.Features.examineArmedGoal = nil
+		CGV.Features.takeArmedGoal = nil
+		CGV.Features.activateArmedGoal = nil
+		CGV.Features.destroyArmedGoal = nil
+		CGV.Features.useArmedGoal = nil
+		CGV.Features.boatArmedGoal = nil
+		CGV.Features.collectArmedGoal = nil
+		CGV.Features.namedCollectArmedGoal = nil
+		CGV.Features.searchArmedGoal = nil
+		-- Keep searchFinishLockUntil, activateFinishLockUntil, collectFinishLockUntil
+		-- across step advance (same interact must not green N+1).
+		CGV.Features.talkArmedGoal = nil
+		CGV.Features.hideArmedGoal = nil
+		CGV.Features.hideWasInHole = false
+		CGV.Features.hideSawBusy = false
+		-- Keep talkSuppressUntil / talkSuppressHoldInteract across Take/Open→Talk.
 	end
 	self.current_waypoint_goal = nil
+end
+
+-- Required kill is still open: the step must stay. A goto on the same step,
+-- a bare |q, or |future must not make GetNext fall through to +1 first.
+-- |opt kills and a fully complete quest (catch-up) do not hold.
+function Step:HasUnfinishedRequiredKill()
+	local goals = self.goals
+	if not goals then return false end
+	for i = 1, #goals do
+		local goal = goals[i]
+		if goal and goal.action == "kill" and not goal.force_nocomplete
+			and not goal.optional and goal:IsVisible() then
+			-- Only bare kills (Savage Book, no objective text) are held here.
+			-- kill Ukaezai |q Defeat Ukaezai follows that journal row.
+			local target = (goal.target or ""):lower()
+			local bare = target:find("savage book", 1, true) ~= nil
+				or not goal.questcondtxt or goal.questcondtxt == ""
+			if bare then
+				local done = goal.kill_done
+					or (CGV.Features and CGV.Features.IsKillGoalFinished
+						and CGV.Features:IsKillGoalFinished(goal))
+				if not done then
+					local questDone = goal.quest and CGV.Quests and CGV.Quests.IsQuestComplete
+						and CGV.Quests:IsQuestComplete(goal.quest)
+					if not questDone then
+						return true
+					end
+				end
+			end
+		end
+	end
+	return false
 end
 
 function Step:IsComplete(cache)
@@ -124,6 +199,7 @@ function Step:IsComplete(cache)
 	local complete = true
 	local steppossible = false
 	local alloptional = true
+	local optionalIncomplete = false
 
 	for i = 1, #goals do
 		local goal = goals[i]
@@ -142,6 +218,9 @@ function Step:IsComplete(cache)
 				if status ~= "complete" then
 					complete = false
 				end
+			elseif status ~= "complete" then
+				-- |opt Use Inkwell: still open until journal ticks.
+				optionalIncomplete = true
 			end
 
 			if status == "incomplete" then
@@ -150,7 +229,24 @@ function Step:IsComplete(cache)
 		end
 	end
 
-	complete = completable and complete and not alloptional
+	if alloptional then
+		-- Goto is often "passive" when a Use/Talk shares the step, so the only
+		-- completable goals are |opt. Old rule (not alloptional) never finished
+		-- those steps — Inkwell stayed current after Forge a Letter completed.
+		-- Advance when every |opt is done; stay while any |opt is still open
+		-- (manual skip still works for hints the player leaves alone).
+		complete = completable and not optionalIncomplete
+	else
+		complete = completable and complete
+	end
+
+	-- Required kill (one Savage Book, or every Kill on a multi-kill step) stays
+	-- until that death. Do not treat the step as done or impossible before then,
+	-- or GetNext's nil next falls through to +1 and the step never stays.
+	if self:HasUnfinishedRequiredKill() then
+		complete = false
+		steppossible = true
+	end
 
 	self.cachedcomplete = { complete, steppossible }
 	return complete, steppossible

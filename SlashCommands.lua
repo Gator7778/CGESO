@@ -31,11 +31,15 @@ local help_string = [[	Options:
 	findui - Toggle viewer find box.
 	zone - Load this zone’s preferred guide.
 	catchup - Advance past already-complete steps.
+	why - Print why the current step has not completed.
+	snapshot save|list|restore … - Guide-file snapshot commands (PC / Cursor).
+	progress [guide] - Print guide progress (current or by name).
+	skipahead - Toggle skip-ahead login/auto-skip summary.
+	debug - Toggle debug chat (Talk finish / door arm-miss diags; off by default).
 ]]
 
 if CGV.DEV then
 	help_string = help_string .. [[
-	debug - Toggle debug on and off.
 	error - Toggle ignore errors. Requires a reload.
 ]]
 end
@@ -81,6 +85,10 @@ function CGV.SlashCommandHandler(text)
 		self:Print(("Creator Mode is now %s"):format(
 			self.Creator and "on" or "off"
 		))
+		-- Authoring lint (report-only) when Creator turns on.
+		if self.Creator and self.Features and self.Features.LintCurrentGuideAuthoring then
+			self.Features:LintCurrentGuideAuthoring()
+		end
 	elseif cmd == "dev" or cmd == "developer" then
 		self.sv.char.developer = not self.sv.char.developer
 		self.DEV = self.sv.char.developer
@@ -137,6 +145,14 @@ function CGV.SlashCommandHandler(text)
 		if self.Features then self.Features:JumpToZoneGuide() end
 	elseif cmd == "catchup" or cmd == "catch" then
 		if self.Features then self.Features:CatchUpSkip() end
+	elseif cmd == "why" then
+		if self.Features then self.Features:ExplainCurrentStepWhy() end
+	elseif cmd == "snapshot" or cmd == "snap" then
+		if self.Features then self.Features:SnapshotSlash(rest) end
+	elseif cmd == "progress" then
+		if self.Features then self.Features:PrintGuideProgress(rest) end
+	elseif cmd == "skipahead" then
+		if self.Features then self.Features:ToggleSkipAheadSummary() end
 	else
 		self:Print(help_string)
 	end

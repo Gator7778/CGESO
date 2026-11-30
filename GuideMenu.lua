@@ -64,9 +64,9 @@ local GuideStatusColor = {
 
 local FOLDER_FAVORITES = "__favorites__"
 local FOLDER_SUGGESTED = "__suggested__"
-local RIGHT_MOUSE_BUTTON = _G.RIGHT_MOUSE_BUTTON or 2
+local RIGHT_MOUSE_BUTTON = CGV.RIGHT_MOUSE_BUTTON or 2
 
-local tinsert,type,pairs,ipairs,class = table.insert,type,pairs,ipairs,_G.class
+local tinsert,type,pairs,ipairs,class = table.insert,type,pairs,ipairs,CGV.class
 local CHAIN = CGV.Utils.ChainCall
 local ui = CGV.UI
 local wm = _G.WINDOW_MANAGER
@@ -253,7 +253,7 @@ function Menu:CreateBaseMenu()
 		:SetHeight(2)
 		:SetPoint(TOPLEFT,frame.mainBackdrop,TOPLEFT,0,0)
 		:SetPoint(TOPRIGHT,frame.mainBackdrop,TOPRIGHT,0,0)
-		:SetBackdropColor(unpack((CGV.Theme and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}))
+		:SetBackdropColor(unpack((CGV.Theme and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}))
 		:SetBackdropEdgeColor(0,0,0,0)
 		.__END
 
@@ -293,7 +293,7 @@ function Menu:SetBackdropOpacity(a)
 	SetChromeColor(frame, MENU_FRAME_RGB, a)
 	SetChromeColor(frame.mainBackdrop, MENU_MAIN_RGB, a)
 
-	local accent = (CGV.Theme and CGV.Theme.AccentTable and CGV.Theme.AccentTable()) or {HTMLColor("#F55D07ff")}
+	local accent = (CGV.Theme and CGV.Theme.AccentTable and CGV.Theme.AccentTable()) or {CGV.HTMLColor("#F55D07ff")}
 	if frame.headerAccent and frame.headerAccent.SetBackdropColor then
 		frame.headerAccent:SetBackdropColor(accent[1], accent[2], accent[3], a)
 		if frame.headerAccent.SetBackdropEdgeColor then

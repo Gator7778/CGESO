@@ -117,68 +117,6 @@ Parser.ConditionEnv = ConditionEnv  --DEBUG
 --]]
 
 
-GuideCommands['leechsteps'] = function(guide,params)
-	-- works anywhere
-	local fromguide,from,to = params:match("^\"(.+)\"%s-,%s-(.-)%s-,%s-(.-)$")
-
-	guide.leechsteps_guide = CGV:SanitizeGuideTitle(fromguide or params:match("^\"(.+)\"$") or params)
-	guide.leechsteps_from = tonumber(from) or 1
-	guide.leechsteps_to = tonumber(to) or 999
-
-	if guide.parsing_fully then
-		-- okay, just do it now.
-		local leechedguide = CGV:GetGuideByTitle(guide.leechsteps_guide)
-		if not leechedguide then
-			Parser:Debug("leeched '"..guide.leechsteps_guide.."' not found in "..guide.title)
-			return true,true
-		end
-		if not leechedguide.fully_parsed then
-			Parser:Debug("Forcefully parsing "..guide.leechsteps_guide.." for leeching")
-			local parsed = leechedguide:Parse(true)
-			if not parsed or not leechedguide.steps then
-				Parser:Debug("leeched not parsing")
-				return true,true
-			end
-		end
-
-		Parser:Debug("Parser:'leechsteps' guide "..guide.leechsteps_guide.." from "..guide.leechsteps_from.." to "..guide.leechsteps_to)
-
-		local leeched=0
-		-- okay, leech
-		for i=guide.leechsteps_from,guide.leechsteps_to do
-			-- holy shit. Clone all the steps. No memory shall be spared :(
-			local step = leechedguide.steps[i]
-			if step then
-				local newstep = CGV.StepProto:New()
-
-				-- Clone all none function attributes of the step, and all goals.
-				for k,v in pairs(step) do
-					if k=="goals" then
-						for gi,goal in ipairs(v) do
-							local newgoal = CGV.GoalProto:New()
-
-							for gk,gv in pairs(goal) do
-								if type(gv)~="function" then newgoal[gk]=gv end
-							end
-
-							newstep:AddGoal(newgoal)
-						end
-					elseif type(v)~="function" then
-						newstep[k]=v
-					end
-				end
-
-				guide:AddStep(newstep)
-				leeched=leeched+1
-			end
-		end
-
-		Parser:Debug("Leeched "..leeched.." steps, total now "..(#guide.steps)..".")
-	end
-
-	return true
-end
-
 GuideCommands['next'] = function(guide,params)
 	params = params:gsub("^\"(.-)\"$","%1")
 	params = tonumber(params) or params
@@ -659,17 +597,6 @@ function Parser:ParseEntry(guide,fully_parse,lastparsed)
 			if do_debug then self:Debug(": %s",chunk) end
 
 			local cmd_parsed
-
-			-- Eh no leechsteps for now
-			if cmd=="leechsteps" then
-				local cmdHandler = self:GetGuideCommandHandler(cmd)
-				if cmdHandler then
-					local okay, perror = cmdHandler(guide,params)
-					if perror then return parseerror(perror) end		-- Handler gave us an error. abort abort
-					break
-				end
-			end
-
 
 			-- guide parameters only found before the first step in a guide
 			if not step then -- all-guide tags

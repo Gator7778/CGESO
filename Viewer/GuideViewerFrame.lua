@@ -8,7 +8,7 @@ local EVENT_ACTION_LAYER_PUSHED = _G.EVENT_ACTION_LAYER_PUSHED
 local EVENT_PLAYER_COMBAT_STATE = _G.EVENT_PLAYER_COMBAT_STATE
 local IsActionLayerActiveByName = _G.IsActionLayerActiveByName
 local TOP,TOPRIGHT,RIGHT,BOTTOMRIGHT,LEFT,TOPLEFT,BOTTOM,BOTTOMLEFT,CENTER = _G.TOP,_G.TOPRIGHT,_G.RIGHT,_G.BOTTOMRIGHT,_G.LEFT,_G.TOPLEFT,_G.BOTTOM,_G.BOTTOMLEFT,_G.CENTER
-local LEFT_MOUSE_BUTTON,RIGHT_MOUSE_BUTTON = _G.LEFT_MOUSE_BUTTON,_G.RIGHT_MOUSE_BUTTON
+local LEFT_MOUSE_BUTTON,RIGHT_MOUSE_BUTTON = CGV.LEFT_MOUSE_BUTTON,CGV.RIGHT_MOUSE_BUTTON
 local Zgoo = _G.Zgoo
 local GuiRoot = _G.GuiRoot
 local TEXT_ALIGN_CENTER = _G.TEXT_ALIGN_CENTER
@@ -66,7 +66,8 @@ local GOAL_ICON_PADDING = 2
 local PROG_BAR_TYPE_STEP = "steps"
 local PROG_BAR_TYPE_LEVEL = "level"
 
-local PROG_BAR_COLOR_STEP = {0.0,0.8,0.0,1.0}
+-- Brand orange #F55D07 (same as incomplete step bars / logo).
+local PROG_BAR_COLOR_STEP = {245/255,93/255,7/255,1.0}
 local PROG_BAR_COLOR_LEVEL = {1/255,162/255,253/255,1.0}
 
 local ActionLabels = {} -- filled at startup
@@ -166,12 +167,20 @@ function Viewer:CreateCGVF()
 				CGV.sv.profile.viewerwidth = me:GetWidth()
 			end)
 		:SetHandler("OnUpdate",function(me,time)
-				me:OnUpdate(time)
+				-- Always call the class method. Do not use me:OnUpdate — that is
+				-- only present after cginherits, and a mid-CreateCGVF abort used
+				-- to publish self.Frame first, leaving OnUpdate nil forever
+				-- (Show_GuideViewer skips recreate when Frame already exists).
+				local fn = FrameUI.OnUpdate
+				if type(fn) == "function" then
+					fn(me, time)
+				end
 			end)
 		.__END
-	CGV.Frame = frame
-	self.Frame = frame
 	frame.master = master
+	-- Mix FrameUI methods on ASAP (before ProgressBar / other widgets that can error).
+	cginherits(frame, FrameUI)
+	-- Do not publish Frame until the viewer is fully built (see end of CreateCGVF).
 
 	-- Title Bar
 	-- Invisible frame
@@ -365,7 +374,8 @@ function Viewer:CreateCGVF()
 		:SetPoint(TOPLEFT, frame.stepbox, BOTTOMLEFT, 0, pboffset)
 		:SetPoint(RIGHT, frame.settings, LEFT, -SMALL_PADDING, 0 )
 		:SetHeight(PROGRESS_BAR_HEIGHT)
-		:SetShowLabelOnHover(true)
+		-- Always show "Guide progress: NN%" (white+bold label); hover-only hid it.
+		:SetShowLabelOnHover(false)
 		:SetHandler("OnMouseUp",function()
 				Viewer:ChangeProgressType()
 			end)
@@ -389,11 +399,13 @@ function Viewer:CreateCGVF()
 
 	frame.stepuis = {}	-- Step UIs
 
-	-- Inherit all functions in the FrameUI Class in this file. Can't use a metatable because it already has metatable
-	cginherits(frame,FrameUI)
-
 	-- Create the minimap button to go on screen at all times
 	Viewer:CreateMiniMapButton()
+
+	-- Publish only after a full successful build so a mid-create error cannot
+	-- leave a half-built Frame that blocks CreateCGVF on the next Show.
+	CGV.Frame = frame
+	self.Frame = frame
 
 	self:UpdateViewer()
 	frame:ShowIf(CGV.sv.profile.showviewer)
@@ -958,16 +970,18 @@ function Viewer:Update(full)
 							goalframe:SetIcon(1)
 						end
 
-						-- Backdrops — incomplete/current steps use translucent brand accent.
-						-- Alpha lives in Theme.ACCENT_ROW_ALPHA (set to 1 for solid).
+						-- Backdrops — incomplete/current steps use brand accent
+						-- (same #F55D07 as logo / dropdown). Higher alpha so the bar
+						-- reads as that orange, not a muddy brown wash.
+						-- Theme.ACCENT_ROW_ALPHA overrides (1 = solid).
 
 						local arr = (CGV.Pointer.ArrowFrame and CGV.Pointer.ArrowFrame.waypoint and CGV.Pointer.ArrowFrame.waypoint.goalnum==goal.num and 0.3) or 0
-						local ar, ag, ab, aa = 245/255, 93/255, 7/255, 0.40
+						local ar, ag, ab, aa = 245/255, 93/255, 7/255, 0.85
 						if CGV.Theme and CGV.Theme.AccentRowTable then
 							ar, ag, ab, aa = unpack(CGV.Theme.AccentRowTable(arr > 0))
 						elseif CGV.Theme and CGV.Theme.Accent then
 							ar, ag, ab = CGV.Theme.Accent()
-							aa = (CGV.Theme.ACCENT_ROW_ALPHA or 0.40)
+							aa = (CGV.Theme.ACCENT_ROW_ALPHA or 0.85)
 						end
 
 						if goal:IsCompletable() then
@@ -1075,7 +1089,7 @@ function Viewer:UpdateProgressBar()
 	local progressbar = self.Frame.progress
 	local curGuide = CGV.CurrentGuide
 
-	local progressText, tooltip, progress, label
+	local progress, label, tooltip
 
 	progress = 0
 	CGV.sv.profile.viewerProgBar = PROG_BAR_TYPE_STEP
@@ -1085,15 +1099,43 @@ function Viewer:UpdateProgressBar()
 	if not curGuide then
 		-- No guide, no progress
 		label = L['frame_guide_none']
+		tooltip = "none"
 	else
-		progressText, tooltip, progress = curGuide:GetCompletionText(PROG_BAR_TYPE_STEP)
-		if not progress then return end
-
-		if progress == 100 then
-			label = L['frame_guide_complete']
-		else
-			label = (L['frame_guide_progress']:format(progress))
+		-- Where you are in the guide (same idea as /cgv progress).
+		-- Do not use Guide:GetCompletion — mid-guide that live heuristic often
+		-- reads 0% after past journal conditions leave the quest log.
+		local step = tonumber(CGV.CurrentStepNum) or 0
+		local total = (curGuide.steps and #curGuide.steps) or 0
+		if total > 0 and step > 0 then
+			progress = math.floor((step / total) * 100)
+			if progress > 100 then progress = 100 end
+		elseif total > 0 and step <= 0 then
+			progress = 0
 		end
+
+		local stepN = step > 0 and step or 0
+		if total > 0 and step >= total then
+			progress = 100
+			label = ("Guide complete! (%d/%d)"):format(total, total)
+		elseif total > 0 then
+			-- Prefer full wording; fall back to short if it won't fit the bar.
+			local longL = ("Guide progress: %d%% (%d/%d)"):format(progress, stepN, total)
+			local shortL = ("%d%%  %d/%d"):format(progress, stepN, total)
+			label = longL
+			progressbar:SetText(label)
+			local barW = progressbar:GetWidth() or 0
+			local lab = progressbar.label
+			if lab and lab.GetTextWidth and barW > 8 then
+				local tw = lab:GetTextWidth() or 0
+				if tw > barW - 6 then
+					label = shortL
+				end
+			end
+		else
+			label = L['frame_guide_none']
+		end
+		-- Same step/total as the Step: N/M readout / tooltip.
+		tooltip = (L['frame_guide_step']:format(stepN, total))
 		progressbar:SetColor(PROG_BAR_COLOR_STEP)
 	end
 

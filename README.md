@@ -19,9 +19,30 @@ ESOLL automatically installs the required libraries. If you prefer to install th
 # Changelog
 
 <details>
+<summary>Date TBD - QoL Features</summary>
+<ul>
+</ul>
+</details>
+<details>
 <summary>11/26/2026 - QoL Features &amp; Dual Settings</summary>
 <ul>
     <li>Fixed Bugs from previous upload.</li>
+    <li><code>kill</code> steps — finish on that named death (<code>EVENT_COMBAT_EVENT</code>), one current step per kill; identical steps that share one journal condition (e.g. Dremora Baunekyn / Defend Lyris Titanborn) each advance on their own kill, not when the shared <code>|q</code> finally flips. Never cascade two steps from one death.</li>
+    <li><code>Open Eagle's Strand</code> (and other place-named Open/Enter doors) — arms on the Open reticle by place name (apostrophes normalized), finishes only on <code>CLIENT_INTERACT</code> success — never look-only or walk-up. <code>|future</code> text Opens still reach that assist (Storm on the Horizon before accept).</li>
+    <li><code>Examine Spider Ward</code> (and other named non-lorebook Examine) — arms on the Examine reticle, finishes green on <code>CLIENT_INTERACT</code> success; optional <code>|q</code> stays possible (not gray) until that interact, even when the journal condition text drops after Examine.</li>
+    <li>Open/Enter doors (Eagle's Strand, Catacombs, and other place-named Opens) — arm on Open/Enter reticle even while <code>|q</code> is incomplete or <code>|future</code>; finish only on <code>CLIENT_INTERACT</code> success (never look). Examine arm no longer swallows door interacts.</li>
+    <li><code>Travel to …</code> — greens only on real arrival: FastTravel to that place, or standing on a matching wayshrine/pad — not from a bare zone-name hit elsewhere in the zone. Opening the world map does not green Travel. Paired Open Map stays its own path.</li>
+    <li><code>|opt</code> <code>|q</code> Take (e.g. Torchbug Treacle) — stays possible (not gray) when the journal condition is unmatched; arms on the Take reticle and greens on <code>CLIENT_INTERACT</code> success (gather-count tick still works when the journal matches).</li>
+    <li><code>wayshrine</code> Discover (e.g. Mistral) — prefer the real Wayshrine POI over a same-named city/place pin; discovered pins stay green; undiscovered greens on the shrine pad.</li>
+    <li><code>talk</code> — greens when dialogue with that NPC ends (<code>CHATTER_END</code>), even if the line’s <code>|q</code> names a different objective (e.g. Vicereeve Pelidil / Talk to the Silvenar). Open/Enter with a shared Talk <code>|q</code> (e.g. Open Mistral → Talk Razum-dar) finishes only the Open; Talk waits for that dialogue.</li>
+    <li><code>|opt</code> + <code>|q</code> quest hints (Take / Use / Collect / Search / Talk / Kill / Light / Visit / …) — stay possible until the journal condition completes or the hint vanishes after it was seen; not-yet-taken stays possible (not gray). All-<code>|opt</code> steps finish once every optional goal is done. <code>CLIENT_INTERACT</code> finish is for doors/portals/gates/switches/crystal stands only — not ordinary Use/Take/Collect <code>|opt</code>.</li>
+    <li>Door-class <code>Use</code> (portal / door / gate / switch / lever / crystal stand) — arm on reticle, green on <code>CLIENT_INTERACT</code> (same as Open/Enter).</li>
+    <li><code>Travel</code> — greens only on FastTravel to a name-matched node or standing on that named wayshrine/pad (never from map-open, live <code>|q</code>, or “any pad/FT while already in the zone”). Paired <code>Open … Map</code> and wayshrine <code>Use _Place_</code> stay optional / never green first or on walk-up. Already-done <code>|q</code> / finished quest still speed-pasts.</li>
+    <li>Boat / ship / ferry <code>Travel</code> and <code>Use Boat…</code> — greens on Use/Travel/Board of that vessel (not arrival). Same speed-past when the <code>|q</code> is already done.</li>
+    <li><code>/cgv why</code> — prints why the current step has not completed (arrival, door/Unlock interact, boat Use, journal <code>|q</code>/<code>|future</code>, <code>|opt</code> vanish, Talk, etc.).</li>
+    <li>Creator guide linter — turning on <code>/cgv creator</code> reports odd step shapes in the loaded guide (Use+Travel without Open Map, <code>|opt</code> without <code>|q</code>, Unlock not door-class, boat Travel misclassified). Report only; never edits guides.</li>
+    <li>Goal journal loop — <code>stage completion</code> / <code>no stagenum</code> branch stays disabled (parens fix; was live via <code>or</code> precedence).</li>
+    <li><code>Hide</code> (Hiding Spot) — arms via <code>INTERACTION_HIDEYHOLE</code> / <code>ADDITIONAL_INTERACT_INFO_IN_HIDEYHOLE</code> or Hide reticle (near goto); greens on leaving the hole, eavesdrop end, Exit/Leave interact, or matching journal after that arm — not from Examine or journal alone.</li>
     <li>Stuck-step detector</li>
     <li>Bug / Author Dumps</li>
     <li>Bookmark / resume markers</li>
@@ -390,6 +411,9 @@ ESOLL automatically installs the required libraries. If you prefer to install th
 `kill NPC Name (The Exact name of NPC is required if multiple npcs all npcs should have a step between them)` Will complete after death.<br/>
 `'Examine _Item or person_ (Exact name in game is required)`<br/>
 `'Hide` will advance when you use it.
+`/cgv snapshot save|list|restore` = Guide-file snapshots by name into CGESO-snapshots; restore only when asked.<br/>
+`/cgv progress` = Prints guide progress for the current or named guide.<br/>
+`/cgv skipahead` = Toggles the skip-ahead summary in chat (also Home / Esc Addons).<br/>
 
 
 

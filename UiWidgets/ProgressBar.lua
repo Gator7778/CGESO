@@ -19,9 +19,9 @@ local ui = CGV.UI
 local DEFAULT_HEIGHT = 7
 local DEFAULT_WIDTH = 150
 
-local COLOR_1 = {HTMLColor("#00ff00")}
-local COLOR_2 = {HTMLColor("#ffff00")}
-local COLOR_3 = {HTMLColor("#ff0000")}
+local COLOR_1 = {CGV.HTMLColor("#00ff00")}
+local COLOR_2 = {CGV.HTMLColor("#ffff00")}
+local COLOR_3 = {CGV.HTMLColor("#ff0000")}
 
 local ProgressBar =  CGV.Class:New("ProgressBar")
 
@@ -49,10 +49,16 @@ function ProgressBar:New(parent,name)
   :SetPoint(BOTTOMLEFT)
   .__END
 
-  progress.label = CHAIN(ui:Create("Label",progress,name.."_Label"))
+  -- Pale yellow #ffee77 (same as Goal COLOR_LOC) + bold. CT_LABEL:SetColor is
+  -- 0–1 floats — use 1, 238/255, 119/255 (NOT 255,238,119 which clamps to white).
+  -- CommunityFont soft-shadow-thin keeps it readable on orange fill and dark track.
+  -- Do not call SetShadowColor/SetShadowOffset — CT_LABEL asserts and aborts
+  -- Viewer:CreateCGVF (frame OnUpdate then sees nil me:OnUpdate).
+  progress.label = CHAIN(ui:Create("Label",progress,name.."_Label",12,"bold"))
   :SetPoint(BOTTOM)
   :SetHorizontalAlignment(TEXT_ALIGN_CENTER)
   :SetVerticalAlignment(TEXT_ALIGN_CENTER)
+  :SetColor(1, 238/255, 119/255, 1) -- #ffee77
   .__END
 
   progress.curPercent = 0
